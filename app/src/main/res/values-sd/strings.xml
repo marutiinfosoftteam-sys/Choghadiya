@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sindhi (Arabic script). Needs review by a native speaker before release. -->
+<resources>
+    <string name="app_name">چوگهڙيا</string>
+    <string name="app_tagline">هر ڏينهن جا سڀاڳا وقت</string>
+    <string name="title_settings">سيٽنگون</string>
+    <string name="title_city_search">شهر چونڊيو</string>
+    <string name="title_understand">چوگهڙيا سمجهو</string>
+    <string name="title_about">ايپ بابت</string>
+    <string name="drawer_home">اڄ جو چوگهڙيا</string>
+    <string name="drawer_like">چوگهڙيا پسند ڪريو</string>
+    <string name="drawer_share">چوگهڙيا شيئر ڪريو</string>
+    <string name="drawer_rate">چوگهڙيا کي ريٽنگ ڏيو</string>
+    <string name="drawer_feedback">راءِ موڪليو</string>
+    <string name="drawer_more_apps">وڌيڪ ايپون</string>
+    <string name="drawer_version">ورزن %1$s</string>
+    <string name="menu_settings">سيٽنگون</string>
+    <string name="menu_today">اڄ تي وڃو</string>
+    <string name="menu_choose_date">تاريخ چونڊيو</string>
+    <string name="menu_change_city">شهر بدلايو</string>
+    <string name="menu_understand">چوگهڙيا سمجهو</string>
+    <string name="menu_share">ايپ شيئر ڪريو</string>
+    <string name="menu_exit">ٻاهر نڪرو</string>
+    <string name="cd_open_menu">نيويگيشن مينيو کوليو</string>
+    <string name="cd_back">پوئتي</string>
+    <string name="cd_more">وڌيڪ اختيار</string>
+    <string name="cd_choose_date">تاريخ چونڊيو</string>
+    <string name="cd_previous_day">پويون ڏينهن</string>
+    <string name="cd_next_day">ايندڙ ڏينهن</string>
+    <string name="cd_clear">صاف ڪريو</string>
+    <string name="cd_selected">چونڊيل</string>
+    <string name="cd_delete_city">%1$s ختم ڪريو</string>
+    <string name="cd_scroll_list">مٿي يا هيٺ اسڪرول ڪريو</string>
+    <string name="cd_app_logo">چوگهڙيا لوگو</string>
+    <string name="like_title">چوگهڙيا پسند آيو؟</string>
+    <string name="like_message">ايپ استعمال ڪرڻ جو مهرباني! هڪ ريٽنگ يا شيئر سان وڌيڪ ماڻهو هن کي ڳولي سگهن ٿا.</string>
+    <string name="like_rate">هاڻي ريٽنگ ڏيو</string>
+    <string name="like_share">شيئر ڪريو</string>
+    <string name="like_later">هاڻي نه</string>
+    <string name="share_message">%1$s – توهان جي شهر لاءِ روزانو چوگهڙيا، راهو ڪال ۽ ويلا جا وقت. ڊائونلوڊ ڪريو: %2$s</string>
+    <string name="share_chooser_title">هن ذريعي شيئر ڪريو</string>
+    <string name="feedback_subject">%1$s راءِ (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nڊوائيس: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">هي ڪم پورو ڪرڻ لاءِ ڪا ايپ نه ملي</string>
+    <string name="day_choghadiya">ڏينهن جو چوگهڙيا</string>
+    <string name="night_choghadiya">رات جو چوگهڙيا</string>
+    <string name="sunrise_at">سج اڀرڻ %1$s</string>
+    <string name="sunset_at">سج لهڻ %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">هاڻي</string>
+    <string name="rahu_kaal">راهو ڪال</string>
+    <string name="vela_vaar">وار ويلا</string>
+    <string name="vela_kaal">ڪال ويلا</string>
+    <string name="vela_kaal_ratri">ڪال راتري</string>
+    <string name="polar_message">هن تاريخ تي %1$s ۾ سج نه اڀري ٿو نه لهي ٿو، ان ڪري چوگهڙيا جو حساب نٿو ٿي سگهي.</string>
+    <string name="date_banner">%1$s، %3$s %2$s</string>
+    <string name="date_full">%1$s، %3$s %2$s %4$s</string>
+    <string name="notes_title">نوٽ</string>
+    <string name="note_timezone">سڀ وقت %1$s (%2$s) جي مقامي وقت مطابق آهن ۽ جتي لاڳو هجي، ڊي لائيٽ سيونگ مطابق درست ڪيل آهن.</string>
+    <string name="note_sunrise">چوگهڙيا جو ڏينهن سج اڀرڻ سان شروع ٿئي ٿو ۽ اڌ رات کان پوءِ به ايندڙ سج اڀرڻ تائين هلي ٿو.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">بهترين</string>
+    <string name="quality_good">سٺو</string>
+    <string name="quality_gain">فائديمند</string>
+    <string name="quality_neutral">عام</string>
+    <string name="quality_bad">خراب</string>
+    <string name="quality_loss">نقصانڪار</string>
+    <string name="quality_evil">نحس</string>
+    <string name="chog_amrit">امرت</string>
+    <string name="chog_shubh">شڀ</string>
+    <string name="chog_labh">لاڀ</string>
+    <string name="chog_char">چر</string>
+    <string name="chog_udveg">ادويگ</string>
+    <string name="chog_kaal">ڪال</string>
+    <string name="chog_rog">روگ</string>
+    <string name="planet_sun">سج</string>
+    <string name="planet_moon">چنڊ</string>
+    <string name="planet_mars">مريخ (منگل)</string>
+    <string name="planet_mercury">عطارد (ٻڌ)</string>
+    <string name="planet_jupiter">مشتري (گرو)</string>
+    <string name="planet_venus">زهره (شڪر)</string>
+    <string name="planet_saturn">زحل (شني)</string>
+    <string name="meaning_amrit">سڀ کان بهترين وقت، هر قسم جي سڀاڳي ڪم لاءِ مناسب.</string>
+    <string name="meaning_shubh">تقريبن، شادي ۽ مذهبي رسمن لاءِ سٺو.</string>
+    <string name="meaning_labh">ڪاروبار، تعليم يا نئون هنر سکڻ شروع ڪرڻ لاءِ سٺو.</string>
+    <string name="meaning_char">سفر ۽ اچ وڃ وارن ڪمن لاءِ مناسب.</string>
+    <string name="meaning_udveg">عام طور سڀاڳي ڪم ۾ ٽاريو وڃي ٿو؛ سرڪاري ڪمن لاءِ مناسب سمجهيو وڃي ٿو.</string>
+    <string name="meaning_kaal">سڀاڳي ڪم ۾ ٽاريو وڃي ٿو؛ روايتي طور دولت گڏ ڪرڻ وارن ڪمن سان جڙيل آهي.</string>
+    <string name="meaning_rog">سڀاڳي ڪم ۾ ٽاريو وڃي ٿو؛ روايتي طور تڪرار نبيرڻ ۽ مقابلي سان جڙيل آهي.</string>
+    <string-array name="weekdays_short">
+        <item>آچر</item>
+        <item>سومر</item>
+        <item>اڱارو</item>
+        <item>اربع</item>
+        <item>خميس</item>
+        <item>جمعو</item>
+        <item>ڇنڇر</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>آچر</item>
+        <item>سومر</item>
+        <item>اڱارو</item>
+        <item>اربع</item>
+        <item>خميس</item>
+        <item>جمعو</item>
+        <item>ڇنڇر</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>آ</item>
+        <item>سو</item>
+        <item>اڱ</item>
+        <item>ار</item>
+        <item>خ</item>
+        <item>ج</item>
+        <item>ڇ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>جنوري</item>
+        <item>فيبروري</item>
+        <item>مارچ</item>
+        <item>اپريل</item>
+        <item>مئي</item>
+        <item>جون</item>
+        <item>جولاءِ</item>
+        <item>آگسٽ</item>
+        <item>سيپٽمبر</item>
+        <item>آڪٽوبر</item>
+        <item>نومبر</item>
+        <item>ڊسمبر</item>
+    </string-array>
+    <string name="settings_language">ٻولي</string>
+    <string name="settings_language_device">ڊوائيس جي ٻولي</string>
+    <string name="settings_theme">ٿيم</string>
+    <string name="theme_system">سسٽم مطابق</string>
+    <string name="theme_light">ڪلاسڪ</string>
+    <string name="theme_dark">ڊارڪ</string>
+    <string name="theme_red">ڳاڙهو</string>
+    <string name="theme_green">سائو</string>
+    <string name="theme_blue">نيرو</string>
+    <string name="settings_muhurat_icon">چوگهڙيا مهورت آئڪن</string>
+    <string name="icon_traditional">روايتي</string>
+    <string name="icon_modern">جديد</string>
+    <string name="settings_clock">گهڙيال جو فارميٽ</string>
+    <string name="clock_24">24 ڪلاڪ</string>
+    <string name="clock_12">12 ڪلاڪ</string>
+    <string name="settings_sunrise">سج اڀرڻ جي تعريف</string>
+    <string name="sunrise_upper">فلڪياتي</string>
+    <string name="sunrise_centre">هندو</string>
+    <string name="settings_show_rahu">راهو ڪال ۽ ويلا ڏيکاريو</string>
+    <string name="settings_show_rahu_on">ها</string>
+    <string name="settings_show_rahu_off">نه</string>
+    <string name="settings_city">شهر</string>
+    <string name="settings_add_city">نئون شهر شامل ڪريو</string>
+    <string name="settings_add_city_sub">ويڪرائي ڦاڪ، ڊگهائي ڦاڪ ۽ ٽائيم زون داخل ڪريو</string>
+    <string name="settings_privacy_choices">رازداري جون چونڊون</string>
+    <string name="settings_privacy_choices_sub">اشتهار ۽ ڊيٽا جي رضامندي سنڀاليو</string>
+    <string name="dialog_cancel">رد ڪريو</string>
+    <string name="dialog_ok">ٺيڪ آهي</string>
+    <string name="search_hint">شهر ڳوليو</string>
+    <string name="my_cities">منهنجا شهر</string>
+    <string name="all_cities">سڀ شهر</string>
+    <string name="no_results">“%1$s” سان ڪو شهر نه مليو</string>
+    <string name="add_city_title">شهر شامل ڪريو</string>
+    <string name="field_city_name">شهر جو نالو</string>
+    <string name="field_latitude">ويڪرائي ڦاڪ (−90 کان 90)</string>
+    <string name="field_longitude">ڊگهائي ڦاڪ (−180 کان 180)</string>
+    <string name="field_timezone">ٽائيم زون (مثال Asia/Karachi)</string>
+    <string name="error_name">شهر جو نالو داخل ڪريو</string>
+    <string name="error_latitude">−90 ۽ 90 جي وچ ۾ ويڪرائي ڦاڪ داخل ڪريو</string>
+    <string name="error_longitude">−180 ۽ 180 جي وچ ۾ ڊگهائي ڦاڪ داخل ڪريو</string>
+    <string name="error_timezone">تجويزن مان هڪ صحيح ٽائيم زون چونڊيو</string>
+    <string name="action_add">شامل ڪريو</string>
+    <string name="picker_title">تاريخ چونڊيو</string>
+    <string name="picker_today">اڄ</string>
+    <string name="u_what_title">چوگهڙيا ڇا آهي؟</string>
+    <string name="u_what_body">چوگهڙيا وقت ورهائڻ جو هڪ روايتي ويدڪ طريقو آهي، جنهن سان ڪنهن به ڪم کي شروع ڪرڻ جو سڀاڳو وقت (مهورت) معلوم ٿئي ٿو. سج اڀرڻ کان لهڻ تائين ڏينهن کي اٺن برابر حصن ۾ ۽ سج لهڻ کان ايندڙ اڀرڻ تائين رات کي به اٺن حصن ۾ ورهايو وڃي ٿو. هر حصو لڳ ڀڳ چار گهڙيون (اٽڪل 90 منٽ) هوندو آهي، ان ڪري ان جو نالو پيو: چو (چار) + گهڙيا (گهڙي). ان کي چترشٽڪا مهورت به چيو وڃي ٿو.</string>
+    <string name="u_calc_title">ان جو حساب ڪيئن ٿئي ٿو؟</string>
+    <string name="u_calc_body">چوگهڙيا توهان جي هنڌ جي اصل سج اڀرڻ ۽ لهڻ تي ٻڌل آهي، ان ڪري هر حصي جي مدت شهر ۽ موسم سان بدلجي ٿي. هي ايپ چونڊيل شهر جو سج اڀرڻ ۽ لهڻ ڳڻي ٿي، ڏينهن ۽ رات کي اٺن اٺن برابر حصن ۾ ورهائي ٿي ۽ ڏينهن مطابق هر حصي کي ان جو چوگهڙيا ڏئي ٿي.</string>
+    <string name="u_types_title">ست چوگهڙيا</string>
+    <string name="u_planet">حاڪم سيارو: %1$s</string>
+    <string name="u_order_title">چوگهڙيا جي ترتيب</string>
+    <string name="u_order_body">هر چوگهڙيا جو هڪ حاڪم سيارو هوندو آهي. ڏينهن جو پهريون ۽ آخري چوگهڙيا هفتي جي ڏينهن جي حاڪم جو هوندو آهي – جيئن آچر تي ادويگ (سج) ۽ سومر تي امرت (چنڊ). باقي حصا سيارن جي هڪ مقرر گول ترتيب ۾ اچن ٿا، ۽ رات جي پنهنجي الڳ مقرر ترتيب آهي.</string>
+    <string name="u_rahu_title">راهو ڪال</string>
+    <string name="u_rahu_body">راهو ڪال ڏينهن جو اٺون حصو آهي، جنهن کي نئون ڪم شروع ڪرڻ لاءِ نحس سمجهيو وڃي ٿو. ان جي جاءِ هفتي جي ڏينهن مطابق بدلجي ٿي (هيٺ ڏنل جدول ڏسو). جڏهن ڪو سڀاڳو چوگهڙيا راهو ڪال ۾ اچي ته گهڻا ماڻهو، خاص ڪري ڏکڻ ڀارت ۾، ان کي ٽارڻ پسند ڪن ٿا.</string>
+    <string name="u_vela_title">وار ويلا، ڪال ويلا ۽ ڪال راتري</string>
+    <string name="u_vela_body">وار ويلا ۽ ڪال ويلا ڏينهن جا حصا آهن ۽ ڪال راتري رات جو هڪ حصو آهي، جن کي روايتي طور سڀاڳن (منگل) ڪمن لاءِ ناموافق سمجهيو وڃي ٿو. انهن مان ڪنهن سان ملڻ تي سٺو چوگهڙيا به عام طور ڇڏيو وڃي ٿو. سيٽنگن ۾ “راهو ڪال ۽ ويلا ڏيکاريو” چالو هجڻ تي ايپ انهن کي وقتن جي فهرست ۾ نشان لڳائي ٿي.</string>
+    <string name="u_table_title">ڏينهن مطابق حوالو (ڏينهن يا رات جو حصو، 1–8)</string>
+    <string name="u_table_weekday">ڏينهن</string>
+    <string name="u_choose_title">سٺو وقت ڪيئن چونڊجي</string>
+    <string name="u_choose_body">اهم شروعات لاءِ امرت، شڀ ۽ لاڀ کي، ۽ سفر لاءِ چر کي ترجيح ڏيو. سڀاڳن ڪمن لاءِ ادويگ، ڪال ۽ روگ کان بچو، ۽ راهو ڪال، وار ويلا، ڪال ويلا يا ڪال راتري وارا حصا به ڇڏي ڏيو. شادي جهڙن وڏن موقعن لاءِ ڪنهن لائق جوتشي کان صلاح وٺو، جيڪو تٿي، نڪشتر ۽ ٻين ڳالهين تي به غور ڪندو.</string>
+    <string name="u_app_title">هيءَ ايپ ڪيئن پڙهجي</string>
+    <string name="u_app_body">سائا حصا سڀاڳا، ڀورا عام ۽ ڳاڙها نحس آهن. “هاڻي” لکيل نمايان قطار هلندڙ چوگهڙيا آهي، ۽ مٿيون بينر ان جي ختم ٿيڻ تائين اُبتي ڳڻپ ڏيکاري ٿو. ٻيا ڏينهن ڏسڻ لاءِ تير يا ڏينهن جا ٽيب، ڪا به تاريخ چونڊڻ لاءِ ڪئلينڊر آئڪن ۽ هنڌ بدلائڻ لاءِ شهر پٽي استعمال ڪريو.</string>
+    <string name="u_disclaimer_title">مهرباني ڪري ڌيان ڏيو</string>
+    <string name="u_disclaimer_body">چوگهڙيا روايتي عقيدي جو حصو آهي. وقتن جو حساب فلڪياتي طريقي سان ڪيو وڃي ٿو ۽ عام طور تقريباً هڪ منٽ تائين صحيح هوندو آهي، پر اهي رڳو عام رهنمائي لاءِ آهن.</string>
+    <string name="about_version">ورزن %1$s (%2$s)</string>
+    <string name="about_developer">%1$s پاران تيار ڪيل</string>
+    <string name="about_app_title">هن ايپ بابت</string>
+    <string name="about_app_body">چوگهڙيا ڪنهن به شهر جي مقامي سج اڀرڻ ۽ لهڻ جي بنياد تي ڏينهن ۽ رات جا سڀاڳا ۽ نحس وقت ڏيکاري ٿي. هيءَ راهو ڪال، وار ويلا، ڪال ويلا ۽ ڪال راتري کي به نشان لڳائي ٿي ۽ هلندڙ چوگهڙيا جي سڌي اُبتي ڳڻپ ڏيکاري ٿي.</string>
+    <string name="about_features_title">خاصيتون</string>
+    <string-array name="about_features">
+        <item>ڪنهن به تاريخ جو ڏينهن ۽ رات جو چوگهڙيا</item>
+        <item>سڌي اُبتي ڳڻپ سان هلندڙ چوگهڙيا</item>
+        <item>راهو ڪال، وار ويلا، ڪال ويلا ۽ ڪال راتري جا نشان</item>
+        <item>ڀارت ۽ دنيا جا شهر، گڏوگڏ توهان جا پنهنجا هنڌ</item>
+        <item>انگريزي ۽ 22 ڀارتي ٻوليون</item>
+        <item>12 يا 24 ڪلاڪن جو گهڙيال، لائيٽ ۽ ڊارڪ ٿيم</item>
+        <item>مڪمل طور آف لائين ڪم ڪري ٿي</item>
+    </string-array>
+    <string name="about_calc_title">وقتن جو حساب ڪيئن ٿئي ٿو</string>
+    <string name="about_calc_body">سج اڀرڻ ۽ لهڻ جو حساب توهان جي ڊوائيس تي ئي معياري فلڪياتي مساواتن (NOAA شمسي هنڌ الگورتھم) سان، شهر جي ويڪرائي ڦاڪ، ڊگهائي ڦاڪ ۽ ٽائيم زون، ڊي لائيٽ سيونگ سميت، استعمال ڪري ڪيو وڃي ٿو. سيٽنگن ۾ توهان چونڊي سگهو ٿا ته سج اڀرڻ ان لمحي کي مڃيو وڃي جڏهن سج جو مٿيون ڪنارو يا مرڪز افق تي پهچي.</string>
+    <string name="about_privacy_title">رازداري</string>
+    <string name="about_privacy_body">چوگهڙيا لاءِ ڪنهن کاتي جي ضرورت ناهي. ايپ کي مفت رکڻ لاءِ ان ۾ Google AdMob جا اشتهار ڏيکاريا وڃن ٿا، ۽ استعمال، ڪريش، اشتهارن جي ڪارڪردگي ۽ ماڻهو ايپ تائين ڪيئن پهچن ٿا اهو ماپڻ لاءِ Google Firebase ۽ AppsFlyer استعمال ٿين ٿا. اهي سروسز توهان جي ڊوائيس جي اشتهاري ID، توهان جي IP پتي مان اندازاً جڳهه ۽ استعمال جو ڊيٽا پروسيس ڪري سگهن ٿيون. توهان جا شهر ۽ سيٽنگون توهان جي ڊوائيس تي ئي رهن ٿيون. جتي قانون مطابق ضروري هجي، توهان سيٽنگون ← رازداري جون چونڊون ۾ پنهنجي پسند بدلائي سگهو ٿا.</string>
+    <string name="about_disclaimer_title">دستبرداري</string>
+    <string name="about_disclaimer_body">چوگهڙيا جا وقت روايتي عقيدن تي ٻڌل آهن ۽ رڳو عام معلومات لاءِ ڏنل آهن. اهم فيصلا ڪرڻ کان اڳ پنهنجي سمجهه استعمال ڪريو يا ڪنهن ماهر کان صلاح وٺو.</string>
+    <string name="about_contact_title">رابطو ۽ مدد</string>
+    <string name="about_email">اسان کي اي ميل ڪريو</string>
+    <string name="about_rate">Google Play تي ريٽنگ ڏيو</string>
+    <string name="about_share">دوستن سان شيئر ڪريو</string>
+    <string name="about_more_apps">%1$s جون وڌيڪ ايپون</string>
+    <string name="about_licenses_title">اوپن سورس سافٽ ويئر</string>
+    <string name="about_licenses_body">Google جي Jetpack Compose، AndroidX ۽ Material Design آئڪنن سان ٺهيل، جيڪي Apache License 2.0 تحت لائسنس يافته آهن.</string>
+    <string name="about_copyright">© %1$s %2$s. سڀ حق محفوظ آهن.</string>
+    <string name="places_section">ڀارت جا هنڌ</string>
+    <string name="places_more">%2$s مان %1$s هنڌ ڏيکاريا پيا وڃن. وڌيڪ اکر لکو يا رياست يا ضلعو شامل ڪريو، مثال “Rampur Bareilly”.</string>
+    <string name="places_loading">ڀارت جا هنڌ ڳوليا پيا وڃن…</string>
+    <string name="add_city_nearest">ويجهو هنڌ: %1$s (%2$s ڪلوميٽر)</string>
+    <string name="add_city_tz_auto">ٽائيم زون پاڻمرادو سڃاتو ويو: %1$s</string>
+    <string name="add_city_tz_mismatch">هي ٽائيم زون انهن ڪوآرڊينيٽس جي مقامي شمسي وقت کان %1$s ڪلاڪ مختلف آهي. مهرباني ڪري ڊگهائي ڦاڪ ۽ ٽائيم زون چيڪ ڪريو.</string>
+    <string name="add_city_outside_india">هي ڪوآرڊينيٽس ڀارت کان ٻاهر آهن، پر ٽائيم زون ڀارتي معياري وقت آهي.</string>
+    <string name="error_zero_coordinates">ويڪرائي ڦاڪ 0، ڊگهائي ڦاڪ 0 سمنڊ ۾ آهي. صحيح ڪوآرڊينيٽس داخل ڪريو.</string>
+    <string name="about_data_title">هنڌن جو ڊيٽا</string>
+    <string name="about_data_body">ڀارت جي هنڌن جا نالا، ضلعا، رياستون ۽ ڪوآرڊينيٽس GeoNames (www.geonames.org) تان ورتل آهن، جيڪي Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) تحت لائسنس يافته آهن. ڊيٽا کي آف لائين استعمال لاءِ چونڊي تبديل ڪيو ويو آهي. GeoNames ان کي ڪنهن به ضمانت کان سواءِ “جيئن آهي” ڏئي ٿو.</string>
+    <string name="title_gps_location">GPS هنڌ</string>
+    <string name="choose_from_title">هتان چونڊيو</string>
+    <string name="choose_manually">پاڻ (سفارش ڪيل)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">شهر</string>
+    <string name="gps_field_state">رياست</string>
+    <string name="gps_field_country">ملڪ</string>
+    <string name="gps_field_latitude">ويڪرائي ڦاڪ</string>
+    <string name="gps_field_longitude">ڊگهائي ڦاڪ</string>
+    <string name="gps_field_timezone">ٽائيم زون (Olson)</string>
+    <string name="gps_field_elevation">اوچائي</string>
+    <string name="gps_field_offset">ٽائيم زون فرق</string>
+    <string name="action_save">محفوظ ڪريو</string>
+    <string name="gps_fetching">GPS هنڌ حاصل ڪيو پيو وڃي…</string>
+    <string name="gps_permission_required">GPS ذريعي توهان جا ڪوآرڊينيٽس ڳولڻ لاءِ هنڌ جي اجازت گهرجي.</string>
+    <string name="gps_location_disabled">ڊوائيس جو هنڌ (GPS) بند آهي. ان کي چالو ڪريو يا هيٺ تفصيل داخل ڪريو.</string>
+    <string name="gps_unavailable">GPS هنڌ معلوم نه ٿي سگهيو. ٻيهر ڪوشش ڪريو يا هيٺ تفصيل داخل ڪريو.</string>
+    <string name="gps_enable_location">GPS چالو ڪريو</string>
+    <string name="gps_retry">GPS ٻيهر آزمايو</string>
+    <string name="gps_grant_permission">GPS جي اجازت ڏيو</string>
+    <string name="gps_error_city">شهر جو نالو داخل ڪريو</string>
+    <string name="gps_error_coords">صحيح ۽ صفر کان سواءِ ڪوآرڊينيٽس داخل ڪريو</string>
+    <string name="global_cities_section">عالمي ڳولا</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">شروع ڪريو</string>
+    <string name="onb_continue">جاري رکو</string>
+    <string name="onb_finish">چوگھڙيا شروع ڪريو</string>
+    <string name="onb_welcome_sample_title">روزانو مهورت ۽ وقت</string>
+    <string name="onb_feat_timings_title">صحيح شمسي وقت ۽ لائيو ٽائمر</string>
+    <string name="onb_feat_timings_desc">آف لائن NOAA سج اڀرڻ-لهڻ سان ڏينهن رات چوگھڙيا، راهو ڪال ۽ ويلا.</string>
+    <string name="onb_feat_lang_title">23 ٻوليون، فوري تبديلي</string>
+    <string name="onb_feat_lang_desc">انگريزي ۽ 22 هندستاني ٻولين ۾ فوري آف لائن تبديلي.</string>
+    <string name="onb_feat_city_title">سڄي هندستان جا آف لائن شهر ۽ GPS</string>
+    <string name="onb_feat_city_desc">5,00,000 کان وڌيڪ هندستاني شهر ۽ ڳوٺ آف لائن ۽ اسمارٽ GPS.</string>
+    <string name="onb_lang_title">پنھنجي ٻولي چونڊيو</string>
+    <string name="onb_lang_subtitle">پنھنجي پسنديده ٻولي چونڊيو. تبديليون فوري طور لاڳو ٿين ٿيون.</string>
+    <string name="onb_lang_search_hint">ٻولي ڳوليو…</string>
+    <string name="onb_lang_no_results">“%1$s” سان ملندڙ ڪا به ٻولي ناھي</string>
+    <string name="onb_city_title">پنھنجو شهر چونڊيو</string>
+    <string name="onb_city_subtitle">شهر پاڻمرادو ڳولڻ لاءِ جڳھ جي اجازت ڏيو، يا ممبئي لاءِ انڪار ڪريو.</string>
+    <string name="onb_city_detecting">موبائل لوڪيشن مان اوھان جو شهر ڳولي رھيو آھي…</string>
+    <string name="onb_city_detected_badge">موبائل لوڪيشن ذريعي مليو</string>
+    <string name="onb_city_default_badge">ڊفالٽ شهر چونڊيو ويو</string>
+    <string name="onb_city_manual_badge">چونڊيل شهر</string>
+    <string name="onb_city_denied_note">جڳھ جي اجازت رد ڪئي وئي — ممبئي، ڀارت پاڻمرادو چونڊيو ويو آھي.</string>
+    <string name="onb_city_gps_off_note">موبائل GPS بند يا دستياب ناھي — ممبئي، ڀارت ڊفالٽ چونڊيو ويو آھي.</string>
+    <string name="onb_city_allow_btn">جڳھ جي اجازت ڏيو</string>
+    <string name="onb_city_manual_toggle">دستي طور شهر چونڊيو</string>
+    <string name="onb_city_hide_manual">ڳولا لڪايو</string>
+</resources>

@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Master English strings. Every translation in values-*/strings.xml must contain the same names.
+    Numbers are always passed pre-formatted as %s so all languages show the same digits.
+-->
+<resources>
+    <string name="app_name">Choghadiya</string>
+    <string name="app_tagline">Auspicious timings for every day</string>
+
+    <!-- Screen titles -->
+    <string name="title_settings">Settings</string>
+    <string name="title_city_search">Select City</string>
+    <string name="title_gps_location">GPS Location</string>
+    <string name="title_understand">Understand Choghadiya</string>
+    <string name="title_about">About App</string>
+
+    <!-- Drawer -->
+    <string name="drawer_home">Today\'s Choghadiya</string>
+    <string name="drawer_like">Like Choghadiya</string>
+    <string name="drawer_share">Share Choghadiya</string>
+    <string name="drawer_rate">Rate Choghadiya</string>
+    <string name="drawer_feedback">Send Feedback</string>
+    <string name="drawer_more_apps">More Apps</string>
+    <string name="drawer_version">Version %1$s</string>
+
+    <!-- Overflow menu -->
+    <string name="menu_settings">Settings</string>
+    <string name="menu_today">Go to Today</string>
+    <string name="menu_choose_date">Choose Date</string>
+    <string name="menu_change_city">Change City</string>
+    <string name="menu_understand">Understand Choghadiya</string>
+    <string name="menu_share">Share App</string>
+    <string name="menu_exit">Exit</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_choose_date">Choose date</string>
+    <string name="cd_previous_day">Previous day</string>
+    <string name="cd_next_day">Next day</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_selected">Selected</string>
+    <string name="cd_delete_city">Delete %1$s</string>
+    <string name="cd_scroll_list">Scroll to top or bottom</string>
+    <string name="cd_app_logo">Choghadiya logo</string>
+
+    <!-- Like dialog -->
+    <string name="like_title">Enjoying Choghadiya?</string>
+    <string name="like_message">Thank you for using the app! A quick rating or a share helps more people find it.</string>
+    <string name="like_rate">Rate Now</string>
+    <string name="like_share">Share</string>
+    <string name="like_later">Not Now</string>
+
+    <!-- Share / feedback -->
+    <string name="share_message">%1$s – daily Choghadiya, Rahu Kaal and Vela timings for your city. Download: %2$s</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="feedback_subject">%1$s feedback (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nDevice: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">No app found to complete this action</string>
+
+    <!-- Main screen -->
+    <string name="day_choghadiya">Day Choghadiya</string>
+    <string name="night_choghadiya">Night Choghadiya</string>
+    <string name="sunrise_at">Sunrise - %1$s</string>
+    <string name="sunset_at">Sunset - %1$s</string>
+    <string name="time_range">%1$s to %2$s</string>
+    <string name="chip_now">Now</string>
+    <string name="rahu_kaal">Rahu Kaal</string>
+    <string name="vela_vaar">Vaar Vela</string>
+    <string name="vela_kaal">Kaal Vela</string>
+    <string name="vela_kaal_ratri">Kaal Ratri</string>
+    <string name="polar_message">The Sun does not rise or set at %1$s on this date, so Choghadiya cannot be calculated.</string>
+    <string name="date_banner">%1$s, %2$s %3$s</string>
+    <string name="date_full">%1$s, %2$s %3$s, %4$s</string>
+    <string name="notes_title">Notes</string>
+    <string name="note_timezone">All times are the local time of %1$s (%2$s), adjusted for daylight saving where applicable.</string>
+    <string name="note_sunrise">A Choghadiya day begins at sunrise and continues past midnight until the next sunrise.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+
+    <!-- Qualities -->
+    <string name="quality_best">Best</string>
+    <string name="quality_good">Good</string>
+    <string name="quality_gain">Gain</string>
+    <string name="quality_neutral">Neutral</string>
+    <string name="quality_bad">Bad</string>
+    <string name="quality_loss">Loss</string>
+    <string name="quality_evil">Evil</string>
+
+    <!-- Choghadiya names -->
+    <string name="chog_amrit">Amrit</string>
+    <string name="chog_shubh">Shubh</string>
+    <string name="chog_labh">Labh</string>
+    <string name="chog_char">Char</string>
+    <string name="chog_udveg">Udveg</string>
+    <string name="chog_kaal">Kaal</string>
+    <string name="chog_rog">Rog</string>
+
+    <!-- Planets -->
+    <string name="planet_sun">Sun</string>
+    <string name="planet_moon">Moon</string>
+    <string name="planet_mars">Mars</string>
+    <string name="planet_mercury">Mercury</string>
+    <string name="planet_jupiter">Jupiter</string>
+    <string name="planet_venus">Venus</string>
+    <string name="planet_saturn">Saturn</string>
+
+    <!-- What each Choghadiya is traditionally used for -->
+    <string name="meaning_amrit">Considered the best period, suitable for all kinds of auspicious work.</string>
+    <string name="meaning_shubh">Good for ceremonies, marriage and religious rituals.</string>
+    <string name="meaning_labh">Good for starting a business, education or learning new skills.</string>
+    <string name="meaning_char">Suitable for travel and for work that involves movement.</string>
+    <string name="meaning_udveg">Generally avoided for auspicious work; considered suitable for government-related work.</string>
+    <string name="meaning_kaal">Avoided for auspicious work; traditionally linked with work aimed at accumulating wealth.</string>
+    <string name="meaning_rog">Avoided for auspicious work; traditionally linked with settling disputes and facing competition.</string>
+
+    <!-- Calendar names -->
+    <string-array name="weekdays_short">
+        <item>Sun</item>
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>S</item>
+        <item>M</item>
+        <item>T</item>
+        <item>W</item>
+        <item>T</item>
+        <item>F</item>
+        <item>S</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- Settings -->
+    <string name="settings_language">Choghadiya Language</string>
+    <string name="settings_language_device">Device language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Classic</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_red">Red</string>
+    <string name="theme_green">Green</string>
+    <string name="theme_blue">Blue</string>
+    <string name="settings_muhurat_icon">Choghadiya Muhurat Icon</string>
+    <string name="icon_traditional">Traditional</string>
+    <string name="icon_modern">Modern</string>
+    <string name="settings_clock">Clock Format</string>
+    <string name="clock_24">24 Hour</string>
+    <string name="clock_12">12 Hour</string>
+    <string name="settings_sunrise">Sunrise Type</string>
+    <string name="sunrise_upper">Astronomical</string>
+    <string name="sunrise_centre">Hindu</string>
+    <string name="settings_show_rahu">Show Rahu Kaal and Vela</string>
+    <string name="settings_show_rahu_on">Yes</string>
+    <string name="settings_show_rahu_off">No</string>
+    <string name="settings_city">City Search</string>
+    <string name="settings_add_city">Add New City</string>
+    <string name="settings_add_city_sub">Add Choghadiya City Manually</string>
+    <string name="settings_privacy_choices">Privacy choices</string>
+    <string name="settings_privacy_choices_sub">Manage ad and data consent</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_ok">OK</string>
+
+    <!-- City search &amp; GPS -->
+    <string name="choose_from_title">Choose From</string>
+    <string name="choose_manually">Manually (recommended)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="search_hint">Search city…</string>
+    <string name="gps_field_city">City</string>
+    <string name="gps_field_state">State</string>
+    <string name="gps_field_country">Country</string>
+    <string name="gps_field_latitude">Latitude</string>
+    <string name="gps_field_longitude">Longitude</string>
+    <string name="gps_field_timezone">Olson Timezone</string>
+    <string name="gps_field_elevation">Elevation</string>
+    <string name="gps_field_offset">Timezone Offset</string>
+    <string name="action_save">SAVE</string>
+    <string name="gps_fetching">Fetching GPS location…</string>
+    <string name="gps_permission_required">Location permission is needed to detect your coordinates via GPS.</string>
+    <string name="gps_location_disabled">Device location (GPS) is turned off. Turn it on or enter details below.</string>
+    <string name="gps_unavailable">Could not detect GPS location. Try again or enter details below.</string>
+    <string name="gps_enable_location">Enable GPS</string>
+    <string name="gps_retry">Retry GPS</string>
+    <string name="gps_grant_permission">Allow GPS</string>
+    <string name="gps_error_city">Enter a city name</string>
+    <string name="gps_error_coords">Enter valid non-zero coordinates</string>
+    <string name="global_cities_section">Global search</string>
+    <string name="my_cities">My cities</string>
+    <string name="all_cities">All cities</string>
+    <string name="no_results">No city matches \"%1$s\"</string>
+    <string name="add_city_title">Add City</string>
+    <string name="field_city_name">City name</string>
+    <string name="field_latitude">Latitude (−90 to 90)</string>
+    <string name="field_longitude">Longitude (−180 to 180)</string>
+    <string name="field_timezone">Time zone (e.g. Asia/Kolkata)</string>
+    <string name="error_name">Enter a city name</string>
+    <string name="error_latitude">Enter a latitude between −90 and 90</string>
+    <string name="error_longitude">Enter a longitude between −180 and 180</string>
+    <string name="error_timezone">Choose a valid time zone from the suggestions</string>
+    <string name="action_add">Add</string>
+
+    <!-- Date picker -->
+    <string name="picker_title">Select date</string>
+    <string name="picker_today">Today</string>
+
+    <!-- Understand Choghadiya -->
+    <string name="u_what_title">What is Choghadiya?</string>
+    <string name="u_what_body">Choghadiya is a traditional Vedic method of dividing time to find auspicious moments (muhurat) for beginning any work. The daytime, from sunrise to sunset, is divided into eight equal parts, and the night, from sunset to the next sunrise, into another eight. Each part lasts about four ghati (roughly 90 minutes), which gives the name: chau (four) + ghadiya (ghati). It is also known as Chaturshtika Muhurat.</string>
+    <string name="u_calc_title">How is it calculated?</string>
+    <string name="u_calc_body">Choghadiya depends on the actual sunrise and sunset at your location, so the length of each part changes with the city and the season. This app calculates sunrise and sunset for the selected city, divides the daytime and the night into eight equal parts each, and gives every part its Choghadiya according to the weekday.</string>
+    <string name="u_types_title">The seven Choghadiya</string>
+    <string name="u_planet">Ruling planet: %1$s</string>
+    <string name="u_order_title">Order of the Choghadiya</string>
+    <string name="u_order_body">Each Choghadiya is ruled by a planet. The first and the last daytime Choghadiya are ruled by the lord of the weekday – for example Udveg (Sun) on Sunday and Amrit (Moon) on Monday. The other parts follow a fixed cyclic order of planets, and the night has its own fixed sequence.</string>
+    <string name="u_rahu_title">Rahu Kaal</string>
+    <string name="u_rahu_body">Rahu Kaal is one eighth of the daytime that is considered inauspicious for starting new work. Its position changes with the weekday (see the table below). When an auspicious Choghadiya falls in Rahu Kaal, many people prefer to avoid it, especially in South India.</string>
+    <string name="u_vela_title">Vaar Vela, Kaal Vela and Kaal Ratri</string>
+    <string name="u_vela_body">Vaar Vela and Kaal Vela are parts of the daytime, and Kaal Ratri is a part of the night, that are traditionally considered unfavourable for auspicious (mangalik) work. Even a good Choghadiya is usually skipped when it overlaps one of them. The app marks them on the timings list when \"Show Rahu Kaal and Vela\" is turned on in Settings.</string>
+    <string name="u_table_title">Weekday reference (part of the day or night, 1–8)</string>
+    <string name="u_table_weekday">Day</string>
+    <string name="u_choose_title">How to choose a good time</string>
+    <string name="u_choose_body">Prefer Amrit, Shubh and Labh for important beginnings, and Char for travel. Avoid Udveg, Kaal and Rog for auspicious work, and also skip any part marked Rahu Kaal, Vaar Vela, Kaal Vela or Kaal Ratri. For major events such as a marriage, consult a qualified astrologer, who will also consider tithi, nakshatra and other factors.</string>
+    <string name="u_app_title">Reading this app</string>
+    <string name="u_app_body">Green parts are auspicious, grey is neutral and red is inauspicious. The highlighted row marked \"Now\" is the running Choghadiya, and the banner at the top counts down to its end. Use the arrows or weekday tabs to see other days, the calendar icon to pick any date, and the city bar to change the location.</string>
+    <string name="u_disclaimer_title">Please note</string>
+    <string name="u_disclaimer_body">Choghadiya is part of traditional belief. The timings are calculated astronomically and are usually accurate to about a minute, but they are meant for general guidance only.</string>
+
+    <!-- About -->
+    <string name="about_version">Version %1$s (%2$s)</string>
+    <string name="about_developer">Developed by %1$s</string>
+    <string name="about_app_title">About this app</string>
+    <string name="about_app_body">Choghadiya shows the auspicious and inauspicious periods of the day and night for any city, based on its local sunrise and sunset. It also marks Rahu Kaal, Vaar Vela, Kaal Vela and Kaal Ratri, and shows a live countdown for the running Choghadiya.</string>
+    <string name="about_features_title">Features</string>
+    <string-array name="about_features">
+        <item>Day and night Choghadiya for any date</item>
+        <item>Running Choghadiya with a live countdown</item>
+        <item>Rahu Kaal, Vaar Vela, Kaal Vela and Kaal Ratri markers</item>
+        <item>Built-in Indian and world cities, plus your own locations</item>
+        <item>English and 22 Indian languages</item>
+        <item>12-hour or 24-hour clock, light and dark themes</item>
+        <item>Works completely offline</item>
+    </string-array>
+    <string name="about_calc_title">How timings are calculated</string>
+    <string name="about_calc_body">Sunrise and sunset are calculated on your device with standard astronomical equations (the NOAA solar position algorithm), using the city\'s latitude, longitude and time zone, including daylight saving time. In Settings you can choose whether sunrise is the moment the upper edge or the centre of the Sun reaches the horizon.</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy_body">Choghadiya needs no account. To keep the app free, it shows ads from Google AdMob and uses Google Firebase and AppsFlyer to measure usage, crashes, ad performance and how people find the app. These services may process your device’s advertising ID, approximate location from your IP address and usage data. Your cities and settings stay on your device. Where required by law, you can change your choices in Settings → Privacy choices.</string>
+    <string name="about_disclaimer_title">Disclaimer</string>
+    <string name="about_disclaimer_body">Choghadiya timings are based on traditional beliefs and are provided for general information only. Use your own judgement or consult an expert before making important decisions.</string>
+    <string name="about_contact_title">Contact and support</string>
+    <string name="about_email">Email us</string>
+    <string name="about_rate">Rate on Google Play</string>
+    <string name="about_share">Share with friends</string>
+    <string name="about_more_apps">More apps from %1$s</string>
+    <string name="about_licenses_title">Open-source software</string>
+    <string name="about_licenses_body">Built with Jetpack Compose, AndroidX and Material Design icons by Google, licensed under the Apache License 2.0.</string>
+    <string name="about_copyright">© %1$s %2$s. All rights reserved.</string>
+    <string name="places_section">Places in India</string>
+    <string name="places_more">Showing %1$s of %2$s places. Type more letters, or add the state or district, for example “Rampur Bareilly”.</string>
+    <string name="places_loading">Searching places in India…</string>
+    <string name="add_city_nearest">Nearest place: %1$s (%2$s km)</string>
+    <string name="add_city_tz_auto">Time zone detected automatically: %1$s</string>
+    <string name="add_city_tz_mismatch">This time zone differs by %1$s hours from the local solar time at these coordinates. Please check the longitude and time zone.</string>
+    <string name="add_city_outside_india">These coordinates are outside India, but the time zone is Indian Standard Time.</string>
+    <string name="error_zero_coordinates">Latitude 0, longitude 0 is in the ocean. Enter the real coordinates.</string>
+    <string name="about_data_title">Place data</string>
+    <string name="about_data_body">Names, districts, states and coordinates of places in India are from GeoNames (www.geonames.org), licensed under Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). The data has been filtered and converted for offline use. GeoNames provides it “as is”, without warranty.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">Get Started</string>
+    <string name="onb_continue">Continue</string>
+    <string name="onb_finish">Start Using Choghadiya</string>
+    <string name="onb_welcome_sample_title">Daily Muhurat &amp; Timings</string>
+    <string name="onb_feat_timings_title">Accurate Solar Timings &amp; Live Timer</string>
+    <string name="onb_feat_timings_desc">Offline NOAA sunrise and sunset with Day/Night Choghadiya, Rahu Kaal and Vela alerts.</string>
+    <string name="onb_feat_lang_title">23 Languages, Instant Switch</string>
+    <string name="onb_feat_lang_desc">English and 22 Indian languages that update immediately across the app.</string>
+    <string name="onb_feat_city_title">All-India Offline Cities &amp; GPS</string>
+    <string name="onb_feat_city_desc">Over 500,000 Indian cities, towns and villages offline with smart GPS lookup.</string>
+    <string name="onb_lang_title">Choose Your Language</string>
+    <string name="onb_lang_subtitle">Select your preferred language. Changes apply immediately, offline.</string>
+    <string name="onb_lang_search_hint">Search language…</string>
+    <string name="onb_lang_no_results">No language matches \"%1$s\"</string>
+    <string name="onb_city_title">Select Your City</string>
+    <string name="onb_city_subtitle">Allow location access to detect your city automatically, or decline to use Mumbai by default.</string>
+    <string name="onb_city_detecting">Detecting your city from mobile location…</string>
+    <string name="onb_city_detected_badge">Auto-detected via mobile location</string>
+    <string name="onb_city_default_badge">Default city selected</string>
+    <string name="onb_city_manual_badge">Selected city</string>
+    <string name="onb_city_denied_note">Location permission declined — Mumbai, India is automatically selected as the default city.</string>
+    <string name="onb_city_gps_off_note">Mobile GPS is turned off or unavailable — Mumbai, India is selected as default.</string>
+    <string name="onb_city_allow_btn">Allow Location</string>
+    <string name="onb_city_manual_toggle">Choose City Manually</string>
+    <string name="onb_city_hide_manual">Hide Manual Search</string>
+</resources>

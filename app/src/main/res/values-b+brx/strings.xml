@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bodo (Devanagari). Needs review by a native speaker before release. -->
+<resources>
+    <string name="app_name">चौघड़िया</string>
+    <string name="app_tagline">सानफ्रोमनि मंगल मुहूर्त</string>
+    <string name="title_settings">सेटिंग</string>
+    <string name="title_city_search">नगर सायख</string>
+    <string name="title_understand">चौघड़िया बुजि</string>
+    <string name="title_about">एपनि सोमोन्दै</string>
+    <string name="drawer_home">दिनैनि चौघड़िया</string>
+    <string name="drawer_like">चौघड़िया मोजां मोन</string>
+    <string name="drawer_share">चौघड़िया रान</string>
+    <string name="drawer_rate">चौघड़ियाखौ रेटिं हो</string>
+    <string name="drawer_feedback">बुंफोरलाय दिहुन</string>
+    <string name="drawer_more_apps">गुबुन एप</string>
+    <string name="drawer_version">संस्करन %1$s</string>
+    <string name="menu_settings">सेटिंग</string>
+    <string name="menu_today">दिनैआव थां</string>
+    <string name="menu_choose_date">तारिख सायख</string>
+    <string name="menu_change_city">नगर सोलाय</string>
+    <string name="menu_understand">चौघड़िया बुजि</string>
+    <string name="menu_share">एप रान</string>
+    <string name="menu_exit">ओंखार</string>
+    <string name="cd_open_menu">नेभिगेसन मेनु खेव</string>
+    <string name="cd_back">उनथिं</string>
+    <string name="cd_more">गुबुन बिसायखथि</string>
+    <string name="cd_choose_date">तारिख सायख</string>
+    <string name="cd_previous_day">सिगांनि सान</string>
+    <string name="cd_next_day">उननि सान</string>
+    <string name="cd_clear">सिखार</string>
+    <string name="cd_selected">सायखजानाय</string>
+    <string name="cd_delete_city">%1$s खोमोर</string>
+    <string name="cd_scroll_list">सायाव एबा गाहायाव स्क्र’ल खालाम</string>
+    <string name="cd_app_logo">चौघड़िया लोगो</string>
+    <string name="like_title">चौघड़िया मोजां मोनो?</string>
+    <string name="like_message">एपखौ बाहायनायनि थाखाय साबायखर! मोनसे रेटिं एबा राननायआ गोबां सुबुंखौ बेखौ नागिरना मोनथोनो मदद होयो।</string>
+    <string name="like_rate">दानो रेटिं हो</string>
+    <string name="like_share">रान</string>
+    <string name="like_later">दानो नङा</string>
+    <string name="share_message">%1$s – नोंथांनि नगरनि थाखाय सानफ्रोमनि चौघड़िया, राहु काल आरो वेलानि समाव। डाउनल’ड खालाम: %2$s</string>
+    <string name="share_chooser_title">बेनि गेजेरजों रान</string>
+    <string name="feedback_subject">%1$s बुंफोरलाय (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nडिभाइस: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">बे खामानिखौ जाफुंनो जेबो एप मोनाखै</string>
+    <string name="day_choghadiya">सानजोंनि चौघड़िया</string>
+    <string name="night_choghadiya">हरनि चौघड़िया</string>
+    <string name="sunrise_at">सान ओखांनाय %1$s</string>
+    <string name="sunset_at">सान हाबनाय %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">दानो</string>
+    <string name="rahu_kaal">राहु काल</string>
+    <string name="vela_vaar">वार वेला</string>
+    <string name="vela_kaal">काल वेला</string>
+    <string name="vela_kaal_ratri">काल रात्रि</string>
+    <string name="polar_message">बे तारिखाव %1$s आव सान ओखांनाय एबा हाबनाय जायाखै, बेखायनो चौघड़िया हिसाब खालामनो हाया।</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">नोट</string>
+    <string name="note_timezone">गासै समा %1$s (%2$s) नि थाखोनि समा बादि, आरो जेराव गोनां, डेलाइट सेभिं बादि रोखा खालामनाय।</string>
+    <string name="note_sunrise">चौघड़ियानि सानआ सान ओखांनायजों जागायो आरो हरखाबु बारलांनानै उननि सान ओखांनाय सिम थायो।</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">सबथेबो मोजां</string>
+    <string name="quality_good">मोजां</string>
+    <string name="quality_gain">मुनाफा</string>
+    <string name="quality_neutral">साधारन</string>
+    <string name="quality_bad">गाज्रि</string>
+    <string name="quality_loss">खहा</string>
+    <string name="quality_evil">अनिष्ट</string>
+    <string name="chog_amrit">अमृत</string>
+    <string name="chog_shubh">शुभ</string>
+    <string name="chog_labh">लाभ</string>
+    <string name="chog_char">चर</string>
+    <string name="chog_udveg">उद्वेग</string>
+    <string name="chog_kaal">काल</string>
+    <string name="chog_rog">रोग</string>
+    <string name="planet_sun">सान</string>
+    <string name="planet_moon">आखाय (चन्द्र)</string>
+    <string name="planet_mars">मंगल</string>
+    <string name="planet_mercury">बुध</string>
+    <string name="planet_jupiter">बृहस्पति</string>
+    <string name="planet_venus">शुक्र</string>
+    <string name="planet_saturn">शनि</string>
+    <string name="meaning_amrit">सबथेबो मोजां समा, गासै रोखोमनि मंगल खामानिनि थाखाय बेहेमा।</string>
+    <string name="meaning_shubh">फोरबो, हाबा आरो धोरोमारि खामानिनि थाखाय मोजां।</string>
+    <string name="meaning_labh">बेपार, सोलोंथाय एबा गोदान गुण सोलोंनाय जागायनो मोजां।</string>
+    <string name="meaning_char">लामा थांनाय आरो थां-फैनाय खामानिनि थाखाय बेहेमा।</string>
+    <string name="meaning_udveg">मंगल खामानियाव जायगा होनाय जाया; सरकारि खामानिनि थाखाय मोजां होनना मोनो।</string>
+    <string name="meaning_kaal">मंगल खामानियाव जायगा होनाय जाया; थाखोमानि बादि धोन बुथुमनाय खामानिजों सोमोन्दो गोनां।</string>
+    <string name="meaning_rog">मंगल खामानियाव जायगा होनाय जाया; थाखोमानि बादि दाबाय मिजिं खालामनाय आरो फारि बायनायजों सोमोन्दो गोनां।</string>
+    <string-array name="weekdays_short">
+        <item>रबि</item>
+        <item>सम</item>
+        <item>मंगल</item>
+        <item>बुद</item>
+        <item>बिस्थि</item>
+        <item>सुक्रु</item>
+        <item>सुनि</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>रबिबार</item>
+        <item>समबार</item>
+        <item>मंगलबार</item>
+        <item>बुदबार</item>
+        <item>बिस्थिबार</item>
+        <item>सुक्रुबार</item>
+        <item>सुनिबार</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>र</item>
+        <item>स</item>
+        <item>मं</item>
+        <item>बु</item>
+        <item>बि</item>
+        <item>सु</item>
+        <item>सु</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>जानुवारि</item>
+        <item>फेब्रुवारि</item>
+        <item>मार्स</item>
+        <item>एप्रिल</item>
+        <item>मे</item>
+        <item>जुन</item>
+        <item>जुलाइ</item>
+        <item>आगस्ट</item>
+        <item>सेप्टेम्बर</item>
+        <item>अक्टोबर</item>
+        <item>नभेम्बर</item>
+        <item>डिसेम्बर</item>
+    </string-array>
+    <string name="settings_language">राव</string>
+    <string name="settings_language_device">डिभाइसनि राव</string>
+    <string name="settings_theme">थिम</string>
+    <string name="theme_system">सिस्टेम बादि</string>
+    <string name="theme_light">क्लासिक</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_red">गोजा</string>
+    <string name="theme_green">सोमखों</string>
+    <string name="theme_blue">निला</string>
+    <string name="settings_muhurat_icon">चौघड़िया मुहूर्त आइकन</string>
+    <string name="icon_traditional">थाखोमानि</string>
+    <string name="icon_modern">गोदान</string>
+    <string name="settings_clock">घड़ि फरमेट</string>
+    <string name="clock_24">24 घन्टा</string>
+    <string name="clock_12">12 घन्टा</string>
+    <string name="settings_sunrise">सान ओखांनायनि बुंफोरनाय</string>
+    <string name="sunrise_upper">ज्योतिर्विज्ञान</string>
+    <string name="sunrise_centre">हिन्दु</string>
+    <string name="settings_show_rahu">राहु काल आरो वेला दिन्थि</string>
+    <string name="settings_show_rahu_on">नंगौ</string>
+    <string name="settings_show_rahu_off">नङा</string>
+    <string name="settings_city">नगर</string>
+    <string name="settings_add_city">गोदान नगर दाजाब</string>
+    <string name="settings_add_city_sub">अक्षांश, देशान्तर आरो टाइम जन हाबहो</string>
+    <string name="settings_privacy_choices">गुप्तथानि सायखनाय</string>
+    <string name="settings_privacy_choices_sub">फोरमायथि आरो डेटा गनायथि सुमाथि</string>
+    <string name="dialog_cancel">नेवसि</string>
+    <string name="dialog_ok">जाबाय</string>
+    <string name="search_hint">नगर नागिर</string>
+    <string name="my_cities">आंनि नगरफोर</string>
+    <string name="all_cities">गासै नगर</string>
+    <string name="no_results">“%1$s” जों गोरोबनाय जेबो नगर गैया</string>
+    <string name="add_city_title">नगर दाजाब</string>
+    <string name="field_city_name">नगरनि मुं</string>
+    <string name="field_latitude">अक्षांश (−90 निफ्राय 90)</string>
+    <string name="field_longitude">देशान्तर (−180 निफ्राय 180)</string>
+    <string name="field_timezone">टाइम जन (बिदिन्थि Asia/Kolkata)</string>
+    <string name="error_name">नगरनि मुं हाबहो</string>
+    <string name="error_latitude">−90 आरो 90 नि गेजेरनि अक्षांश हाबहो</string>
+    <string name="error_longitude">−180 आरो 180 नि गेजेरनि देशान्तर हाबहो</string>
+    <string name="error_timezone">बुथायनाय फारिनिफ्राय मोनसे थार टाइम जन सायख</string>
+    <string name="action_add">दाजाब</string>
+    <string name="picker_title">तारिख सायख</string>
+    <string name="picker_today">दिनै</string>
+    <string name="u_what_title">चौघड़िया मा?</string>
+    <string name="u_what_body">चौघड़िया जोबथा समाखौ रानथिनायनि मोनसे थाखोमानि वैदिक आदब, जेनि गेजेरजों जायखिजाया खामानि जागायनायनि मंगल मुहूर्त मिथिनो हायो। सान ओखांनाय निफ्राय सान हाबनाय सिम सानखौ दैनथि समान बाहागोआव आरो सान हाबनाय निफ्राय उननि सान ओखांनाय सिम हरखौबो दैनथि बाहागोआव रानो। मोनफ्रोम बाहागोआ मोनब्रै घड़ि (मोटामुटि 90 मिनिट) थायो, बेखायनो बेनि मुं: चौ (ब्रै) + घड़िया (घड़ि)। बेखौ चतुर्ष्टिका मुहूर्त होनना बुङो।</string>
+    <string name="u_calc_title">बेखौ माबोरै हिसाब खालामो?</string>
+    <string name="u_calc_body">चौघड़िया नोंथांनि जायगानि थार सान ओखांनाय आरो सान हाबनायनि सायाव आथोन लायो, बेखायनो मोनफ्रोम बाहागोनि गोलाव नगर आरो बोथोर समाजों सोलायो। बे एपआ सायखनाय नगरनि सान ओखांनाय आरो हाबनाय हिसाब खालामो, सान आरो हरखौ दैनथि दैनथि समान बाहागोआव रानो आरो बार बादि मोनफ्रोम बाहागोखौ बेनि चौघड़िया होयो।</string>
+    <string name="u_types_title">स्नि चौघड़िया</string>
+    <string name="u_planet">गिरि ग्रह: %1$s</string>
+    <string name="u_order_title">चौघड़ियानि फारि</string>
+    <string name="u_order_body">मोनफ्रोम चौघड़ियानि मोनसे गिरि ग्रह थायो। साननि गिबि आरो जोबथा चौघड़िया बारनि गिरियाव थायो – बिदिन्थि रबिबारआव उद्वेग (सान) आरो समबारआव अमृत (चन्द्र)। गोबां बाहागोफोरा ग्रहफोरनि मोनसे थि बेंखन फारिआव फैयो, आरो हरनि गावनि गुबुन थि फारि थायो।</string>
+    <string name="u_rahu_title">राहु काल</string>
+    <string name="u_rahu_body">राहु काल जाबाय साननि दैनथि बाहागोनि मोनसे बाहागो, जेखौ गोदान खामानि जागायनो अमंगल होनना मोनो। बेनि जायगा बार बादि सोलायो (गाहायनि फारिलाइ नाय)। जेब्ला मोनसे मंगल चौघड़िया राहु कालाव गोग्लैयो, गोबां सुबुं, जोबोद दक्षिण भारतआव, बेखौ हेंथानो मोजां मोनो।</string>
+    <string name="u_vela_title">वार वेला, काल वेला आरो काल रात्रि</string>
+    <string name="u_vela_body">वार वेला आरो काल वेला साननि बाहागो आरो काल रात्रि हरनि मोनसे बाहागो, जेफोरखौ थाखोमानि बादि मंगल खामानिनि थाखाय गाज्रि होनना मोनो। बेफोरनि जायखिजाया मोनसेजों लोगोसे जायोब्ला मोजां चौघड़ियाखौबो गोबांसिनो नागारो। सेटिंगआव “राहु काल आरो वेला दिन्थि” खेवनानै थायोब्ला एपआ बेफोरखौ समानि फारिलाव सिन खालामो।</string>
+    <string name="u_table_title">बार बादि सोमोन्दो (सान एबा हरनि बाहागो, 1–8)</string>
+    <string name="u_table_weekday">बार</string>
+    <string name="u_choose_title">मोजां समा माबोरै सायखो</string>
+    <string name="u_choose_body">गेदेर जागायनायनि थाखाय अमृत, शुभ आरो लाभखौ, आरो लामा थांनायनि थाखाय चरखौ गिबि हो। मंगल खामानिनि थाखाय उद्वेग, काल आरो रोगखौ हेंथा, आरो राहु काल, वार वेला, काल वेला एबा काल रात्रि सिन गोनां बाहागोफोरखौबो नागार। हाबानि बादि गेदेर फोरबोनि थाखाय मोनसे गोरोबथि ज्योतिषनिफ्राय बुद्धि ला, जायो तिथि, नक्षत्र आरो गुबुन मुवाफोरखौबो सानगोन।</string>
+    <string name="u_app_title">बे एपखौ माबोरै फरायो</string>
+    <string name="u_app_body">सोमखों बाहागोफोरा मंगल, धूसर साधारन आरो गोजा अमंगल। “दानो” लिरनाय सोरां सारिया थाबायदों चौघड़िया, आरो सायाव थानाय बेनारआ बेयो जोबनाय सिम उल्टा हिसाब दिन्थियो। गुबुन सान नायनो थिर एबा बार टेब, जायखिजाया तारिख सायखनो केलेन्डार आइकन आरो जायगा सोलायनो नगर पट्टि बाहाय।</string>
+    <string name="u_disclaimer_title">अननानै गोसो हो</string>
+    <string name="u_disclaimer_body">चौघड़िया थाखोमानि सिनायथिनि मोनसे बाहागो। समाफोरखौ ज्योतिर्विज्ञान बादि हिसाब खालामो आरो गोबांसिनो मोनसे मिनिट सिम थार जायो, नाथाय बेफोरा साधारन लामा दिन्थिनायनि थाखायल’।</string>
+    <string name="about_version">संस्करन %1$s (%2$s)</string>
+    <string name="about_developer">%1$s नि बानायनाय</string>
+    <string name="about_app_title">बे एपनि सोमोन्दै</string>
+    <string name="about_app_body">चौघड़ियाआ जायखिजाया नगरनि थाखोनि सान ओखांनाय आरो हाबनायनि आथोनाव सान आरो हरनि मंगल आरो अमंगल समा दिन्थियो। बेयो राहु काल, वार वेला, काल वेला आरो काल रात्रिखौबो सिन खालामो आरो थाबायदों चौघड़ियानि लाइभ उल्टा हिसाब दिन्थियो।</string>
+    <string name="about_features_title">आखुथाय</string>
+    <string-array name="about_features">
+        <item>जायखिजाया तारिखनि सान आरो हरनि चौघड़िया</item>
+        <item>लाइभ उल्टा हिसाबजों थाबायदों चौघड़िया</item>
+        <item>राहु काल, वार वेला, काल वेला आरो काल रात्रिनि सिन</item>
+        <item>भारत आरो मुलुगनि नगरफोर, आरो नोंथांनि गावनि जायगाफोर</item>
+        <item>इंराजि आरो 22 भारतनि रावफोर</item>
+        <item>12 एबा 24 घन्टानि घड़ि, लाइट आरो डार्क थिम</item>
+        <item>आबुं अफलाइनाव खामानि मावो</item>
+    </string-array>
+    <string name="about_calc_title">समाफोरखौ माबोरै हिसाब खालामो</string>
+    <string name="about_calc_body">सान ओखांनाय आरो हाबनायखौ नोंथांनि डिभाइसआवनो मानक ज्योतिर्विज्ञान समीकरन (NOAA साननि जायगा एल्गोरिदम) जों, नगरनि अक्षांश, देशान्तर आरो टाइम जन, डेलाइट सेभिं लोगोसे, बाहायनानै हिसाब खालामो। साननि सायाव थानाय सिमा एबा गेजेरआ हाथाय सिमाआव सौहोनाय समाखौ सान ओखांनाय होनना मोनगोन, बेखौ सेटिंगआव सायखनो हायो।</string>
+    <string name="about_privacy_title">गुप्त बिबुंथि</string>
+    <string name="about_privacy_body">चौघड़ियानि थाखाय जेबो एकाउन्ट नांगा। एपखौ बेसेन गैयै दोनथाखाय बेयाव Google AdMob नि फोरमायथि दिन्थियो, आरो बाहायनाय, क्रैश, फोरमायथिनि खामानि आरो सुबुंफोरा एपखौ माबोरै मोनो बेखौ सुंथाय होनो Google Firebase आरो AppsFlyer बाहायो। बे सेवाफोरा नोंथांनि डिभाइसनि फोरमायथि ID, नोंथांनि IP ठिकानानिफ्राय गोनांथि जायगा आरो बाहायनाय डेटाखौ प्रसेस खालामनो हायो। नोंथांनि नगर आरो सेटिंगफोरा नोंथांनि डिभाइसआवनो थायो। जेराव आइननि गोनांथि जायो, नोंथाङा सेटिंग → गुप्तथानि सायखनाय आव नोंथांनि सायखनायखौ सोलायनो हागौ।</string>
+    <string name="about_disclaimer_title">दायित्व नेवसिनाय</string>
+    <string name="about_disclaimer_body">चौघड़ियानि समाफोरा थाखोमानि सिनायथिनि सायाव आथोन लानाय आरो साधारन मोनदांथिनि थाखायल’ होनाय। गेदेर फैसला लाखांनो सिगां नोंथांनि गावनि बुद्धि बाहाय एबा मोनसे गियानि सुबुंनिफ्राय बुद्धि ला।</string>
+    <string name="about_contact_title">सोमोन्दो आरो मदद</string>
+    <string name="about_email">जोंनो इमेल दिहुन</string>
+    <string name="about_rate">Google Play आव रेटिं हो</string>
+    <string name="about_share">लोगोफोरजों रान</string>
+    <string name="about_more_apps">%1$s नि गुबुन एपफोर</string>
+    <string name="about_licenses_title">खेवनाय सोर्स सफ्टवेयार</string>
+    <string name="about_licenses_body">Google नि Jetpack Compose, AndroidX आरो Material Design आइकनजों बानायनाय, जेफोरा Apache License 2.0 नि सिङाव लाइसेन्स मोननाय।</string>
+    <string name="about_copyright">© %1$s %2$s. गासै मोनथाय रैखाथि।</string>
+    <string name="places_section">भारतनि जायगाफोर</string>
+    <string name="places_more">%2$s निफ्राय %1$s जायगा दिन्थिनो जादों। गुबुन हांखो लिर एबा राज्य एबा जिला दाजाब, बिदिन्थि “Rampur Bareilly”।</string>
+    <string name="places_loading">भारतनि जायगाफोर नागिरनो जादों…</string>
+    <string name="add_city_nearest">खाथियाव थानाय जायगा: %1$s (%2$s किमि)</string>
+    <string name="add_city_tz_auto">टाइम जनखौ गावनोगाव मिथिनाय जादों: %1$s</string>
+    <string name="add_city_tz_mismatch">बे टाइम जनआ बे अक्षांश-देशान्तरनि थाखोनि साननि समानिफ्राय %1$s घन्टा आलादा। अननानै देशान्तर आरो टाइम जनखौ नायफिन।</string>
+    <string name="add_city_outside_india">बे अक्षांश-देशान्तरफोरा भारतनि बाहेराव, नाथाय टाइम जनआ भारतनि मानक समा।</string>
+    <string name="error_zero_coordinates">अक्षांश 0, देशान्तर 0 आ दैमानाव। थार अक्षांश-देशान्तर हाबहो।</string>
+    <string name="about_data_title">जायगानि डेटा</string>
+    <string name="about_data_body">भारतनि जायगाफोरनि मुं, जिला, राज्य आरो अक्षांश-देशान्तर GeoNames (www.geonames.org) निफ्राय लानाय, जेफोरा Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) नि सिङाव लाइसेन्स मोननाय। डेटाखौ अफलाइन बाहायनायनि थाखाय सायखनानै सोलायनाय जादों। GeoNames आ बेखौ जेबो गारान्टि गैयाबालानो “जेरै दं बेरै” होयो।</string>
+    <string name="title_gps_location">GPS जायगा</string>
+    <string name="choose_from_title">बेनिफ्राय सायख</string>
+    <string name="choose_manually">गाव (बुथायनाय)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">नगर</string>
+    <string name="gps_field_state">राज्य</string>
+    <string name="gps_field_country">हादर</string>
+    <string name="gps_field_latitude">अक्षांश</string>
+    <string name="gps_field_longitude">देशान्तर</string>
+    <string name="gps_field_timezone">टाइम जन (Olson)</string>
+    <string name="gps_field_elevation">गोजौथि</string>
+    <string name="gps_field_offset">टाइम जन आलादा</string>
+    <string name="action_save">थिना दोन</string>
+    <string name="gps_fetching">GPS जायगा लाबोनो जादों…</string>
+    <string name="gps_permission_required">GPS जों नोंथांनि अक्षांश-देशान्तर मिथिनो जायगानि गनायथि नांगौ।</string>
+    <string name="gps_location_disabled">डिभाइसनि जायगा (GPS) बन्द दं। बेखौ खेव एबा गाहायाव बिबुंथि हाबहो।</string>
+    <string name="gps_unavailable">GPS जायगा मिथिनो हायाखै। फिन नाजा एबा गाहायाव बिबुंथि हाबहो।</string>
+    <string name="gps_enable_location">GPS खेव</string>
+    <string name="gps_retry">GPS फिन नाजा</string>
+    <string name="gps_grant_permission">GPS नि गनायथि हो</string>
+    <string name="gps_error_city">नगरनि मुं हाबहो</string>
+    <string name="gps_error_coords">थार आरो लाथो नङै अक्षांश-देशान्तर हाबहो</string>
+    <string name="global_cities_section">मुलुगआव नागिरनाय</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">जागायनाय</string>
+    <string name="onb_continue">लांबाय था</string>
+    <string name="onb_finish">चोघडिया बाहायनाय जागाय</string>
+    <string name="onb_welcome_sample_title">सफ्रोम साननि मुहुर्त आरो सम</string>
+    <string name="onb_feat_timings_title">थार सान सम आरो लाइभ टाइमार</string>
+    <string name="onb_feat_timings_desc">अफलाइन NOAA सान ओंखार-हाबनायजों सान-हर चोघडिया, राहु काल आरो वेला।</string>
+    <string name="onb_feat_lang_title">23 राव, थाबैनो सोलायनाय</string>
+    <string name="onb_feat_lang_desc">इंराजि आरो 22 भारतारि रावआव थाबैनो अफलाइन सोलाय।</string>
+    <string name="onb_feat_city_title">भारतनि अफलाइन नोगोर आरो GPS</string>
+    <string name="onb_feat_city_desc">5,00,000+ भारतारि नोगोर आरो गामिफोर अफलाइन आरो स्मार्ट GPS।</string>
+    <string name="onb_lang_title">नोंथांनि राव सायख</string>
+    <string name="onb_lang_subtitle">नोंथांनि मोजां मोननाय राव सायख। गासै ऐपआव थाबैनो जायो।</string>
+    <string name="onb_lang_search_hint">राव नागिर…</string>
+    <string name="onb_lang_no_results">“%1$s” जों गोरोबनाय राव गैया</string>
+    <string name="onb_city_title">नोंथांनि नोगोर सायख</string>
+    <string name="onb_city_subtitle">नोगोर गावनो मोननो थाखाय जायगा गनायथि हो, एबा मुम्बाइनि थाखाय नङा हो।</string>
+    <string name="onb_city_detecting">मबाइल जायगानिफ्राय नोंथांनि नोगोर नागिरगासिनो दं…</string>
+    <string name="onb_city_detected_badge">मबाइल जायगाजों मोननाय जाबाय</string>
+    <string name="onb_city_default_badge">डिफल्ट नोगोर सायखबाय</string>
+    <string name="onb_city_manual_badge">सायखनाय नोगोर</string>
+    <string name="onb_city_denied_note">जायगा गनायथि होआखै — मुम्बाइ, भारत गावनो डिफल्ट नोगोर सायखबाय।</string>
+    <string name="onb_city_gps_off_note">मबाइल GPS बन्द एबा मोनोयै — मुम्बाइ, भारत सायखबाय।</string>
+    <string name="onb_city_allow_btn">जायगा गनायथि हो</string>
+    <string name="onb_city_manual_toggle">गाव नोगोर सायख</string>
+    <string name="onb_city_hide_manual">नागिरनायखौ दोनखोमा</string>
+</resources>

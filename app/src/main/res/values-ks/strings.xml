@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kashmiri (Perso-Arabic). Needs review by a native speaker before release. -->
+<resources>
+    <string name="app_name">چوگھڑیا</string>
+    <string name="app_tagline">پرٛتھ دۄہَس مُبارک وَقت</string>
+    <string name="title_settings">سیٹِنگ</string>
+    <string name="title_city_search">شہر ژٲرِو</string>
+    <string name="title_understand">چوگھڑیا سمجھِو</string>
+    <string name="title_about">ایپ متعلق</string>
+    <string name="drawer_home">اَزُک چوگھڑیا</string>
+    <string name="drawer_like">چوگھڑیا پسند کٔرِو</string>
+    <string name="drawer_share">چوگھڑیا شیئر کٔرِو</string>
+    <string name="drawer_rate">چوگھڑیاہس ریٹِنگ دِیِو</string>
+    <string name="drawer_feedback">رائے سوزِو</string>
+    <string name="drawer_more_apps">بییہٕ ایپ</string>
+    <string name="drawer_version">ورژن %1$s</string>
+    <string name="menu_settings">سیٹِنگ</string>
+    <string name="menu_today">اَزس پیٹھ گٔژھِو</string>
+    <string name="menu_choose_date">تٲریخ ژٲرِو</string>
+    <string name="menu_change_city">شہر بدلٲوِو</string>
+    <string name="menu_understand">چوگھڑیا سمجھِو</string>
+    <string name="menu_share">ایپ شیئر کٔرِو</string>
+    <string name="menu_exit">نیبر نیرِو</string>
+    <string name="cd_open_menu">نیویگیشن مینو کھولِو</string>
+    <string name="cd_back">پَتھ</string>
+    <string name="cd_more">بییہٕ اختیار</string>
+    <string name="cd_choose_date">تٲریخ ژٲرِو</string>
+    <string name="cd_previous_day">پٔتِم دۄہ</string>
+    <string name="cd_next_day">بییہٕ دۄہ</string>
+    <string name="cd_clear">صاف کٔرِو</string>
+    <string name="cd_selected">ژٲرِتھ</string>
+    <string name="cd_delete_city">%1$s خٲرِج کٔرِو</string>
+    <string name="cd_scroll_list">ہیٚور یا بۄن سکرول کٔرِو</string>
+    <string name="cd_app_logo">چوگھڑیا لوگو</string>
+    <string name="like_title">چوگھڑیا چھُو پسند یِوان؟</string>
+    <string name="like_message">ایپ استعمال کرنہٕ خٲطرٕ شُکریہ! اَکھ ریٹِنگ یا شیئر چھُ زیادٕ لُکن یہِ ژھانڈنَس منٛز مدد کران۔</string>
+    <string name="like_rate">وۄنۍ ریٹِنگ دِیِو</string>
+    <string name="like_share">شیئر کٔرِو</string>
+    <string name="like_later">وۄنۍ نہٕ</string>
+    <string name="share_message">%1$s – تُہٕنٛدِس شہرس خٲطرٕ روزانہٕ چوگھڑیا، راہو کال تہٕ ویلا ہُنٛد وَقت۔ ڈاؤن لوڈ کٔرِو: %2$s</string>
+    <string name="share_chooser_title">اَمہِ ذٔریعہٕ شیئر کٔرِو</string>
+    <string name="feedback_subject">%1$s رائے (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nآلہٕ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">یہِ کٲم پوٗرٕ کرنہٕ خٲطرٕ آیہِ نہٕ کانٛہہ ایپ</string>
+    <string name="day_choghadiya">دۄہٕچ چوگھڑیا</string>
+    <string name="night_choghadiya">راتھٕچ چوگھڑیا</string>
+    <string name="sunrise_at">آفتاب کھسُن %1$s</string>
+    <string name="sunset_at">آفتاب لوسُن %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">وۄنۍ</string>
+    <string name="rahu_kaal">راہو کال</string>
+    <string name="vela_vaar">وار ویلا</string>
+    <string name="vela_kaal">کال ویلا</string>
+    <string name="vela_kaal_ratri">کال راتری</string>
+    <string name="polar_message">یَتھ تٲریخ پیٹھ چھُنہٕ %1$s منٛز آفتاب کھسان نہٕ لوسان، اَمہِ موجوب ہیٚکہِ نہٕ چوگھڑیا ہُنٛد حساب سپدِتھ۔</string>
+    <string name="date_banner">%1$s، %3$s %2$s</string>
+    <string name="date_full">%1$s، %3$s %2$s %4$s</string>
+    <string name="notes_title">نوٹ</string>
+    <string name="note_timezone">سٲری وَقت چھِ %1$s (%2$s) کِس مقٲمی وَقتس مطٲبق، تہٕ یتہِ لاگوٗ گژھہِ، ڈے لائٹ سیوِنگ مطٲبق ٹھیک کرنہٕ آمِت۔</string>
+    <string name="note_sunrise">چوگھڑیاہُک دۄہ چھُ آفتاب کھسنہٕ سٟتۍ شروع گژھان تہٕ اَڈٕ راتہٕ پتہٕ تہِ بییہٕ آفتاب کھسنَس تام روزان۔</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">بہترین</string>
+    <string name="quality_good">جان</string>
+    <string name="quality_gain">فٲیدٕ مند</string>
+    <string name="quality_neutral">عام</string>
+    <string name="quality_bad">خراب</string>
+    <string name="quality_loss">نُقصان دہ</string>
+    <string name="quality_evil">منحوس</string>
+    <string name="chog_amrit">امرت</string>
+    <string name="chog_shubh">شُبھ</string>
+    <string name="chog_labh">لابھ</string>
+    <string name="chog_char">چر</string>
+    <string name="chog_udveg">اُدویگ</string>
+    <string name="chog_kaal">کال</string>
+    <string name="chog_rog">روگ</string>
+    <string name="planet_sun">آفتاب</string>
+    <string name="planet_moon">زوٗن</string>
+    <string name="planet_mars">مریخ (منگل)</string>
+    <string name="planet_mercury">عطارد (بُدھ)</string>
+    <string name="planet_jupiter">مشتری (گُرو)</string>
+    <string name="planet_venus">زہرہ (شُکر)</string>
+    <string name="planet_saturn">زحل (شنی)</string>
+    <string name="meaning_amrit">سارِوے کھۄتہٕ بہترین وَقت، پرٛتھ قسمٕکِس مُبارک کامس خٲطرٕ موزوٗن۔</string>
+    <string name="meaning_shubh">تقریبَن، خانٛدرس تہٕ مذہبی رسمَن خٲطرٕ جان۔</string>
+    <string name="meaning_labh">کاروبار، تعلیم یا نوٚو ہُنر ہیٚچھُن شروع کرنہٕ خٲطرٕ جان۔</string>
+    <string name="meaning_char">سفر تہٕ یُن گژھُن والیٚن کامَن خٲطرٕ موزوٗن۔</string>
+    <string name="meaning_udveg">عام طور مُبارک کامَس منٛز ٹالنہٕ یِوان؛ سرکٲری کامَن خٲطرٕ موزوٗن مانَنہٕ یِوان۔</string>
+    <string name="meaning_kaal">مُبارک کامَس منٛز ٹالنہٕ یِوان؛ روٲیتی طور دولت جمع کرنہٕ والیٚن کامَن سٟتۍ وابستہ۔</string>
+    <string name="meaning_rog">مُبارک کامَس منٛز ٹالنہٕ یِوان؛ روٲیتی طور تنازعہٕ ژھیٚنُن تہٕ مقابلس سٟتۍ وابستہ۔</string>
+    <string-array name="weekdays_short">
+        <item>آتھوار</item>
+        <item>ژندرٕوار</item>
+        <item>بۆموار</item>
+        <item>بۄدوار</item>
+        <item>برٛٮ۪سوار</item>
+        <item>جُمہ</item>
+        <item>بٹوار</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>آتھوار</item>
+        <item>ژندرٕوار</item>
+        <item>بۆموار</item>
+        <item>بۄدوار</item>
+        <item>برٛٮ۪سوار</item>
+        <item>جُمہ</item>
+        <item>بٹوار</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>آ</item>
+        <item>ژ</item>
+        <item>بۆ</item>
+        <item>بۄ</item>
+        <item>برٛ</item>
+        <item>جُ</item>
+        <item>بٹ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>جنوری</item>
+        <item>فروری</item>
+        <item>مارٕچ</item>
+        <item>اپریل</item>
+        <item>مٔیی</item>
+        <item>جوٗن</item>
+        <item>جوٗلایی</item>
+        <item>اگست</item>
+        <item>ستمبر</item>
+        <item>اکتوٗبر</item>
+        <item>نومبر</item>
+        <item>دسمبر</item>
+    </string-array>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_device">آلہٕچ زبان</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="theme_system">سسٹم مطٲبق</string>
+    <string name="theme_light">کلاسک</string>
+    <string name="theme_dark">ڈارک</string>
+    <string name="theme_red">وۄزُل</string>
+    <string name="theme_green">سبز</string>
+    <string name="theme_blue">نیٖل</string>
+    <string name="settings_muhurat_icon">چوگھڑیا مہورت آئیکن</string>
+    <string name="icon_traditional">روٲیتی</string>
+    <string name="icon_modern">جدید</string>
+    <string name="settings_clock">گٔرِ ہُنٛد فارمیٹ</string>
+    <string name="clock_24">24 گٲنٹہٕ</string>
+    <string name="clock_12">12 گٲنٹہٕ</string>
+    <string name="settings_sunrise">آفتاب کھسنُک تعریف</string>
+    <string name="sunrise_upper">فلکیٲتی</string>
+    <string name="sunrise_centre">ہِندوٗ</string>
+    <string name="settings_show_rahu">راہو کال تہٕ ویلا ہٲوِو</string>
+    <string name="settings_show_rahu_on">آ</string>
+    <string name="settings_show_rahu_off">نہ</string>
+    <string name="settings_city">شہر</string>
+    <string name="settings_add_city">نوٚو شہر شٲمِل کٔرِو</string>
+    <string name="settings_add_city_sub">عرض بلد، طول بلد تہٕ ٹایِم زون دٲخِل کٔرِو</string>
+    <string name="settings_privacy_choices">رازداری ہٕنٛد اختیار</string>
+    <string name="settings_privacy_choices_sub">اشتہار تہٕ ڈیٹا ہٕنٛز رضامندی سنبھٲلِو</string>
+    <string name="dialog_cancel">منسوٗخ کٔرِو</string>
+    <string name="dialog_ok">ٹھیک</string>
+    <string name="search_hint">شہر ژھانڈِو</string>
+    <string name="my_cities">مٲنۍ شہر</string>
+    <string name="all_cities">سٲری شہر</string>
+    <string name="no_results">“%1$s” سٟتۍ میلان کانٛہہ شہر چھُنہٕ</string>
+    <string name="add_city_title">شہر شٲمِل کٔرِو</string>
+    <string name="field_city_name">شہرُک ناو</string>
+    <string name="field_latitude">عرض بلد (−90 پیٚٹھٕ 90)</string>
+    <string name="field_longitude">طول بلد (−180 پیٚٹھٕ 180)</string>
+    <string name="field_timezone">ٹایِم زون (مثلن Asia/Kolkata)</string>
+    <string name="error_name">شہرُک ناو دٲخِل کٔرِو</string>
+    <string name="error_latitude">−90 تہٕ 90 درمیان عرض بلد دٲخِل کٔرِو</string>
+    <string name="error_longitude">−180 تہٕ 180 درمیان طول بلد دٲخِل کٔرِو</string>
+    <string name="error_timezone">تجویزَن منٛزٕ ژٲرِو اَکھ صحیح ٹایِم زون</string>
+    <string name="action_add">شٲمِل کٔرِو</string>
+    <string name="picker_title">تٲریخ ژٲرِو</string>
+    <string name="picker_today">اَز</string>
+    <string name="u_what_title">چوگھڑیا کیاہ چھُ؟</string>
+    <string name="u_what_body">چوگھڑیا چھُ وَقت بٲگرنُک اَکھ روٲیتی ویدِک طریقہٕ، یَمہِ سٟتۍ کانٛہہ تہِ کٲم شروع کرنُک مُبارک وَقت (مہورت) معلوم گژھان چھُ۔ آفتاب کھسنہٕ پیٚٹھٕ لوسنَس تام دۄہ چھُ ٲٹھن برابر حِصَن منٛز تہٕ آفتاب لوسنہٕ پیٚٹھٕ بییہٕ کھسنَس تام راتھ تہِ ٲٹھن حِصَن منٛز بٲگرنہٕ یِوان۔ پرٛتھ حِصہٕ چھُ لگ بھگ ژور گٔرِ (تقریباً 90 مِنَٹ)، اَمہِ موجوب پیو یہِ ناو: چو (ژور) + گھڑیا (گٔرِ)۔ اَتھ چھِ چترشٹکا مہورت تہِ ونان۔</string>
+    <string name="u_calc_title">اَمیُک حساب کِتھہٕ پٲٹھۍ چھُ سپدان؟</string>
+    <string name="u_calc_body">چوگھڑیا چھُ تُہٕنٛزِ جایہِ ہِنٛدِس اصلی آفتاب کھسنَس تہٕ لوسنَس پیٹھ منحصر، اَمہِ موجوب چھُ پرٛتھ حِصُک وَقفہٕ شہر تہٕ موسمہٕ سٟتۍ بدلان۔ یہِ ایپ چھےٚ ژٲرِتھ شہرُک آفتاب کھسُن تہٕ لوسُن ژھاران، دۄہ تہٕ راتھ ٲٹھ ٲٹھ برابر حِصَن منٛز بٲگران تہٕ دۄہَس مطٲبق پرٛتھ حِصس تٔمیُک چوگھڑیا دِوان۔</string>
+    <string name="u_types_title">ست چوگھڑیا</string>
+    <string name="u_planet">حٲکِم سیارٕ: %1$s</string>
+    <string name="u_order_title">چوگھڑیا ہٕنٛز ترتیب</string>
+    <string name="u_order_body">پرٛتھ چوگھڑیاہُک چھُ اَکھ حٲکِم سیارٕ۔ دۄہُک گۄڈنیُک تہٕ آخری چوگھڑیا چھُ ہفتہٕکِس دۄہَس ہِنٛدِس حٲکِمُک – مثلن آتھوار اُدویگ (آفتاب) تہٕ ژندرٕوار امرت (زوٗن)۔ باقی حِصہٕ چھِ سیارَن ہٕنٛزِ اَکِس مقررہ گول ترتیبہِ منٛز یِوان، تہٕ راتھ ہٕنٛز چھےٚ پنٕنۍ الگ مقررہ ترتیب۔</string>
+    <string name="u_rahu_title">راہو کال</string>
+    <string name="u_rahu_body">راہو کال چھُ دۄہُک ٲٹھِم حِصہٕ، یُس نوٚو کٲم شروع کرنہٕ خٲطرٕ نامُبارک مانَنہٕ یِوان چھُ۔ اَمِچ جاے چھےٚ ہفتہٕکِس دۄہَس مطٲبق بدلان (بۄنہٕ کِنۍ جدول وُچھِو)۔ ییلہِ کانٛہہ مُبارک چوگھڑیا راہو کالس منٛز یِیہِ، تیلہِ چھِ واریاہ لُکھ، خاص کر دکھنی ہِندوستانس منٛز، سُہ ٹالُن پسند کران۔</string>
+    <string name="u_vela_title">وار ویلا، کال ویلا تہٕ کال راتری</string>
+    <string name="u_vela_body">وار ویلا تہٕ کال ویلا چھِ دۄہٕکۍ حِصہٕ تہٕ کال راتری چھُ راتھ ہُنٛد اَکھ حِصہٕ، یِم روٲیتی طور مُبارک (منگل) کامَن خٲطرٕ ناموافق مانَنہٕ یِوان چھِ۔ اَمَن منٛزٕ کٲنٛسِہ سٟتۍ میلنہٕ پیٹھ چھُ جان چوگھڑیا تہِ اکثر ترٛاونہٕ یِوان۔ سیٹِنگَن منٛز “راہو کال تہٕ ویلا ہٲوِو” چالوٗ آسنہٕ پیٹھ چھےٚ ایپ یِم وَقتَن ہٕنٛزِ فہرستِ منٛز نِشان دِوان۔</string>
+    <string name="u_table_title">دۄہَس مطٲبق حوالہٕ (دۄہ یا راتھ ہُنٛد حِصہٕ، 1–8)</string>
+    <string name="u_table_weekday">دۄہ</string>
+    <string name="u_choose_title">جان وَقت کِتھہٕ پٲٹھۍ ژٲرِو</string>
+    <string name="u_choose_body">اہم شروعاتہِ خٲطرٕ دِیِو امرت، شُبھ تہٕ لابھس، تہٕ سفرس خٲطرٕ چرس ترجیح۔ مُبارک کامَن خٲطرٕ بچِو اُدویگ، کال تہٕ روگہٕ نِشہِ، تہٕ ترٛٲوِو راہو کال، وار ویلا، کال ویلا یا کال راتری والۍ حِصہٕ تہِ۔ خانٛدرٕ ہیٚوٕنٛدِ بٔڑِ تقریبہِ خٲطرٕ ہیٚیِو کٲنٛسِہ قٲبِل جوتشی سٕنٛز صلاح، یُس تِتھی، نکشتر تہٕ بییَن کتھَن پیٹھ تہِ غور کرِ۔</string>
+    <string name="u_app_title">یہِ ایپ کِتھہٕ پٲٹھۍ پرٕو</string>
+    <string name="u_app_body">سبز حِصہٕ چھِ مُبارک، خاکی عام تہٕ وۄزُل نامُبارک۔ “وۄنۍ” لیکھِتھ نُمایاں قطار چھےٚ جٲری چوگھڑیا، تہٕ پیٚٹھِم بینر چھُ تٔمِس ختم گژھنَس تام اُلٹ گِنتی ہاوان۔ بییہٕ دۄہ وُچھنہٕ خٲطرٕ کٔرِو تیٖر یا دۄہٕکۍ ٹیب، کانٛہہ تہِ تٲریخ ژٲرنہٕ خٲطرٕ کیلنڈر آئیکن تہٕ جاے بدلاونہٕ خٲطرٕ شہرٕچ پٔٹۍ استعمال۔</string>
+    <string name="u_disclaimer_title">مہربٲنی کٔرِتھ دِیِو دھیان</string>
+    <string name="u_disclaimer_body">چوگھڑیا چھُ روٲیتی عقیدُک حِصہٕ۔ وَقتَن ہُنٛد حساب چھُ فلکیٲتی طریقہٕ سٟتۍ سپدان تہٕ عام طور تقریباً اَکِس مِنٹس تام صحیح آسان، مگر یِم چھِ صِرف عام رہنُمٲیی خٲطرٕ۔</string>
+    <string name="about_version">ورژن %1$s (%2$s)</string>
+    <string name="about_developer">%1$s سٕنٛز تیار کرٕنٛز</string>
+    <string name="about_app_title">اَمہِ ایپ متعلق</string>
+    <string name="about_app_body">چوگھڑیا چھےٚ کٲنٛسِہ تہِ شہرٕکِس مقٲمی آفتاب کھسنَس تہٕ لوسنَس پیٹھ دۄہ تہٕ راتھ ہٕنٛد مُبارک تہٕ نامُبارک وَقت ہاوان۔ یہِ چھےٚ راہو کال، وار ویلا، کال ویلا تہٕ کال راتری تہِ نِشان دِوان تہٕ جٲری چوگھڑیاہٕچ لایِو اُلٹ گِنتی ہاوان۔</string>
+    <string name="about_features_title">خصوٗصیات</string>
+    <string-array name="about_features">
+        <item>کٲنٛسِہ تہِ تٲریخِ ہُنٛد دۄہ تہٕ راتھ ہُنٛد چوگھڑیا</item>
+        <item>لایِو اُلٹ گِنتی سٟتۍ جٲری چوگھڑیا</item>
+        <item>راہو کال، وار ویلا، کال ویلا تہٕ کال راتری ہٕنٛد نِشان</item>
+        <item>ہِندوستان تہٕ دُنیاہٕچ شہر، سٟتۍ تُہٕنٛز پنٕنۍ جایہِ</item>
+        <item>انگریزی تہٕ 22 ہِندوستٲنی زبانہٕ</item>
+        <item>12 یا 24 گٲنٹن ہٕنٛز گٔرِ، لائٹ تہٕ ڈارک تھیم</item>
+        <item>پوٗرٕ پٲٹھۍ آف لایِن کٲم کران</item>
+    </string-array>
+    <string name="about_calc_title">وَقتَن ہُنٛد حساب کِتھہٕ پٲٹھۍ سپدان</string>
+    <string name="about_calc_body">آفتاب کھسنُک تہٕ لوسنُک حساب چھُ تُہٕنٛدِس آلس پیٹھٕے معیٲری فلکیٲتی مساواتَن (NOAA شمسی مقام الگورتھم) سٟتۍ، شہرُک عرض بلد، طول بلد تہٕ ٹایِم زون، ڈے لائٹ سیوِنگ سمیت، استعمال کٔرِتھ سپدان۔ سیٹِنگَن منٛز ہیٚکِو تُہۍ ژٲرِتھ زِ آفتاب کھسُن ییلہِ مانَو ییلہِ آفتابُک ہیٚرِم کنارٕ یا مرکز افقس واتہِ۔</string>
+    <string name="about_privacy_title">رازداری</string>
+    <string name="about_privacy_body">چوگھڑیا خٲطرٕ چھُنہٕ کانٛہہ کھاتہٕ ضروٗری۔ ایپ مُفت تھاونہٕ خٲطرٕ چھِ اَتھ منٛز Google AdMob کۍ اشتہار ہاونہٕ یِوان، تہٕ استعمال، کریش، اشتہارن ہٕنٛز کارکردگی تہٕ لُکھ کِتھٕ پٲٹھۍ چھِ ایپ لبان یہِ مینٕنہٕ خٲطرٕ چھِ Google Firebase تہٕ AppsFlyer استعمال سپدان۔ یِم سروس ہیٚکن تُہٕنٛدِس آلس ہٕنٛز اشتہٲری ID، تُہٕنٛدِ IP پتہٕ نِشہِ اَنٛدازٕ جاے تہٕ استعمالُک ڈیٹا پراسیس کٔرِتھ۔ تُہٕنٛد شہر تہٕ سیٹِنگ چھِ تُہٕنٛدِس آلس پیٹھٕے روزان۔ یتھ جایہِ قانوٗن ضروٗری کرِ، تتھ جایہِ ہیٚکِو توٚہۍ سیٹِنگ ← رازداری ہٕنٛد اختیار منٛز پنُن انتخاب بدلٲوِتھ۔</string>
+    <string name="about_disclaimer_title">دستبرداری</string>
+    <string name="about_disclaimer_body">چوگھڑیاہٕکۍ وَقت چھِ روٲیتی عقیدَن پیٹھ مبنی تہٕ صِرف عام معلوٗمات خٲطرٕ دِنہٕ آمٕتۍ۔ اہم فیصلہٕ کرنہٕ برونٛہہ کٔرِو پنٕنۍ سمجھ استعمال یا ہیٚیِو کٲنٛسِہ ماہرٕ سٕنٛز صلاح۔</string>
+    <string name="about_contact_title">رابطہٕ تہٕ مدد</string>
+    <string name="about_email">اَسہِ ای میل کٔرِو</string>
+    <string name="about_rate">Google Play پیٹھ ریٹِنگ دِیِو</string>
+    <string name="about_share">دوستَن سٟتۍ شیئر کٔرِو</string>
+    <string name="about_more_apps">%1$s سٕنٛزٕ بییہٕ ایپ</string>
+    <string name="about_licenses_title">اوپن سورس سافٹ ویئر</string>
+    <string name="about_licenses_body">Google سٕنٛدۍ Jetpack Compose، AndroidX تہٕ Material Design آئیکنَو سٟتۍ بنٲومٕژ، یِم Apache License 2.0 تحت لائسنس یافتہٕ چھِ۔</string>
+    <string name="about_copyright">© %1$s %2$s. سٲری حق محفوٗظ۔</string>
+    <string name="places_section">ہِندوستانٕکۍ جایہِ</string>
+    <string name="places_more">%2$s منٛزٕ %1$s جایہِ ہاونہٕ یِوان۔ مزید حروف لیکھِو یا ریاست یا ضلع شٲمِل کٔرِو، مثلن “Rampur Bareilly”۔</string>
+    <string name="places_loading">ہِندوستانٕکۍ جایہِ ژھانڈنہٕ یِوان…</string>
+    <string name="add_city_nearest">نزدیک ترین جاے: %1$s (%2$s کلومیٹر)</string>
+    <string name="add_city_tz_auto">ٹایِم زون آو پانہٕ پانہٕ معلوم: %1$s</string>
+    <string name="add_city_tz_mismatch">یہِ ٹایِم زون چھُ یِمن کوآرڈینیٹَن ہِنٛدِس مقٲمی شمسی وقتہٕ %1$s گٲنٹہٕ الگ۔ مہربٲنی کٔرِتھ طول بلد تہٕ ٹایِم زون وُچھِو۔</string>
+    <string name="add_city_outside_india">یِم کوآرڈینیٹ چھِ ہِندوستانہٕ نیبر، مگر ٹایِم زون چھُ ہِندوستٲنی معیٲری وقت۔</string>
+    <string name="error_zero_coordinates">عرض بلد 0، طول بلد 0 چھُ سمندرس منٛز۔ صحیح کوآرڈینیٹ دٲخِل کٔرِو۔</string>
+    <string name="about_data_title">جایَن ہُنٛد ڈیٹا</string>
+    <string name="about_data_body">ہِندوستانٕچَن جایَن ہٕنٛدۍ ناو، ضلع، ریاست تہٕ کوآرڈینیٹ چھِ GeoNames (www.geonames.org) پیٚٹھٕ نِنہٕ آمٕتۍ، یِم Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) تحت لائسنس یافتہٕ چھِ۔ ڈیٹا چھُ آف لایِن استعمالہٕ خٲطرٕ ژٲرِتھ بدلاونہٕ آمُت۔ GeoNames چھُ یہِ بغیر کانٛہہ ضمانتہٕ “یِتھہٕ پٲٹھۍ چھُ” دِوان۔</string>
+    <string name="title_gps_location">GPS جاے</string>
+    <string name="choose_from_title">اَمہِ منٛزٕ ژٲرِو</string>
+    <string name="choose_manually">پانہٕ (سفارش کرنہٕ آمُت)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">شہر</string>
+    <string name="gps_field_state">ریاست</string>
+    <string name="gps_field_country">مُلک</string>
+    <string name="gps_field_latitude">عرض بلد</string>
+    <string name="gps_field_longitude">طول بلد</string>
+    <string name="gps_field_timezone">ٹایِم زون (Olson)</string>
+    <string name="gps_field_elevation">اوٚچَر</string>
+    <string name="gps_field_offset">ٹایِم زون فرق</string>
+    <string name="action_save">محفوٗظ کٔرِو</string>
+    <string name="gps_fetching">GPS جاے حٲصِل کرنہٕ یِوان…</string>
+    <string name="gps_permission_required">GPS سٟتۍ تُہٕنٛدۍ کوآرڈینیٹ معلوٗم کرنہٕ خٲطرٕ چھےٚ جایہِ ہٕنٛز اجازت ضروٗری۔</string>
+    <string name="gps_location_disabled">آلہٕچ جاے (GPS) چھےٚ بنٛد۔ یہِ کٔرِو آن یا لیٚکھِو بۄنہٕ تفصیل۔</string>
+    <string name="gps_unavailable">GPS جاے آیہِ نہٕ معلوٗم۔ دوبارٕ کوشش کٔرِو یا لیٚکھِو بۄنہٕ تفصیل۔</string>
+    <string name="gps_enable_location">GPS آن کٔرِو</string>
+    <string name="gps_retry">GPS دوبارٕ آزماو</string>
+    <string name="gps_grant_permission">GPS ہٕنٛز اجازت دِیِو</string>
+    <string name="gps_error_city">شہرُک ناو دٲخِل کٔرِو</string>
+    <string name="gps_error_coords">صحیح تہٕ صِفرٕ بغیر کوآرڈینیٹ دٲخِل کٔرِو</string>
+    <string name="global_cities_section">عالمی ژھانڈ</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">شُروع کٔرو</string>
+    <string name="onb_continue">جٲری تھٲوِو</string>
+    <string name="onb_finish">چوگھڑیا شُروع کٔرو</string>
+    <string name="onb_welcome_sample_title">روزانُک مُہُورت تہٕ وقت</string>
+    <string name="onb_feat_timings_title">دُرُست آفتابُک وقت تہٕ لایِو ٹایمَر</string>
+    <string name="onb_feat_timings_desc">آف لایِن NOAA تہٕ دۄہ راتس چوگھڑیا، راہو کال تہٕ ویلا۔</string>
+    <string name="onb_feat_lang_title">23 زبانہٕ، فوری تبدیلی</string>
+    <string name="onb_feat_lang_desc">انگریزی تہٕ 22 ہِندوستٲنؠ زبانن منٛز فوری تبدیلی۔</string>
+    <string name="onb_feat_city_title">سٲرِسٕے بھارتٕکؠ آف لایِن شہر تہٕ GPS</string>
+    <string name="onb_feat_city_desc">5,00,000 کھۄتہٕ زیٛادٕ بھارتی شہر تہٕ گام آف لایِن تہٕ سمارٹ GPS۔</string>
+    <string name="onb_lang_title">پَنٕنؠ زبان ژٲرِو</string>
+    <string name="onb_lang_subtitle">پَنٕنؠ پسندیدہ زبان ژٲرِو۔ تبدیلی چھےٚ فوری طور لاگو گژھان۔</string>
+    <string name="onb_lang_search_hint">زبان ژھانڈِو…</string>
+    <string name="onb_lang_no_results">“%1$s” سۭتؠ مِلن واجٮ۪ن کانٛہہ زبان نٕہ</string>
+    <string name="onb_city_title">پَنُن شہر ژٲرِو</string>
+    <string name="onb_city_subtitle">پَنُن شہر پانہٕ لبنہٕ خٲطرٕ لوکیشنُک اِجازت دِیِو، یا ممبئی خٲطرٕ اِنکار کٔرو۔</string>
+    <string name="onb_city_detecting">موبایِل لوکیشنہٕ پٮ۪ٹھٕ تُہُند شہر لَبنہٕ یِوان…</string>
+    <string name="onb_city_detected_badge">موبایِل لوکیشنہٕ پٮ۪ٹھٕ لَبنہٕ آمُت</string>
+    <string name="onb_city_default_badge">ڈِفالٹ شہر ژارنہٕ آمُت</string>
+    <string name="onb_city_manual_badge">ژارنہٕ آمُت شہر</string>
+    <string name="onb_city_denied_note">لوکیشن اِجازت آو رَد کرنہٕ — ممبئی، بھارت آو پانہٕ ژارنہٕ۔</string>
+    <string name="onb_city_gps_off_note">موبایِل GPS چھُ بَند — ممبئی، بھارت آو ڈِفالٹ ژارنہٕ۔</string>
+    <string name="onb_city_allow_btn">لوکیشن اِجازت دِیِو</string>
+    <string name="onb_city_manual_toggle">دَستی طور شہر ژٲرِو</string>
+    <string name="onb_city_hide_manual">تَلاش چھُپٲوِو</string>
+</resources>

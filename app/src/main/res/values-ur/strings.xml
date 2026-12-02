@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Urdu -->
+<resources>
+    <string name="app_name">چوگھڑیا</string>
+    <string name="app_tagline">ہر دن کے مبارک اوقات</string>
+    <string name="title_settings">ترتیبات</string>
+    <string name="title_city_search">شہر منتخب کریں</string>
+    <string name="title_understand">چوگھڑیا کو سمجھیں</string>
+    <string name="title_about">ایپ کے بارے میں</string>
+    <string name="drawer_home">آج کا چوگھڑیا</string>
+    <string name="drawer_like">چوگھڑیا پسند کریں</string>
+    <string name="drawer_share">چوگھڑیا شیئر کریں</string>
+    <string name="drawer_rate">چوگھڑیا کی درجہ بندی کریں</string>
+    <string name="drawer_feedback">رائے بھیجیں</string>
+    <string name="drawer_more_apps">مزید ایپس</string>
+    <string name="drawer_version">ورژن %1$s</string>
+    <string name="menu_settings">ترتیبات</string>
+    <string name="menu_today">آج پر جائیں</string>
+    <string name="menu_choose_date">تاریخ منتخب کریں</string>
+    <string name="menu_change_city">شہر بدلیں</string>
+    <string name="menu_understand">چوگھڑیا کو سمجھیں</string>
+    <string name="menu_share">ایپ شیئر کریں</string>
+    <string name="menu_exit">باہر نکلیں</string>
+    <string name="cd_open_menu">نیویگیشن مینو کھولیں</string>
+    <string name="cd_back">واپس</string>
+    <string name="cd_more">مزید اختیارات</string>
+    <string name="cd_choose_date">تاریخ منتخب کریں</string>
+    <string name="cd_previous_day">پچھلا دن</string>
+    <string name="cd_next_day">اگلا دن</string>
+    <string name="cd_clear">صاف کریں</string>
+    <string name="cd_selected">منتخب شدہ</string>
+    <string name="cd_delete_city">%1$s حذف کریں</string>
+    <string name="cd_scroll_list">اوپر یا نیچے اسکرول کریں</string>
+    <string name="cd_app_logo">چوگھڑیا لوگو</string>
+    <string name="like_title">چوگھڑیا پسند آ رہا ہے؟</string>
+    <string name="like_message">ایپ استعمال کرنے کا شکریہ! ایک درجہ بندی یا شیئر سے مزید لوگ اسے ڈھونڈ پاتے ہیں۔</string>
+    <string name="like_rate">ابھی درجہ دیں</string>
+    <string name="like_share">شیئر کریں</string>
+    <string name="like_later">ابھی نہیں</string>
+    <string name="share_message">%1$s – آپ کے شہر کے لیے روزانہ چوگھڑیا، راہو کال اور ویلا کے اوقات۔ ڈاؤن لوڈ کریں: %2$s</string>
+    <string name="share_chooser_title">اس کے ذریعے شیئر کریں</string>
+    <string name="feedback_subject">%1$s رائے (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nآلہ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">یہ کام مکمل کرنے کے لیے کوئی ایپ نہیں ملی</string>
+    <string name="day_choghadiya">دن کا چوگھڑیا</string>
+    <string name="night_choghadiya">رات کا چوگھڑیا</string>
+    <string name="sunrise_at">طلوعِ آفتاب %1$s</string>
+    <string name="sunset_at">غروبِ آفتاب %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">ابھی</string>
+    <string name="rahu_kaal">راہو کال</string>
+    <string name="vela_vaar">وار ویلا</string>
+    <string name="vela_kaal">کال ویلا</string>
+    <string name="vela_kaal_ratri">کال راتری</string>
+    <string name="polar_message">اس تاریخ کو %1$s میں سورج نہ طلوع ہوتا ہے نہ غروب، اس لیے چوگھڑیا کا حساب نہیں لگایا جا سکتا۔</string>
+    <string name="date_banner">%1$s، %3$s %2$s</string>
+    <string name="date_full">%1$s، %3$s %2$s %4$s</string>
+    <string name="notes_title">نوٹس</string>
+    <string name="note_timezone">تمام اوقات %1$s (%2$s) کے مقامی وقت کے مطابق ہیں اور جہاں لاگو ہو، ڈے لائٹ سیونگ کے مطابق درست کیے گئے ہیں۔</string>
+    <string name="note_sunrise">چوگھڑیا کا دن طلوعِ آفتاب سے شروع ہوتا ہے اور آدھی رات کے بعد بھی اگلے طلوعِ آفتاب تک جاری رہتا ہے۔</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">بہترین</string>
+    <string name="quality_good">اچھا</string>
+    <string name="quality_gain">فائدہ مند</string>
+    <string name="quality_neutral">عام</string>
+    <string name="quality_bad">برا</string>
+    <string name="quality_loss">نقصان دہ</string>
+    <string name="quality_evil">منحوس</string>
+    <string name="chog_amrit">امرت</string>
+    <string name="chog_shubh">شبھ</string>
+    <string name="chog_labh">لابھ</string>
+    <string name="chog_char">چر</string>
+    <string name="chog_udveg">ادویگ</string>
+    <string name="chog_kaal">کال</string>
+    <string name="chog_rog">روگ</string>
+    <string name="planet_sun">سورج</string>
+    <string name="planet_moon">چاند</string>
+    <string name="planet_mars">مریخ (منگل)</string>
+    <string name="planet_mercury">عطارد (بدھ)</string>
+    <string name="planet_jupiter">مشتری (گرو)</string>
+    <string name="planet_venus">زہرہ (شکر)</string>
+    <string name="planet_saturn">زحل (شنی)</string>
+    <string name="meaning_amrit">سب سے بہترین وقت، ہر طرح کے مبارک کام کے لیے موزوں۔</string>
+    <string name="meaning_shubh">تقریبات، شادی اور مذہبی رسومات کے لیے اچھا۔</string>
+    <string name="meaning_labh">کاروبار، تعلیم یا نیا ہنر سیکھنا شروع کرنے کے لیے اچھا۔</string>
+    <string name="meaning_char">سفر اور نقل و حرکت والے کاموں کے لیے موزوں۔</string>
+    <string name="meaning_udveg">عام طور پر مبارک کاموں میں ٹالا جاتا ہے؛ سرکاری کاموں کے لیے موزوں سمجھا جاتا ہے۔</string>
+    <string name="meaning_kaal">مبارک کاموں میں ٹالا جاتا ہے؛ روایتی طور پر دولت جمع کرنے کے کاموں سے منسلک ہے۔</string>
+    <string name="meaning_rog">مبارک کاموں میں ٹالا جاتا ہے؛ روایتی طور پر تنازعات نمٹانے اور مقابلے سے منسلک ہے۔</string>
+    <string-array name="weekdays_short">
+        <item>اتوار</item>
+        <item>پیر</item>
+        <item>منگل</item>
+        <item>بدھ</item>
+        <item>جمعرات</item>
+        <item>جمعہ</item>
+        <item>ہفتہ</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>اتوار</item>
+        <item>پیر</item>
+        <item>منگل</item>
+        <item>بدھ</item>
+        <item>جمعرات</item>
+        <item>جمعہ</item>
+        <item>ہفتہ</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ات</item>
+        <item>پی</item>
+        <item>من</item>
+        <item>بد</item>
+        <item>جمعر</item>
+        <item>جم</item>
+        <item>ہف</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>جنوری</item>
+        <item>فروری</item>
+        <item>مارچ</item>
+        <item>اپریل</item>
+        <item>مئی</item>
+        <item>جون</item>
+        <item>جولائی</item>
+        <item>اگست</item>
+        <item>ستمبر</item>
+        <item>اکتوبر</item>
+        <item>نومبر</item>
+        <item>دسمبر</item>
+    </string-array>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_device">آلے کی زبان</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="theme_system">سسٹم کے مطابق</string>
+    <string name="theme_light">کلاسک</string>
+    <string name="theme_dark">ڈارک</string>
+    <string name="theme_red">سرخ</string>
+    <string name="theme_green">سبز</string>
+    <string name="theme_blue">نیلا</string>
+    <string name="settings_muhurat_icon">چوگھڑیا مہورت آئیکن</string>
+    <string name="icon_traditional">روایتی</string>
+    <string name="icon_modern">جدید</string>
+    <string name="settings_clock">گھڑی کا فارمیٹ</string>
+    <string name="clock_24">24 گھنٹے</string>
+    <string name="clock_12">12 گھنٹے</string>
+    <string name="settings_sunrise">طلوعِ آفتاب کی تعریف</string>
+    <string name="sunrise_upper">فلکیاتی</string>
+    <string name="sunrise_centre">ہندو</string>
+    <string name="settings_show_rahu">راہو کال اور ویلا دکھائیں</string>
+    <string name="settings_show_rahu_on">ہاں</string>
+    <string name="settings_show_rahu_off">نہیں</string>
+    <string name="settings_city">شہر</string>
+    <string name="settings_add_city">نیا شہر شامل کریں</string>
+    <string name="settings_add_city_sub">عرض بلد، طول بلد اور ٹائم زون درج کریں</string>
+    <string name="settings_privacy_choices">رازداری کے انتخابات</string>
+    <string name="settings_privacy_choices_sub">اشتہار اور ڈیٹا کی رضامندی کا انتظام کریں</string>
+    <string name="dialog_cancel">منسوخ کریں</string>
+    <string name="dialog_ok">ٹھیک ہے</string>
+    <string name="search_hint">شہر تلاش کریں</string>
+    <string name="my_cities">میرے شہر</string>
+    <string name="all_cities">تمام شہر</string>
+    <string name="no_results">“%1$s” سے کوئی شہر نہیں ملا</string>
+    <string name="add_city_title">شہر شامل کریں</string>
+    <string name="field_city_name">شہر کا نام</string>
+    <string name="field_latitude">عرض بلد (−90 سے 90)</string>
+    <string name="field_longitude">طول بلد (−180 سے 180)</string>
+    <string name="field_timezone">ٹائم زون (مثلاً Asia/Kolkata)</string>
+    <string name="error_name">شہر کا نام درج کریں</string>
+    <string name="error_latitude">−90 اور 90 کے درمیان عرض بلد درج کریں</string>
+    <string name="error_longitude">−180 اور 180 کے درمیان طول بلد درج کریں</string>
+    <string name="error_timezone">تجاویز میں سے ایک درست ٹائم زون منتخب کریں</string>
+    <string name="action_add">شامل کریں</string>
+    <string name="picker_title">تاریخ منتخب کریں</string>
+    <string name="picker_today">آج</string>
+    <string name="u_what_title">چوگھڑیا کیا ہے؟</string>
+    <string name="u_what_body">چوگھڑیا وقت کو تقسیم کرنے کا ایک روایتی ویدک طریقہ ہے، جس سے کسی بھی کام کو شروع کرنے کا مبارک وقت (مہورت) معلوم کیا جاتا ہے۔ طلوع سے غروبِ آفتاب تک دن کو آٹھ برابر حصوں میں اور غروب سے اگلے طلوع تک رات کو بھی آٹھ حصوں میں تقسیم کیا جاتا ہے۔ ہر حصہ تقریباً چار گھڑی (لگ بھگ 90 منٹ) کا ہوتا ہے، اسی لیے اس کا نام پڑا: چو (چار) + گھڑیا (گھڑی)۔ اسے چترشٹکا مہورت بھی کہتے ہیں۔</string>
+    <string name="u_calc_title">اس کا حساب کیسے ہوتا ہے؟</string>
+    <string name="u_calc_body">چوگھڑیا آپ کے مقام کے حقیقی طلوع اور غروبِ آفتاب پر منحصر ہے، اس لیے ہر حصے کی مدت شہر اور موسم کے ساتھ بدلتی ہے۔ یہ ایپ منتخب شہر کے طلوع و غروب کا حساب لگاتی ہے، دن اور رات کو آٹھ آٹھ برابر حصوں میں تقسیم کرتی ہے اور دن کے مطابق ہر حصے کو اس کا چوگھڑیا دیتی ہے۔</string>
+    <string name="u_types_title">سات چوگھڑیا</string>
+    <string name="u_planet">حاکم سیارہ: %1$s</string>
+    <string name="u_order_title">چوگھڑیا کی ترتیب</string>
+    <string name="u_order_body">ہر چوگھڑیا کا ایک حاکم سیارہ ہوتا ہے۔ دن کا پہلا اور آخری چوگھڑیا ہفتے کے دن کے حاکم کا ہوتا ہے – جیسے اتوار کو ادویگ (سورج) اور پیر کو امرت (چاند)۔ باقی حصے سیاروں کی ایک مقررہ دوری ترتیب میں آتے ہیں، اور رات کی اپنی الگ مقررہ ترتیب ہوتی ہے۔</string>
+    <string name="u_rahu_title">راہو کال</string>
+    <string name="u_rahu_body">راہو کال دن کا آٹھواں حصہ ہے، جسے نیا کام شروع کرنے کے لیے نامبارک سمجھا جاتا ہے۔ اس کی جگہ ہفتے کے دن کے ساتھ بدلتی ہے (نیچے دی گئی جدول دیکھیں)۔ جب کوئی مبارک چوگھڑیا راہو کال میں آئے تو بہت سے لوگ، خاص طور پر جنوبی ہند میں، اسے ٹالنا پسند کرتے ہیں۔</string>
+    <string name="u_vela_title">وار ویلا، کال ویلا اور کال راتری</string>
+    <string name="u_vela_body">وار ویلا اور کال ویلا دن کے حصے ہیں اور کال راتری رات کا ایک حصہ ہے، جنہیں روایتی طور پر مبارک (منگل) کاموں کے لیے ناموافق سمجھا جاتا ہے۔ ان میں سے کسی سے ملنے پر اچھا چوگھڑیا بھی عموماً چھوڑ دیا جاتا ہے۔ ترتیبات میں “راہو کال اور ویلا دکھائیں” آن ہونے پر ایپ انہیں اوقات کی فہرست میں نشان زد کرتی ہے۔</string>
+    <string name="u_table_title">دن کے لحاظ سے حوالہ (دن یا رات کا حصہ، 1–8)</string>
+    <string name="u_table_weekday">دن</string>
+    <string name="u_choose_title">اچھا وقت کیسے چنیں</string>
+    <string name="u_choose_body">اہم آغاز کے لیے امرت، شبھ اور لابھ کو، اور سفر کے لیے چر کو ترجیح دیں۔ مبارک کاموں کے لیے ادویگ، کال اور روگ سے بچیں، اور راہو کال، وار ویلا، کال ویلا یا کال راتری والے حصے بھی چھوڑ دیں۔ شادی جیسی بڑی تقریبات کے لیے کسی مستند جوتشی سے مشورہ کریں، جو تتھی، نکشتر اور دیگر امور پر بھی غور کرے گا۔</string>
+    <string name="u_app_title">اس ایپ کو کیسے پڑھیں</string>
+    <string name="u_app_body">سبز حصے مبارک، سرمئی عام اور سرخ نامبارک ہیں۔ “ابھی” لکھی نمایاں قطار جاری چوگھڑیا ہے، اور اوپر کا بینر اس کے ختم ہونے تک الٹی گنتی دکھاتا ہے۔ دوسرے دن دیکھنے کے لیے تیر یا دنوں کے ٹیب، کوئی بھی تاریخ چننے کے لیے کیلنڈر آئیکن اور مقام بدلنے کے لیے شہر کی پٹی استعمال کریں۔</string>
+    <string name="u_disclaimer_title">براہِ کرم نوٹ کریں</string>
+    <string name="u_disclaimer_body">چوگھڑیا روایتی عقیدے کا حصہ ہے۔ اوقات کا حساب فلکیاتی طریقے سے لگایا جاتا ہے اور عموماً تقریباً ایک منٹ تک درست ہوتا ہے، لیکن یہ صرف عمومی رہنمائی کے لیے ہیں۔</string>
+    <string name="about_version">ورژن %1$s (%2$s)</string>
+    <string name="about_developer">%1$s کی تیار کردہ</string>
+    <string name="about_app_title">اس ایپ کے بارے میں</string>
+    <string name="about_app_body">چوگھڑیا کسی بھی شہر کے مقامی طلوع و غروبِ آفتاب کی بنیاد پر دن اور رات کے مبارک اور نامبارک اوقات دکھاتی ہے۔ یہ راہو کال، وار ویلا، کال ویلا اور کال راتری کو بھی نشان زد کرتی ہے اور جاری چوگھڑیا کی براہِ راست الٹی گنتی دکھاتی ہے۔</string>
+    <string name="about_features_title">خصوصیات</string>
+    <string-array name="about_features">
+        <item>کسی بھی تاریخ کا دن اور رات کا چوگھڑیا</item>
+        <item>براہِ راست الٹی گنتی کے ساتھ جاری چوگھڑیا</item>
+        <item>راہو کال، وار ویلا، کال ویلا اور کال راتری کے نشانات</item>
+        <item>ہندوستان اور دنیا کے شہر، ساتھ ہی آپ کے اپنے مقامات</item>
+        <item>انگریزی اور 22 ہندوستانی زبانیں</item>
+        <item>12 یا 24 گھنٹے کی گھڑی، لائٹ اور ڈارک تھیم</item>
+        <item>مکمل طور پر آف لائن کام کرتی ہے</item>
+    </string-array>
+    <string name="about_calc_title">اوقات کا حساب کیسے ہوتا ہے</string>
+    <string name="about_calc_body">طلوع و غروبِ آفتاب کا حساب آپ کے آلے پر ہی معیاری فلکیاتی مساوات (NOAA شمسی مقام الگورتھم) سے لگایا جاتا ہے، جس میں شہر کا عرض بلد، طول بلد اور ٹائم زون، ڈے لائٹ سیونگ سمیت، استعمال ہوتا ہے۔ ترتیبات میں آپ چن سکتے ہیں کہ طلوع اس لمحے کو مانا جائے جب سورج کا اوپری کنارہ یا اس کا مرکز افق پر پہنچے۔</string>
+    <string name="about_privacy_title">رازداری</string>
+    <string name="about_privacy_body">چوگھڑیا کے لیے کسی اکاؤنٹ کی ضرورت نہیں۔ ایپ کو مفت رکھنے کے لیے اس میں Google AdMob کے اشتہارات دکھائے جاتے ہیں، اور استعمال، کریش، اشتہارات کی کارکردگی اور لوگ ایپ تک کیسے پہنچتے ہیں یہ ناپنے کے لیے Google Firebase اور AppsFlyer استعمال ہوتے ہیں۔ یہ سروسز آپ کے آلے کی اشتہاری ID، آپ کے IP پتے سے اندازاً مقام اور استعمال کا ڈیٹا پراسیس کر سکتی ہیں۔ آپ کے شہر اور ترتیبات آپ کے آلے پر ہی رہتی ہیں۔ جہاں قانون کے مطابق ضروری ہو، آپ ترتیبات ← رازداری کے انتخابات میں اپنی پسند بدل سکتے ہیں۔</string>
+    <string name="about_disclaimer_title">دستبرداری</string>
+    <string name="about_disclaimer_body">چوگھڑیا کے اوقات روایتی عقائد پر مبنی ہیں اور صرف عمومی معلومات کے لیے فراہم کیے گئے ہیں۔ اہم فیصلے کرنے سے پہلے اپنی سمجھ بوجھ استعمال کریں یا کسی ماہر سے مشورہ کریں۔</string>
+    <string name="about_contact_title">رابطہ اور مدد</string>
+    <string name="about_email">ہمیں ای میل کریں</string>
+    <string name="about_rate">Google Play پر درجہ دیں</string>
+    <string name="about_share">دوستوں کے ساتھ شیئر کریں</string>
+    <string name="about_more_apps">%1$s کی مزید ایپس</string>
+    <string name="about_licenses_title">اوپن سورس سافٹ ویئر</string>
+    <string name="about_licenses_body">Google کے Jetpack Compose، AndroidX اور Material Design آئیکنز سے تیار کردہ، جو Apache License 2.0 کے تحت لائسنس یافتہ ہیں۔</string>
+    <string name="about_copyright">© %1$s %2$s. جملہ حقوق محفوظ ہیں۔</string>
+    <string name="places_section">ہندوستان کے مقامات</string>
+    <string name="places_more">%2$s میں سے %1$s مقامات دکھائے جا رہے ہیں۔ مزید حروف لکھیں یا ریاست یا ضلع شامل کریں، مثلاً “Rampur Bareilly”۔</string>
+    <string name="places_loading">ہندوستان کے مقامات تلاش کیے جا رہے ہیں…</string>
+    <string name="add_city_nearest">قریب ترین مقام: %1$s (%2$s کلومیٹر)</string>
+    <string name="add_city_tz_auto">ٹائم زون خود بخود معلوم کیا گیا: %1$s</string>
+    <string name="add_city_tz_mismatch">یہ ٹائم زون ان کوآرڈینیٹس کے مقامی شمسی وقت سے %1$s گھنٹے مختلف ہے۔ براہِ کرم طول بلد اور ٹائم زون چیک کریں۔</string>
+    <string name="add_city_outside_india">یہ کوآرڈینیٹس ہندوستان سے باہر ہیں، لیکن ٹائم زون ہندوستانی معیاری وقت ہے۔</string>
+    <string name="error_zero_coordinates">عرض بلد 0، طول بلد 0 سمندر میں ہے۔ درست کوآرڈینیٹس درج کریں۔</string>
+    <string name="about_data_title">مقامات کا ڈیٹا</string>
+    <string name="about_data_body">ہندوستان کے مقامات کے نام، اضلاع، ریاستیں اور کوآرڈینیٹس GeoNames (www.geonames.org) سے لیے گئے ہیں، جو Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) کے تحت لائسنس یافتہ ہیں۔ ڈیٹا کو آف لائن استعمال کے لیے چھانٹا اور تبدیل کیا گیا ہے۔ GeoNames اسے بغیر کسی ضمانت کے “جیسا ہے” فراہم کرتا ہے۔</string>
+    <string name="title_gps_location">GPS مقام</string>
+    <string name="choose_from_title">یہاں سے منتخب کریں</string>
+    <string name="choose_manually">دستی طور پر (تجویز کردہ)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">شہر</string>
+    <string name="gps_field_state">ریاست</string>
+    <string name="gps_field_country">ملک</string>
+    <string name="gps_field_latitude">عرض بلد</string>
+    <string name="gps_field_longitude">طول بلد</string>
+    <string name="gps_field_timezone">ٹائم زون (Olson)</string>
+    <string name="gps_field_elevation">بلندی</string>
+    <string name="gps_field_offset">ٹائم زون فرق</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="gps_fetching">GPS مقام حاصل کیا جا رہا ہے…</string>
+    <string name="gps_permission_required">GPS کے ذریعے آپ کے کوآرڈینیٹس معلوم کرنے کے لیے مقام کی اجازت درکار ہے۔</string>
+    <string name="gps_location_disabled">آلے کا مقام (GPS) بند ہے۔ اسے آن کریں یا نیچے تفصیلات درج کریں۔</string>
+    <string name="gps_unavailable">GPS مقام معلوم نہیں ہو سکا۔ دوبارہ کوشش کریں یا نیچے تفصیلات درج کریں۔</string>
+    <string name="gps_enable_location">GPS آن کریں</string>
+    <string name="gps_retry">GPS دوبارہ آزمائیں</string>
+    <string name="gps_grant_permission">GPS کی اجازت دیں</string>
+    <string name="gps_error_city">شہر کا نام درج کریں</string>
+    <string name="gps_error_coords">درست اور صفر کے علاوہ کوآرڈینیٹس درج کریں</string>
+    <string name="global_cities_section">عالمی تلاش</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">شروع کریں</string>
+    <string name="onb_continue">جاری رکھیں</string>
+    <string name="onb_finish">چوگھڑیا شروع کریں</string>
+    <string name="onb_welcome_sample_title">روزانہ مہورت اور اوقات</string>
+    <string name="onb_feat_timings_title">درست شمسی اوقات اور لائیو ٹائمر</string>
+    <string name="onb_feat_timings_desc">آف لائن NOAA طلوع و غروبِ آفتاب، دن رات چوگھڑیا، راہو کال اور ویلا۔</string>
+    <string name="onb_feat_lang_title">23 زبانیں، فوری تبدیلی</string>
+    <string name="onb_feat_lang_desc">انگریزی اور 22 ہندوستانی زبانوں میں فوری آف لائن تبدیلی۔</string>
+    <string name="onb_feat_city_title">آل انڈیا آف لائن شہر اور GPS</string>
+    <string name="onb_feat_city_desc">5,00,000 سے زائد ہندوستانی شہر و دیہات آف لائن اور اسمارٹ GPS۔</string>
+    <string name="onb_lang_title">اپنی زبان منتخب کریں</string>
+    <string name="onb_lang_subtitle">اپنی پسندیدہ زبان چنیں۔ تبدیلیاں فوراً نافذ ہو جاتی ہیں۔</string>
+    <string name="onb_lang_search_hint">زبان تلاش کریں…</string>
+    <string name="onb_lang_no_results">“%1$s” سے میل کھاتی کوئی زبان نہیں</string>
+    <string name="onb_city_title">اپنا شہر منتخب کریں</string>
+    <string name="onb_city_subtitle">شہر خودکار معلوم کرنے کے لیے مقام کی اجازت دیں، یا ممبئی کے لیے انکار کریں۔</string>
+    <string name="onb_city_detecting">موبائل لوکیشن سے آپ کا شہر معلوم کیا جا رہا ہے…</string>
+    <string name="onb_city_detected_badge">موبائل لوکیشن سے معلوم کیا گیا</string>
+    <string name="onb_city_default_badge">ڈیفالٹ شہر منتخب</string>
+    <string name="onb_city_manual_badge">منتخب شہر</string>
+    <string name="onb_city_denied_note">مقام کی اجازت نہیں دی گئی — ممبئی، بھارت خودکار طور پر منتخب کر لیا گیا ہے۔</string>
+    <string name="onb_city_gps_off_note">موبائل GPS بند یا دستیاب نہیں — ممبئی، بھارت ڈیفالٹ کے طور پر منتخب ہے۔</string>
+    <string name="onb_city_allow_btn">مقام کی اجازت دیں</string>
+    <string name="onb_city_manual_toggle">دستی طور پر شہر چنیں</string>
+    <string name="onb_city_hide_manual">دستی تلاش چھپائیں</string>
+</resources>

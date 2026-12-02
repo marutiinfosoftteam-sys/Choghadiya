@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Manipuri (Meitei Mayek). Needs review by a native speaker before release. -->
+<resources>
+    <string name="app_name">ꯆꯧꯘꯗꯤꯌꯥ</string>
+    <string name="app_tagline">ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯃꯉ꯭ꯒꯜ ꯃꯇꯝ</string>
+    <string name="title_settings">ꯁꯦꯇꯤꯡꯁ</string>
+    <string name="title_city_search">ꯁꯍꯔ ꯈꯜꯂꯨ</string>
+    <string name="title_understand">ꯆꯧꯘꯗꯤꯌꯥ ꯈꯉꯕꯤꯌꯨ</string>
+    <string name="title_about">ꯑꯦꯞꯀꯤ ꯃꯔꯃꯗꯥ</string>
+    <string name="drawer_home">ꯉꯁꯤꯒꯤ ꯆꯧꯘꯗꯤꯌꯥ</string>
+    <string name="drawer_like">ꯆꯧꯘꯗꯤꯌꯥ ꯄꯥꯝꯕꯤꯌꯨ</string>
+    <string name="drawer_share">ꯆꯧꯘꯗꯤꯌꯥ ꯁꯦꯌꯔ ꯇꯧꯕꯤꯌꯨ</string>
+    <string name="drawer_rate">ꯆꯧꯘꯗꯤꯌꯥꯗꯥ ꯔꯦꯇꯤꯡ ꯄꯤꯕꯤꯌꯨ</string>
+    <string name="drawer_feedback">ꯋꯥꯐꯝ ꯊꯥꯕꯤꯌꯨ</string>
+    <string name="drawer_more_apps">ꯍꯦꯟꯅꯥ ꯑꯦꯞ</string>
+    <string name="drawer_version">ꯚꯔꯁꯟ %1$s</string>
+    <string name="menu_settings">ꯁꯦꯇꯤꯡꯁ</string>
+    <string name="menu_today">ꯉꯁꯤꯗꯥ ꯆꯠꯂꯨ</string>
+    <string name="menu_choose_date">ꯇꯥꯡ ꯈꯜꯂꯨ</string>
+    <string name="menu_change_city">ꯁꯍꯔ ꯍꯣꯡꯗꯣꯛꯎ</string>
+    <string name="menu_understand">ꯆꯧꯘꯗꯤꯌꯥ ꯈꯉꯕꯤꯌꯨ</string>
+    <string name="menu_share">ꯑꯦꯞ ꯁꯦꯌꯔ ꯇꯧꯕꯤꯌꯨ</string>
+    <string name="menu_exit">ꯊꯣꯔꯛꯎ</string>
+    <string name="cd_open_menu">ꯅꯦꯚꯤꯒꯦꯁꯟ ꯃꯦꯅꯨ ꯍꯥꯡꯗꯣꯛꯎ</string>
+    <string name="cd_back">ꯍꯟꯖꯤꯟꯕ</string>
+    <string name="cd_more">ꯍꯦꯟꯅꯥ ꯈꯟꯊꯥꯡ</string>
+    <string name="cd_choose_date">ꯇꯥꯡ ꯈꯜꯂꯨ</string>
+    <string name="cd_previous_day">ꯃꯃꯥꯡꯒꯤ ꯅꯨꯃꯤꯠ</string>
+    <string name="cd_next_day">ꯃꯊꯪꯒꯤ ꯅꯨꯃꯤꯠ</string>
+    <string name="cd_clear">ꯁꯦꯡꯗꯣꯛꯎ</string>
+    <string name="cd_selected">ꯈꯜꯂꯕ</string>
+    <string name="cd_delete_city">%1$s ꯃꯨꯠꯊꯠꯂꯨ</string>
+    <string name="cd_scroll_list">ꯃꯊꯛꯇꯥ ꯅꯠꯔꯒꯥ ꯃꯈꯥꯗꯥ ꯁ꯭ꯛꯔꯣꯜ ꯇꯧꯕꯤꯌꯨ</string>
+    <string name="cd_app_logo">ꯆꯧꯘꯗꯤꯌꯥ ꯂꯣꯒꯣ</string>
+    <string name="like_title">ꯆꯧꯘꯗꯤꯌꯥ ꯄꯥꯝꯕꯤꯔꯤꯕꯔꯥ?</string>
+    <string name="like_message">ꯑꯦꯞ ꯁꯤꯖꯤꯟꯅꯕꯤꯕꯒꯤꯗꯃꯛ ꯊꯥꯒꯠꯆꯔꯤ! ꯔꯦꯇꯤꯡ ꯑꯃꯅꯠꯠꯔꯒꯥ ꯁꯦꯌꯔ ꯑꯃꯅꯥ ꯃꯤ ꯍꯦꯟꯅꯥ ꯃꯁꯤ ꯐꯪꯅꯕꯥ ꯃꯇꯦꯡ ꯄꯥꯡꯏ꯫</string>
+    <string name="like_rate">ꯍꯧꯖꯤꯛ ꯔꯦꯇꯤꯡ ꯄꯤꯕꯤꯌꯨ</string>
+    <string name="like_share">ꯁꯦꯌꯔ ꯇꯧꯕꯤꯌꯨ</string>
+    <string name="like_later">ꯍꯧꯖꯤꯛ ꯅꯠꯇꯦ</string>
+    <string name="share_message">%1$s – ꯅꯍꯥꯛꯀꯤ ꯁꯍꯔꯒꯤꯗꯃꯛ ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯆꯧꯘꯗꯤꯌꯥ, ꯔꯥꯍꯨ ꯀꯥꯜ ꯑꯃꯁꯨꯡ ꯚꯦꯂꯥꯒꯤ ꯃꯇꯝ꯫ ꯗꯥꯎꯅꯂꯣꯗ ꯇꯧꯕꯤꯌꯨ: %2$s</string>
+    <string name="share_chooser_title">ꯃꯁꯤꯒꯤ ꯈꯨꯠꯊꯥꯡꯗꯥ ꯁꯦꯌꯔ ꯇꯧꯕꯤꯌꯨ</string>
+    <string name="feedback_subject">%1$s ꯋꯥꯐꯝ (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nꯗꯤꯚꯥꯏꯁ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">ꯊꯕꯛ ꯑꯁꯤ ꯂꯣꯏꯁꯤꯟꯅꯕꯥ ꯑꯦꯞ ꯑꯃꯠꯇꯥ ꯐꯪꯗꯦ</string>
+    <string name="day_choghadiya">ꯅꯨꯡꯊꯤꯂꯒꯤ ꯆꯧꯘꯗꯤꯌꯥ</string>
+    <string name="night_choghadiya">ꯑꯍꯤꯡꯒꯤ ꯆꯧꯘꯗꯤꯌꯥ</string>
+    <string name="sunrise_at">ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ %1$s</string>
+    <string name="sunset_at">ꯅꯨꯃꯤꯠ ꯆꯨꯞꯄ %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">ꯍꯧꯖꯤꯛ</string>
+    <string name="rahu_kaal">ꯔꯥꯍꯨ ꯀꯥꯜ</string>
+    <string name="vela_vaar">ꯚꯥꯔ ꯚꯦꯂꯥ</string>
+    <string name="vela_kaal">ꯀꯥꯜ ꯚꯦꯂꯥ</string>
+    <string name="vela_kaal_ratri">ꯀꯥꯜ ꯔꯥꯠꯔꯤ</string>
+    <string name="polar_message">ꯇꯥꯡ ꯑꯁꯤꯗꯥ %1$s ꯗꯥ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯇꯦ ꯅꯠꯔꯒꯥ ꯆꯨꯞꯇꯦ, ꯃꯔꯝ ꯑꯗꯨꯅꯥ ꯆꯧꯘꯗꯤꯌꯥ ꯊꯤꯖꯤꯟꯕꯥ ꯌꯥꯗꯦ꯫</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">ꯅꯣꯠ</string>
+    <string name="note_timezone">ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛ %1$s (%2$s) ꯒꯤ ꯂꯣꯀꯦꯜ ꯃꯇꯝꯗꯥ ꯌꯨꯝꯐꯝ ꯑꯣꯏ, ꯆꯨꯝꯕꯥ ꯃꯐꯃꯗꯥ ꯗꯦꯂꯥꯏꯠ ꯁꯦꯚꯤꯡꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯁꯦꯃꯗꯣꯛꯏ꯫</string>
+    <string name="note_sunrise">ꯆꯧꯘꯗꯤꯌꯥꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯁꯤ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄꯗꯒꯤ ꯍꯧꯏ ꯑꯃꯁꯨꯡ ꯌꯨꯃꯊꯣꯡ ꯂꯥꯟꯊꯣꯛꯇꯨꯅꯥ ꯃꯊꯪꯒꯤ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ ꯐꯥꯑꯣꯕꯥ ꯆꯠꯂꯤ꯫</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯐꯕ</string>
+    <string name="quality_good">ꯐꯕ</string>
+    <string name="quality_gain">ꯀꯥꯟꯅꯕ</string>
+    <string name="quality_neutral">ꯃꯌꯥꯏ</string>
+    <string name="quality_bad">ꯐꯠꯇꯕ</string>
+    <string name="quality_loss">ꯃꯥꯡꯍꯟꯕ</string>
+    <string name="quality_evil">ꯈꯨꯗꯣꯡꯆꯥꯗꯕ</string>
+    <string name="chog_amrit">ꯑꯃꯔꯤꯠ</string>
+    <string name="chog_shubh">ꯁꯨꯚ</string>
+    <string name="chog_labh">ꯂꯥꯚ</string>
+    <string name="chog_char">ꯆꯔ</string>
+    <string name="chog_udveg">ꯎꯗꯚꯦꯒ</string>
+    <string name="chog_kaal">ꯀꯥꯜ</string>
+    <string name="chog_rog">ꯔꯣꯒ</string>
+    <string name="planet_sun">ꯅꯨꯃꯤꯠ (ꯁꯨꯔꯖ)</string>
+    <string name="planet_moon">ꯊꯥ (ꯆꯟꯗ꯭ꯔ)</string>
+    <string name="planet_mars">ꯃꯉ꯭ꯒꯜ</string>
+    <string name="planet_mercury">ꯕꯨꯙ</string>
+    <string name="planet_jupiter">ꯕ꯭ꯔꯤꯍꯁ꯭ꯄꯇꯤ</string>
+    <string name="planet_venus">ꯁꯨꯛꯔ</string>
+    <string name="planet_saturn">ꯁꯅꯤ</string>
+    <string name="meaning_amrit">ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯐꯕꯥ ꯃꯇꯝ, ꯃꯉ꯭ꯒꯜ ꯊꯕꯛ ꯈꯨꯗꯤꯡꯃꯛꯀꯤꯗꯃꯛ ꯆꯨꯝꯃꯤ꯫</string>
+    <string name="meaning_shubh">ꯀꯨꯝꯍꯩ, ꯂꯨꯍꯣꯡꯕ ꯑꯃꯁꯨꯡ ꯙꯔꯝꯒꯤ ꯊꯧꯔꯃꯁꯤꯡꯒꯤꯗꯃꯛ ꯐꯩ꯫</string>
+    <string name="meaning_labh">ꯂꯟ-ꯊꯨꯝ, ꯇꯝꯕ ꯅꯠꯠꯔꯒꯥ ꯑꯅꯧꯕ ꯃꯁꯤꯡ ꯇꯝꯕ ꯍꯧꯕꯒꯤꯗꯃꯛ ꯐꯩ꯫</string>
+    <string name="meaning_char">ꯆꯠꯄ-ꯂꯥꯀꯄ ꯑꯃꯁꯨꯡ ꯆꯠꯅꯕꯤ ꯌꯥꯎꯕꯥ ꯊꯕꯀꯁꯤꯡꯒꯤꯗꯃꯛ ꯆꯨꯝꯃꯤ꯫</string>
+    <string name="meaning_udveg">ꯃꯇꯝ ꯀꯌꯥꯗꯥ ꯃꯉ꯭ꯒꯜ ꯊꯕꯛꯇꯥ ꯊꯣꯛꯅꯕꯥ ꯍꯣꯠꯅꯩ; ꯁꯔꯀꯥꯔꯒꯤ ꯊꯕꯛꯀꯤꯗꯃꯛ ꯆꯨꯝꯃꯤ ꯍꯥꯌꯅꯥ ꯂꯧꯏ꯫</string>
+    <string name="meaning_kaal">ꯃꯉ꯭ꯒꯜ ꯊꯕꯛꯇꯥ ꯊꯣꯛꯅꯕꯥ ꯍꯣꯠꯅꯩ; ꯆꯠꯅꯕꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯁꯦꯜ-ꯊꯨꯝ ꯈꯣꯃꯖꯤꯟꯕꯒꯥ ꯃꯔꯤ ꯂꯩ꯫</string>
+    <string name="meaning_rog">ꯃꯉ꯭ꯒꯜ ꯊꯕꯛꯇꯥ ꯊꯣꯛꯅꯕꯥ ꯍꯣꯠꯅꯩ; ꯆꯠꯅꯕꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯌꯦꯛꯅꯕꯥ ꯂꯣꯏꯁꯤꯟꯕ ꯑꯃꯁꯨꯡ ꯃꯥꯏꯄꯥꯛꯅꯕꯒꯥ ꯃꯔꯤ ꯂꯩ꯫</string>
+    <string-array name="weekdays_short">
+        <item>ꯅꯣꯡ</item>
+        <item>ꯅꯤꯡ</item>
+        <item>ꯂꯩꯕ</item>
+        <item>ꯌꯨꯝ</item>
+        <item>ꯁꯒꯣ</item>
+        <item>ꯏꯔꯥ</item>
+        <item>ꯊꯥꯡ</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ꯅꯣꯡꯃꯥꯏꯖꯤꯡ</item>
+        <item>ꯅꯤꯡꯊꯧꯀꯥꯕ</item>
+        <item>ꯂꯩꯕꯥꯛꯄꯣꯛꯄ</item>
+        <item>ꯌꯨꯝꯁꯀꯩꯁꯥ</item>
+        <item>ꯁꯒꯣꯜꯁꯦꯟ</item>
+        <item>ꯏꯔꯥꯢ</item>
+        <item>ꯊꯥꯡꯖ</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ꯅꯣ</item>
+        <item>ꯅꯤ</item>
+        <item>ꯂꯩ</item>
+        <item>ꯌꯨ</item>
+        <item>ꯁ</item>
+        <item>ꯏ</item>
+        <item>ꯊꯥ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>ꯖꯥꯅꯨꯋꯥꯔꯤ</item>
+        <item>ꯐꯦꯕ꯭ꯔꯨꯋꯥꯔꯤ</item>
+        <item>ꯃꯥꯔꯆ</item>
+        <item>ꯑꯦꯞꯔꯤꯜ</item>
+        <item>ꯃꯦ</item>
+        <item>ꯖꯨꯟ</item>
+        <item>ꯖꯨꯂꯥꯏ</item>
+        <item>ꯑꯒꯁ꯭ꯠ</item>
+        <item>ꯁꯦꯞꯇꯦꯝꯕꯔ</item>
+        <item>ꯑꯣꯛꯇꯣꯕꯔ</item>
+        <item>ꯅꯣꯚꯦꯝꯕꯔ</item>
+        <item>ꯗꯤꯁꯦꯝꯕꯔ</item>
+    </string-array>
+    <string name="settings_language">ꯂꯣꯟ</string>
+    <string name="settings_language_device">ꯗꯤꯚꯥꯏꯁꯀꯤ ꯂꯣꯟ</string>
+    <string name="settings_theme">ꯊꯤꯝ</string>
+    <string name="theme_system">ꯁꯤꯁ꯭ꯇꯦꯃꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ</string>
+    <string name="theme_light">ꯀ꯭ꯂꯥꯁꯤꯛ</string>
+    <string name="theme_dark">ꯗꯥꯔꯛ</string>
+    <string name="theme_red">ꯑꯉꯥꯡꯕ</string>
+    <string name="theme_green">ꯑꯁꯪꯕ</string>
+    <string name="theme_blue">ꯅꯤꯜ</string>
+    <string name="settings_muhurat_icon">ꯆꯧꯘꯗꯤꯌꯥ ꯃꯨꯍꯨꯔꯠ ꯑꯥꯏꯀꯟ</string>
+    <string name="icon_traditional">ꯆꯠꯅꯕꯤ</string>
+    <string name="icon_modern">ꯑꯅꯧꯕ</string>
+    <string name="settings_clock">ꯄꯨꯡꯒꯤ ꯐꯣꯔꯃꯦꯠ</string>
+    <string name="clock_24">ꯄꯨꯡ 24</string>
+    <string name="clock_12">ꯄꯨꯡ 12</string>
+    <string name="settings_sunrise">ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄꯒꯤ ꯋꯥꯍꯟꯊꯣꯛ</string>
+    <string name="sunrise_upper">ꯈꯣꯡꯖꯦꯜ</string>
+    <string name="sunrise_centre">ꯍꯤꯟꯗꯨ</string>
+    <string name="settings_show_rahu">ꯔꯥꯍꯨ ꯀꯥꯜ ꯑꯃꯁꯨꯡ ꯚꯦꯂꯥ ꯎꯠꯂꯨ</string>
+    <string name="settings_show_rahu_on">ꯍꯣꯌ</string>
+    <string name="settings_show_rahu_off">ꯅꯠꯇꯦ</string>
+    <string name="settings_city">ꯁꯍꯔ</string>
+    <string name="settings_add_city">ꯑꯅꯧꯕ ꯁꯍꯔ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ</string>
+    <string name="settings_add_city_sub">ꯂꯦꯇꯤꯇꯌꯨꯗ, ꯂꯣꯡꯖꯤꯇꯌꯨꯗ ꯑꯃꯁꯨꯡ ꯇꯥꯏꯝ ꯖꯣꯟ ꯏꯕꯤꯌꯨ</string>
+    <string name="settings_privacy_choices">ꯄ꯭ꯔꯥꯏꯚꯦꯁꯤꯒꯤ ꯈꯟꯕꯁꯤꯡ</string>
+    <string name="settings_privacy_choices_sub">ꯑꯦꯗ ꯑꯃꯁꯨꯡ ꯗꯦꯇꯥꯒꯤ ꯌꯥꯅꯕꯥ ꯁꯦꯝꯕꯥ</string>
+    <string name="dialog_cancel">ꯀꯥꯟꯁꯦꯜ</string>
+    <string name="dialog_ok">ꯑꯣꯀꯦ</string>
+    <string name="search_hint">ꯁꯍꯔ ꯊꯤꯕꯤꯌꯨ</string>
+    <string name="my_cities">ꯑꯩꯒꯤ ꯁꯍꯔꯁꯤꯡ</string>
+    <string name="all_cities">ꯁꯍꯔ ꯄꯨꯝꯅꯃꯛ</string>
+    <string name="no_results">“%1$s” ꯒꯥ ꯃꯥꯟꯅꯕ ꯁꯍꯔ ꯑꯃꯠꯇꯥ ꯂꯩꯇꯦ</string>
+    <string name="add_city_title">ꯁꯍꯔ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ</string>
+    <string name="field_city_name">ꯁꯍꯔꯒꯤ ꯃꯤꯡ</string>
+    <string name="field_latitude">ꯂꯦꯇꯤꯇꯌꯨꯗ (−90 ꯗꯒꯤ 90)</string>
+    <string name="field_longitude">ꯂꯣꯡꯖꯤꯇꯌꯨꯗ (−180 ꯗꯒꯤ 180)</string>
+    <string name="field_timezone">ꯇꯥꯏꯝ ꯖꯣꯟ (ꯈꯨꯗꯝ Asia/Kolkata)</string>
+    <string name="error_name">ꯁꯍꯔꯒꯤ ꯃꯤꯡ ꯏꯕꯤꯌꯨ</string>
+    <string name="error_latitude">−90 ꯑꯃꯁꯨꯡ 90 ꯒꯤ ꯃꯔꯛꯇꯥ ꯂꯦꯇꯤꯇꯌꯨꯗ ꯏꯕꯤꯌꯨ</string>
+    <string name="error_longitude">−180 ꯑꯃꯁꯨꯡ 180 ꯒꯤ ꯃꯔꯛꯇꯥ ꯂꯣꯡꯖꯤꯇꯌꯨꯗ ꯏꯕꯤꯌꯨ</string>
+    <string name="error_timezone">ꯄꯥꯎꯇꯥꯛꯁꯤꯡꯗꯒꯤ ꯆꯨꯝꯕꯥ ꯇꯥꯏꯝ ꯖꯣꯟ ꯑꯃꯥ ꯈꯜꯂꯨ</string>
+    <string name="action_add">ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ</string>
+    <string name="picker_title">ꯇꯥꯡ ꯈꯜꯂꯨ</string>
+    <string name="picker_today">ꯉꯁꯤ</string>
+    <string name="u_what_title">ꯆꯧꯘꯗꯤꯌꯥ ꯍꯥꯌꯕꯁꯤ ꯀꯔꯤꯅꯣ?</string>
+    <string name="u_what_body">ꯆꯧꯘꯗꯤꯌꯥ ꯑꯁꯤ ꯃꯇꯝ ꯈꯥꯌꯗꯣꯛꯄꯒꯤ ꯆꯠꯅꯕꯤ ꯑꯣꯏꯕꯥ ꯚꯦꯗꯤꯛ ꯃꯑꯣꯡ ꯑꯃꯅꯤ, ꯃꯁꯤꯅꯥ ꯊꯕꯛ ꯑꯃꯠꯇꯥ ꯍꯧꯅꯕꯒꯤ ꯃꯉ꯭ꯒꯜ ꯃꯇꯝ ꯈꯉꯍꯜꯂꯤ꯫ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄꯗꯒꯤ ꯆꯨꯞꯄ ꯐꯥꯑꯣꯕꯒꯤ ꯅꯨꯡꯊꯤꯜ ꯑꯁꯤ ꯃꯥꯟꯅꯕꯥ ꯁꯔꯨꯛ ꯅꯤꯄꯥꯟꯗꯥ ꯈꯥꯌꯗꯣꯛꯏ, ꯑꯃꯁꯨꯡ ꯆꯨꯞꯄꯗꯒꯤ ꯃꯊꯪꯒꯤ ꯊꯣꯛꯄ ꯐꯥꯑꯣꯕꯒꯤ ꯑꯍꯤꯡꯁꯨ ꯁꯔꯨꯛ ꯅꯤꯄꯥꯟꯗꯥ ꯈꯥꯌꯗꯣꯛꯏ꯫ ꯁꯔꯨꯛ ꯈꯨꯗꯤꯡꯃꯛ ꯘꯇꯤ ꯃꯔꯤ (ꯃꯤꯅꯤꯠ 90 ꯔꯣꯝ) ꯑꯣꯏ, ꯃꯔꯝ ꯑꯗꯨꯅꯥ ꯃꯤꯡ ꯑꯁꯤ ꯊꯣꯀꯈꯤ: ꯆꯧ (ꯃꯔꯤ) + ꯘꯗꯤꯌꯥ (ꯘꯇꯤ)꯫ ꯃꯁꯤꯕꯨ ꯆꯇꯨꯔꯁ꯭ꯇꯤꯀꯥ ꯃꯨꯍꯨꯔꯠ ꯍꯥꯌꯅꯁꯨ ꯀꯧꯏ꯫</string>
+    <string name="u_calc_title">ꯃꯁꯤ ꯀꯔꯝꯅꯥ ꯊꯤꯖꯤꯟꯕꯒꯦ?</string>
+    <string name="u_calc_body">ꯆꯧꯘꯗꯤꯌꯥ ꯑꯁꯤ ꯅꯍꯥꯛꯀꯤ ꯃꯐꯃꯒꯤ ꯑꯆꯨꯝꯕꯥ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ ꯑꯃꯁꯨꯡ ꯆꯨꯞꯄꯗꯥ ꯌꯥꯡꯁꯤꯜꯂꯤ, ꯃꯔꯝ ꯑꯗꯨꯅꯥ ꯁꯔꯨꯛ ꯈꯨꯗꯤꯡꯃꯛꯀꯤ ꯃꯁꯥꯡ ꯁꯍꯔ ꯑꯃꯁꯨꯡ ꯃꯇꯝ ꯆꯥꯡꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯍꯣꯡꯏ꯫ ꯑꯦꯞ ꯑꯁꯤꯅꯥ ꯈꯜꯂꯕꯥ ꯁꯍꯔꯒꯤ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ ꯑꯃꯁꯨꯡ ꯆꯨꯞꯄ ꯊꯤꯖꯤꯜꯂꯒꯥ, ꯅꯨꯡꯊꯤꯜ ꯑꯃꯁꯨꯡ ꯑꯍꯤꯡꯕꯨ ꯁꯔꯨꯛ ꯅꯤꯄꯥꯟ ꯅꯤꯄꯥꯟꯗꯥ ꯈꯥꯌꯗꯣꯛꯇꯨꯅꯥ ꯅꯨꯃꯤꯠꯀꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯁꯔꯨꯛ ꯈꯨꯗꯤꯡꯃꯛꯇꯥ ꯃꯁꯤꯒꯤ ꯆꯧꯘꯗꯤꯌꯥ ꯄꯤꯔꯤ꯫</string>
+    <string name="u_types_title">ꯆꯧꯘꯗꯤꯌꯥ ꯇꯔꯦꯠ</string>
+    <string name="u_planet">ꯃꯄꯨ ꯑꯣꯏꯕꯥ ꯒ꯭ꯔꯍ: %1$s</string>
+    <string name="u_order_title">ꯆꯧꯘꯗꯤꯌꯥꯒꯤ ꯃꯊꯧ ꯇꯥꯕ</string>
+    <string name="u_order_body">ꯆꯧꯘꯗꯤꯌꯥ ꯈꯨꯗꯤꯡꯃꯛꯀꯤ ꯃꯄꯨ ꯑꯣꯏꯕꯥ ꯒ꯭ꯔꯍ ꯑꯃꯥ ꯂꯩ꯫ ꯅꯨꯡꯊꯤꯂꯒꯤ ꯑꯍꯥꯅꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯔꯣꯏꯕꯥ ꯆꯧꯘꯗꯤꯌꯥ ꯑꯁꯤ ꯅꯨꯃꯤꯠꯀꯤ ꯃꯄꯨꯒꯤꯅꯤ – ꯈꯨꯗꯝꯅꯥ ꯅꯣꯡꯃꯥꯏꯖꯤꯡꯗꯥ ꯎꯗꯚꯦꯒ (ꯅꯨꯃꯤꯠ) ꯑꯃꯁꯨꯡ ꯅꯤꯡꯊꯧꯀꯥꯕꯗꯥ ꯑꯃꯔꯤꯠ (ꯊꯥ)꯫ ꯑꯇꯣꯞꯄ ꯁꯔꯨꯀꯁꯤꯡ ꯒ꯭ꯔꯍꯁꯤꯡꯒꯤ ꯂꯦꯞꯄꯥ ꯂꯩꯇꯅꯥ ꯀꯣꯏꯕꯥ ꯃꯊꯧ ꯑꯃꯗꯥ ꯂꯥꯀꯏ, ꯑꯃꯁꯨꯡ ꯑꯍꯤꯡꯒꯤ ꯃꯁꯥꯒꯤ ꯇꯣꯉꯥꯟꯕꯥ ꯃꯊꯧ ꯑꯃꯥ ꯂꯩ꯫</string>
+    <string name="u_rahu_title">ꯔꯥꯍꯨ ꯀꯥꯜ</string>
+    <string name="u_rahu_body">ꯔꯥꯍꯨ ꯀꯥꯜ ꯑꯁꯤ ꯅꯨꯡꯊꯤꯂꯒꯤ ꯁꯔꯨꯛ ꯅꯤꯄꯥꯟꯒꯤ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯑꯅꯧꯕ ꯊꯕꯛ ꯍꯧꯅꯕꯥ ꯑꯃꯉ꯭ꯒꯜ ꯍꯥꯌꯅꯥ ꯂꯧꯏ꯫ ꯃꯁꯤꯒꯤ ꯃꯐꯝ ꯅꯨꯃꯤꯠꯀꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯍꯣꯡꯏ (ꯃꯈꯥꯗꯥ ꯂꯩꯕꯥ ꯇꯦꯕꯜ ꯌꯦꯡꯕꯤꯌꯨ)꯫ ꯃꯉ꯭ꯒꯜ ꯆꯧꯘꯗꯤꯌꯥ ꯑꯃꯥ ꯔꯥꯍꯨ ꯀꯥꯂꯗꯥ ꯊꯣꯀꯄꯥ ꯃꯇꯃꯗꯥ ꯃꯤ ꯀꯌꯥꯅꯥ, ꯃꯔꯨ ꯑꯣꯏꯅꯥ ꯈꯥ ꯚꯥꯔꯠꯇꯥ, ꯃꯗꯨ ꯊꯥꯗꯣꯛꯄꯥ ꯄꯥꯝꯃꯤ꯫</string>
+    <string name="u_vela_title">ꯚꯥꯔ ꯚꯦꯂꯥ, ꯀꯥꯜ ꯚꯦꯂꯥ ꯑꯃꯁꯨꯡ ꯀꯥꯜ ꯔꯥꯠꯔꯤ</string>
+    <string name="u_vela_body">ꯚꯥꯔ ꯚꯦꯂꯥ ꯑꯃꯁꯨꯡ ꯀꯥꯜ ꯚꯦꯂꯥ ꯑꯁꯤ ꯅꯨꯡꯊꯤꯂꯒꯤ ꯁꯔꯨꯛꯅꯤ, ꯑꯃꯁꯨꯡ ꯀꯥꯜ ꯔꯥꯠꯔꯤ ꯑꯁꯤ ꯑꯍꯤꯡꯒꯤ ꯁꯔꯨꯛ ꯑꯃꯅꯤ; ꯃꯈꯣꯌꯁꯤꯡ ꯑꯁꯤ ꯆꯠꯅꯕꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯃꯉ꯭ꯒꯜ ꯊꯕꯛꯀꯤꯗꯃꯛ ꯐꯠꯇꯕ ꯍꯥꯌꯅꯥ ꯂꯧꯏ꯫ ꯃꯈꯣꯌꯒꯤ ꯃꯅꯨꯡꯗꯒꯤ ꯑꯃꯒꯥ ꯊꯣꯛꯃꯤꯟꯅꯔꯕꯗꯤ ꯐꯕꯥ ꯆꯧꯘꯗꯤꯌꯥꯁꯨ ꯃꯇꯝ ꯀꯌꯥꯗꯥ ꯊꯥꯗꯣꯛꯏ꯫ ꯁꯦꯇꯤꯡꯁꯇꯥ “ꯔꯥꯍꯨ ꯀꯥꯜ ꯑꯃꯁꯨꯡ ꯚꯦꯂꯥ ꯎꯠꯂꯨ” ꯍꯥꯡꯗꯣꯛꯂꯕꯗꯤ ꯑꯦꯞ ꯑꯁꯤꯅꯥ ꯃꯈꯣꯌꯕꯨ ꯃꯇꯃꯒꯤ ꯂꯤꯁ꯭ꯇꯇꯥ ꯈꯣꯟꯖꯦꯜ ꯊꯝꯂꯤ꯫</string>
+    <string name="u_table_title">ꯅꯨꯃꯤꯠꯀꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯂꯧꯁꯤꯡ (ꯅꯨꯡꯊꯤꯜ ꯅꯠꯔꯒꯥ ꯑꯍꯤꯡꯒꯤ ꯁꯔꯨꯛ, 1–8)</string>
+    <string name="u_table_weekday">ꯅꯨꯃꯤꯠ</string>
+    <string name="u_choose_title">ꯐꯕꯥ ꯃꯇꯝ ꯀꯔꯝꯅꯥ ꯈꯜꯂꯒꯅꯤ</string>
+    <string name="u_choose_body">ꯃꯔꯨꯑꯣꯏꯕꯥ ꯍꯧꯔꯛꯐꯃꯒꯤꯗꯃꯛ ꯑꯃꯔꯤꯠ, ꯁꯨꯚ ꯑꯃꯁꯨꯡ ꯂꯥꯚꯇꯥ, ꯑꯃꯁꯨꯡ ꯆꯠꯄ-ꯂꯥꯀꯄꯒꯤꯗꯃꯛ ꯆꯔꯗꯥ ꯃꯃꯥꯡꯗꯥ ꯊꯝꯕꯤꯌꯨ꯫ ꯃꯉ꯭ꯒꯜ ꯊꯕꯛꯀꯤꯗꯃꯛ ꯎꯗꯚꯦꯒ, ꯀꯥꯜ ꯑꯃꯁꯨꯡ ꯔꯣꯒ ꯊꯥꯗꯣꯛꯄꯤꯌꯨ, ꯑꯃꯁꯨꯡ ꯔꯥꯍꯨ ꯀꯥꯜ, ꯚꯥꯔ ꯚꯦꯂꯥ, ꯀꯥꯜ ꯚꯦꯂꯥ ꯅꯠꯔꯒꯥ ꯀꯥꯜ ꯔꯥꯠꯔꯤ ꯈꯣꯟꯖꯦꯜ ꯊꯝꯂꯕꯥ ꯁꯔꯨꯀꯁꯤꯡꯁꯨ ꯊꯥꯗꯣꯛꯄꯤꯌꯨ꯫ ꯂꯨꯍꯣꯡꯕꯒꯨꯝꯕꯥ ꯑꯆꯧꯕꯥ ꯊꯧꯔꯝꯁꯤꯡꯒꯤꯗꯃꯛ ꯇꯤꯊꯤ, ꯅꯛꯁꯠꯔ ꯑꯃꯁꯨꯡ ꯑꯇꯣꯞꯄꯥ ꯋꯥꯐꯃꯁꯤꯡꯁꯨ ꯌꯦꯡꯒꯅꯤꯕꯥ ꯃꯇꯧ ꯆꯨꯝꯕꯥ ꯖ꯭ꯌꯣꯇꯤꯁꯤ ꯑꯃꯒꯤ ꯄꯥꯎꯇꯥꯛ ꯂꯧꯕꯤꯌꯨ꯫</string>
+    <string name="u_app_title">ꯑꯦꯞ ꯑꯁꯤ ꯀꯔꯝꯅꯥ ꯄꯥꯒꯅꯤ</string>
+    <string name="u_app_body">ꯑꯁꯪꯕꯥ ꯁꯔꯨꯀꯁꯤꯡ ꯃꯉ꯭ꯒꯜ, ꯑꯃꯨꯕꯥ-ꯑꯉꯧꯕꯥ ꯃꯌꯥꯏ ꯑꯃꯁꯨꯡ ꯑꯉꯥꯡꯕꯥ ꯑꯃꯉ꯭ꯒꯜꯅꯤ꯫ “ꯍꯧꯖꯤꯛ” ꯍꯥꯌꯅꯥ ꯏꯔꯕꯥ ꯃꯉꯥꯜ ꯄꯤꯔꯕꯥ ꯄꯥꯔꯤ ꯑꯁꯤ ꯆꯠꯂꯤꯕꯥ ꯆꯧꯘꯗꯤꯌꯥꯅꯤ, ꯑꯃꯁꯨꯡ ꯃꯊꯛꯀꯤ ꯕꯦꯅꯔꯅꯥ ꯃꯗꯨ ꯂꯣꯏꯕꯥ ꯐꯥꯑꯣꯕꯥ ꯀꯥꯎꯟꯇꯗꯥꯎꯟ ꯎꯠꯂꯤ꯫ ꯑꯇꯣꯞꯄꯥ ꯅꯨꯃꯤꯠꯁꯤꯡ ꯌꯦꯡꯅꯕꯥ ꯇꯦꯟꯖꯩ ꯅꯠꯔꯒꯥ ꯅꯨꯃꯤꯠꯀꯤ ꯇꯦꯕꯁꯤꯡ, ꯇꯥꯡ ꯈꯜꯂꯅꯕꯥ ꯀꯦꯂꯦꯟꯗꯔ ꯑꯥꯏꯀꯟ, ꯑꯃꯁꯨꯡ ꯃꯐꯝ ꯍꯣꯡꯗꯣꯛꯅꯕꯥ ꯁꯍꯔꯒꯤ ꯕꯥꯔ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ꯫</string>
+    <string name="u_disclaimer_title">ꯆꯥꯟꯕꯤꯗꯨꯅꯥ ꯈꯟꯕꯤꯌꯨ</string>
+    <string name="u_disclaimer_body">ꯆꯧꯘꯗꯤꯌꯥ ꯑꯁꯤ ꯆꯠꯅꯕꯤ ꯊꯥꯖꯕꯒꯤ ꯁꯔꯨꯛ ꯑꯃꯅꯤ꯫ ꯃꯇꯃꯁꯤꯡ ꯑꯁꯤ ꯈꯣꯡꯖꯦꯜ ꯁꯥꯏꯟꯁꯀꯤ ꯃꯑꯣꯡꯗꯥ ꯊꯤꯖꯤꯟꯏ ꯑꯃꯁꯨꯡ ꯃꯇꯝ ꯀꯌꯥꯗꯥ ꯃꯤꯅꯤꯠ ꯑꯃꯒꯤ ꯃꯅꯨꯡꯗꯥ ꯆꯨꯝꯃꯤ, ꯑꯗꯨꯕꯨ ꯃꯈꯣꯌꯁꯤꯡ ꯑꯁꯤ ꯑꯔꯤꯕꯥ ꯂꯝꯖꯤꯡꯕꯒꯤꯗꯃꯛ ꯈꯛꯇꯅꯤ꯫</string>
+    <string name="about_version">ꯚꯔꯁꯟ %1$s (%2$s)</string>
+    <string name="about_developer">%1$s ꯅꯥ ꯁꯦꯃꯈꯤꯕꯥ</string>
+    <string name="about_app_title">ꯑꯦꯞ ꯑꯁꯤꯒꯤ ꯃꯔꯃꯗꯥ</string>
+    <string name="about_app_body">ꯆꯧꯘꯗꯤꯌꯥꯅꯥ ꯁꯍꯔ ꯑꯃꯠꯇꯒꯤ ꯂꯣꯀꯦꯜ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ ꯑꯃꯁꯨꯡ ꯆꯨꯞꯄꯗꯥ ꯌꯨꯝꯐꯝ ꯑꯣꯏꯅꯥ ꯅꯨꯡꯊꯤꯜ ꯑꯃꯁꯨꯡ ꯑꯍꯤꯡꯒꯤ ꯃꯉ꯭ꯒꯜ ꯑꯃꯁꯨꯡ ꯑꯃꯉ꯭ꯒꯜ ꯃꯇꯃꯁꯤꯡ ꯎꯠꯂꯤ꯫ ꯃꯁꯤꯅꯥ ꯔꯥꯍꯨ ꯀꯥꯜ, ꯚꯥꯔ ꯚꯦꯂꯥ, ꯀꯥꯜ ꯚꯦꯂꯥ ꯑꯃꯁꯨꯡ ꯀꯥꯜ ꯔꯥꯠꯔꯤꯁꯨ ꯈꯣꯟꯖꯦꯜ ꯊꯝꯂꯤ ꯑꯃꯁꯨꯡ ꯆꯠꯂꯤꯕꯥ ꯆꯧꯘꯗꯤꯌꯥꯒꯤ ꯂꯥꯏꯕ ꯀꯥꯎꯟꯇꯗꯥꯎꯟ ꯎꯠꯂꯤ꯫</string>
+    <string name="about_features_title">ꯃꯁꯛ ꯈꯟꯅꯕꯁꯤꯡ</string>
+    <string-array name="about_features">
+        <item>ꯇꯥꯡ ꯑꯃꯠꯇꯒꯤ ꯅꯨꯡꯊꯤꯜ ꯑꯃꯁꯨꯡ ꯑꯍꯤꯡꯒꯤ ꯆꯧꯘꯗꯤꯌꯥ</item>
+        <item>ꯂꯥꯏꯕ ꯀꯥꯎꯟꯇꯗꯥꯎꯟꯒꯥ ꯂꯣꯌꯅꯅꯥ ꯆꯠꯂꯤꯕꯥ ꯆꯧꯘꯗꯤꯌꯥ</item>
+        <item>ꯔꯥꯍꯨ ꯀꯥꯜ, ꯚꯥꯔ ꯚꯦꯂꯥ, ꯀꯥꯜ ꯚꯦꯂꯥ ꯑꯃꯁꯨꯡ ꯀꯥꯜ ꯔꯥꯠꯔꯤꯒꯤ ꯈꯣꯟꯖꯦꯜ</item>
+        <item>ꯚꯥꯔꯠ ꯑꯃꯁꯨꯡ ꯃꯥꯂꯦꯃꯒꯤ ꯁꯍꯔꯁꯤꯡ, ꯃꯁꯥꯒꯤ ꯃꯐꯃꯁꯤꯡꯁꯨ</item>
+        <item>ꯏꯪꯂꯤꯁ ꯑꯃꯁꯨꯡ ꯚꯥꯔꯠꯀꯤ ꯂꯣꯟ 22</item>
+        <item>ꯄꯨꯡ 12 ꯅꯠꯔꯒꯥ 24 ꯒꯤ ꯄꯨꯡ, ꯂꯥꯏꯠ ꯑꯃꯁꯨꯡ ꯗꯥꯔꯛ ꯊꯤꯝ</item>
+        <item>ꯑꯣꯐꯂꯥꯏꯟꯗꯥ ꯃꯄꯨꯡ ꯐꯥꯅꯥ ꯊꯕꯛ ꯇꯧꯏ</item>
+    </string-array>
+    <string name="about_calc_title">ꯃꯇꯃꯁꯤꯡ ꯀꯔꯝꯅꯥ ꯊꯤꯖꯤꯟꯕꯒꯦ</string>
+    <string name="about_calc_body">ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ ꯑꯃꯁꯨꯡ ꯆꯨꯞꯄ ꯑꯁꯤ ꯅꯍꯥꯛꯀꯤ ꯗꯤꯚꯥꯏꯁꯇꯥ ꯈꯛꯇꯗꯥ ꯁ꯭ꯇꯦꯟꯗꯔꯗ ꯈꯣꯡꯖꯦꯜ ꯏꯛꯋꯦꯁꯟ (NOAA ꯅꯨꯃꯤꯠꯀꯤ ꯃꯐꯝ ꯑꯦꯂꯒꯣꯔꯤꯊꯝ) ꯁꯤꯖꯤꯟꯅꯗꯨꯅꯥ, ꯁꯍꯔꯒꯤ ꯂꯦꯇꯤꯇꯌꯨꯗ, ꯂꯣꯡꯖꯤꯇꯌꯨꯗ ꯑꯃꯁꯨꯡ ꯇꯥꯏꯝ ꯖꯣꯟ, ꯗꯦꯂꯥꯏꯠ ꯁꯦꯚꯤꯡ ꯌꯥꯑꯣꯅꯥ, ꯂꯧꯗꯨꯅꯥ ꯊꯤꯖꯤꯟꯏ꯫ ꯅꯨꯃꯤꯠꯀꯤ ꯃꯊꯛꯀꯤ ꯃꯅꯥꯛ ꯅꯠꯔꯒꯥ ꯃꯌꯥꯏꯅꯥ ꯑꯀꯥꯁꯀꯤ ꯃꯅꯥꯛ ꯌꯧꯕꯥ ꯃꯇꯝ ꯑꯗꯨ ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ ꯍꯥꯌꯅꯥ ꯂꯧꯒꯗ꯭ꯔꯥ ꯍꯥꯌꯕꯗꯨ ꯁꯦꯇꯤꯡꯁꯇꯥ ꯈꯜꯂꯕꯥ ꯌꯥꯏ꯫</string>
+    <string name="about_privacy_title">ꯃꯔꯥꯜ ꯂꯣꯠꯄ</string>
+    <string name="about_privacy_body">ꯆꯧꯘꯗꯤꯌꯥꯒꯤꯗꯃꯛ ꯑꯦꯀꯥꯎꯟꯇ ꯃꯊꯧ ꯇꯥꯗꯦ꯫ ꯑꯦꯞ ꯑꯁꯤ ꯐ꯭ꯔꯤ ꯑꯣꯏꯅꯥ ꯊꯝꯅꯕꯒꯤꯗꯃꯛ ꯃꯁꯤꯗꯥ Google AdMob ꯒꯤ ꯑꯦꯗꯁꯤꯡ ꯎꯠꯂꯤ, ꯑꯃꯁꯨꯡ ꯁꯤꯖꯤꯟꯅꯕꯥ, ꯀ꯭ꯔꯦꯁ, ꯑꯦꯗꯀꯤ ꯊꯕꯛ ꯑꯃꯁꯨꯡ ꯃꯤꯁꯤꯡꯅꯥ ꯑꯦꯞ ꯑꯁꯤ ꯀꯔꯝꯅꯥ ꯐꯪꯂꯤꯕꯒꯦ ꯍꯥꯌꯕꯥ ꯊꯥꯖꯤꯟꯅꯕꯥ Google Firebase ꯑꯃꯁꯨꯡ AppsFlyer ꯁꯤꯖꯤꯟꯅꯩ꯫ ꯁꯦꯚꯥꯁꯤꯡ ꯑꯁꯤꯅꯥ ꯅꯍꯥꯛꯀꯤ ꯗꯤꯚꯥꯏꯁꯀꯤ ꯑꯦꯗ ID, ꯅꯍꯥꯛꯀꯤ IP ꯑꯦꯗ꯭ꯔꯦꯁꯇꯒꯤ ꯈꯉꯕꯥ ꯌꯥꯕꯥ ꯃꯐꯝ ꯑꯃꯁꯨꯡ ꯁꯤꯖꯤꯟꯅꯕꯒꯤ ꯗꯦꯇꯥ ꯄ꯭ꯔꯣꯁꯦꯁ ꯇꯧꯕꯥ ꯌꯥꯏ꯫ ꯅꯍꯥꯛꯀꯤ ꯁꯍꯔꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯁꯦꯇꯤꯡꯁꯁꯤꯡ ꯅꯍꯥꯛꯀꯤ ꯗꯤꯚꯥꯏꯁꯇꯥ ꯈꯛꯇꯗꯥ ꯂꯩ꯫ ꯑꯥꯏꯟꯅꯥ ꯃꯊꯧ ꯇꯥꯕꯥ ꯃꯐꯃꯁꯤꯡꯗꯥ, ꯅꯍꯥꯛꯅꯥ ꯁꯦꯇꯤꯡꯁ → ꯄ꯭ꯔꯥꯏꯚꯦꯁꯤꯒꯤ ꯈꯟꯕꯁꯤꯡꯗꯥ ꯅꯍꯥꯛꯀꯤ ꯈꯟꯕꯁꯤꯡ ꯍꯣꯡꯗꯣꯛꯄꯥ ꯌꯥꯏ꯫</string>
+    <string name="about_disclaimer_title">ꯊꯧꯗꯥꯡ ꯌꯥꯗꯕ</string>
+    <string name="about_disclaimer_body">ꯆꯧꯘꯗꯤꯌꯥꯒꯤ ꯃꯇꯃꯁꯤꯡ ꯑꯁꯤ ꯆꯠꯅꯕꯤ ꯊꯥꯖꯕꯁꯤꯡꯗꯥ ꯌꯨꯝꯐꯝ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯑꯔꯤꯕꯥ ꯈꯪꯍꯟꯅꯕꯒꯤꯗꯃꯛ ꯈꯛꯇꯅꯤ꯫ ꯃꯔꯨꯑꯣꯏꯕꯥ ꯋꯥꯔꯦꯞ ꯂꯧꯗ꯭ꯔꯤꯉꯩꯗꯥ ꯃꯁꯥꯒꯤ ꯋꯥꯈꯜ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ ꯅꯠꯔꯒꯥ ꯃꯁꯛ ꯈꯉꯕꯥ ꯑꯃꯒꯤ ꯄꯥꯎꯇꯥꯛ ꯂꯧꯕꯤꯌꯨ꯫</string>
+    <string name="about_contact_title">ꯄꯥꯎ ꯐꯥꯎꯅꯕ ꯑꯃꯁꯨꯡ ꯃꯇꯦꯡ</string>
+    <string name="about_email">ꯑꯩꯈꯣꯌꯗꯥ ꯏꯃꯦꯜ ꯊꯥꯕꯤꯌꯨ</string>
+    <string name="about_rate">Google Play ꯗꯥ ꯔꯦꯇꯤꯡ ꯄꯤꯕꯤꯌꯨ</string>
+    <string name="about_share">ꯃꯔꯨꯞꯁꯤꯡꯒꯥ ꯁꯦꯌꯔ ꯇꯧꯕꯤꯌꯨ</string>
+    <string name="about_more_apps">%1$s ꯒꯤ ꯍꯦꯟꯅꯥ ꯑꯦꯞ</string>
+    <string name="about_licenses_title">ꯑꯣꯄꯟ-ꯁꯣꯔꯁ ꯁꯣꯐꯇꯋꯥꯔ</string>
+    <string name="about_licenses_body">Google ꯒꯤ Jetpack Compose, AndroidX ꯑꯃꯁꯨꯡ Material Design ꯑꯥꯏꯀꯅꯁꯤꯡꯅꯥ ꯁꯦꯃꯈꯤ, ꯃꯈꯣꯌꯁꯤꯡ Apache License 2.0 ꯒꯤ ꯃꯈꯥꯗꯥ ꯂꯥꯏꯁꯦꯟꯁ ꯐꯪꯂꯤ꯫</string>
+    <string name="about_copyright">© %1$s %2$s. ꯍꯛ ꯄꯨꯝꯅꯃꯛ ꯉꯥꯛꯇꯨꯅꯥ ꯊꯝꯂꯤ꯫</string>
+    <string name="places_section">ꯚꯥꯔꯠꯀꯤ ꯃꯐꯃꯁꯤꯡ</string>
+    <string name="places_more">%2$s ꯒꯤ ꯃꯅꯨꯡꯗꯒꯤ ꯃꯐꯝ %1$s ꯎꯠꯂꯤ꯫ ꯍꯦꯟꯅꯥ ꯃꯌꯦꯛ ꯏꯕꯤꯌꯨ ꯅꯠꯔꯒꯥ ꯁ꯭ꯇꯦꯠ ꯅꯠꯔꯒꯥ ꯗꯤꯁ꯭ꯠꯔꯤꯛ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ, ꯈꯨꯗꯝ “Rampur Bareilly”꯫</string>
+    <string name="places_loading">ꯚꯥꯔꯠꯀꯤ ꯃꯐꯃꯁꯤꯡ ꯊꯤꯔꯤ…</string>
+    <string name="add_city_nearest">ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯅꯛꯄ ꯃꯐꯝ: %1$s (%2$s ꯀꯤ.ꯃꯤ.)</string>
+    <string name="add_city_tz_auto">ꯇꯥꯏꯝ ꯖꯣꯟ ꯃꯁꯥꯃꯛꯇꯅꯥ ꯈꯪꯗꯣꯀꯈꯤ: %1$s</string>
+    <string name="add_city_tz_mismatch">ꯇꯥꯏꯝ ꯖꯣꯟ ꯑꯁꯤ ꯀꯣꯑꯣꯔꯗꯤꯅꯦꯠ ꯑꯁꯤꯒꯤ ꯂꯣꯀꯦꯜ ꯅꯨꯃꯤꯠꯀꯤ ꯃꯇꯃꯗꯒꯤ ꯄꯨꯡ %1$s ꯇꯣꯉꯥꯟꯏ꯫ ꯂꯣꯡꯖꯤꯇꯌꯨꯗ ꯑꯃꯁꯨꯡ ꯇꯥꯏꯝ ꯖꯣꯟ ꯌꯦꯡꯕꯤꯌꯨ꯫</string>
+    <string name="add_city_outside_india">ꯀꯣꯑꯣꯔꯗꯤꯅꯦꯠ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯃꯄꯥꯟꯗꯥ ꯂꯩ, ꯑꯗꯨꯕꯨ ꯇꯥꯏꯝ ꯖꯣꯟ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯁ꯭ꯇꯦꯟꯗꯔꯗ ꯇꯥꯏꯝꯅꯤ꯫</string>
+    <string name="error_zero_coordinates">ꯂꯦꯇꯤꯇꯌꯨꯗ 0, ꯂꯣꯡꯖꯤꯇꯌꯨꯗ 0 ꯑꯁꯤ ꯁꯃꯨꯗ꯭ꯔꯗꯥ ꯂꯩ꯫ ꯑꯆꯨꯝꯕꯥ ꯀꯣꯑꯣꯔꯗꯤꯅꯦꯠ ꯏꯕꯤꯌꯨ꯫</string>
+    <string name="about_data_title">ꯃꯐꯃꯒꯤ ꯗꯦꯇꯥ</string>
+    <string name="about_data_body">ꯚꯥꯔꯠꯀꯤ ꯃꯐꯃꯁꯤꯡꯒꯤ ꯃꯤꯡ, ꯗꯤꯁ꯭ꯠꯔꯤꯛ, ꯁ꯭ꯇꯦꯠ ꯑꯃꯁꯨꯡ ꯀꯣꯑꯣꯔꯗꯤꯅꯦꯠꯁꯤꯡ GeoNames (www.geonames.org) ꯗꯒꯤ ꯂꯧꯈꯤ, ꯃꯈꯣꯌꯁꯤꯡ Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) ꯒꯤ ꯃꯈꯥꯗꯥ ꯂꯥꯏꯁꯦꯟꯁ ꯐꯪꯂꯤ꯫ ꯗꯦꯇꯥ ꯑꯁꯤ ꯑꯣꯐꯂꯥꯏꯟꯗꯥ ꯁꯤꯖꯤꯟꯅꯅꯕꯥ ꯈꯟꯗꯨꯅꯥ ꯍꯣꯡꯗꯣꯀꯈꯤ꯫ GeoNames ꯅꯥ ꯃꯁꯤ ꯋꯥꯁꯛ ꯑꯃꯠꯇꯥ ꯌꯥꯑꯣꯗꯅꯥ “ꯂꯩꯔꯤꯕꯥ ꯃꯑꯣꯡꯗꯨꯃꯛ” ꯄꯤꯔꯤ꯫</string>
+    <string name="title_gps_location">GPS ꯃꯐꯝ</string>
+    <string name="choose_from_title">ꯃꯁꯤꯗꯒꯤ ꯈꯜꯂꯨ</string>
+    <string name="choose_manually">ꯃꯁꯥꯅꯥ (ꯄꯥꯎꯇꯥꯛ ꯄꯤꯔꯤ)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">ꯁꯍꯔ</string>
+    <string name="gps_field_state">ꯁ꯭ꯇꯦꯠ</string>
+    <string name="gps_field_country">ꯂꯩꯕꯥꯛ</string>
+    <string name="gps_field_latitude">ꯂꯦꯇꯤꯇꯌꯨꯗ</string>
+    <string name="gps_field_longitude">ꯂꯣꯡꯖꯤꯇꯌꯨꯗ</string>
+    <string name="gps_field_timezone">ꯇꯥꯏꯝ ꯖꯣꯟ (Olson)</string>
+    <string name="gps_field_elevation">ꯋꯥꯡꯕ</string>
+    <string name="gps_field_offset">ꯇꯥꯏꯝ ꯖꯣꯟꯒꯤ ꯈꯦꯠꯅꯕ</string>
+    <string name="action_save">ꯁꯦꯚ ꯇꯧ</string>
+    <string name="gps_fetching">GPS ꯃꯐꯝ ꯂꯧꯔꯤ…</string>
+    <string name="gps_permission_required">GPS ꯅꯥ ꯅꯍꯥꯛꯀꯤ ꯀꯣꯑꯣꯔꯗꯤꯅꯦꯠ ꯈꯪꯅꯕꯥ ꯃꯐꯃꯒꯤ ꯑꯌꯥꯕ ꯃꯊꯧ ꯇꯥꯏ꯫</string>
+    <string name="gps_location_disabled">ꯗꯤꯚꯥꯏꯁꯀꯤ ꯃꯐꯝ (GPS) ꯑꯣꯐ ꯇꯧꯔꯦ꯫ ꯃꯁꯤ ꯑꯣꯟ ꯇꯧꯕꯤꯌꯨ ꯅꯠꯔꯒꯥ ꯃꯈꯥꯗꯥ ꯑꯀꯨꯞꯄ ꯏꯕꯤꯌꯨ꯫</string>
+    <string name="gps_unavailable">GPS ꯃꯐꯝ ꯈꯪꯕꯥ ꯉꯃꯗꯦ꯫ ꯑꯃꯨꯛ ꯍꯟꯅꯥ ꯍꯣꯠꯅꯕꯤꯌꯨ ꯅꯠꯔꯒꯥ ꯃꯈꯥꯗꯥ ꯑꯀꯨꯞꯄ ꯏꯕꯤꯌꯨ꯫</string>
+    <string name="gps_enable_location">GPS ꯑꯣꯟ ꯇꯧ</string>
+    <string name="gps_retry">GPS ꯑꯃꯨꯛ ꯍꯟꯅꯥ</string>
+    <string name="gps_grant_permission">GPS ꯑꯌꯥꯕ ꯄꯤꯌꯨ</string>
+    <string name="gps_error_city">ꯁꯍꯔꯒꯤ ꯃꯤꯡ ꯏꯕꯤꯌꯨ</string>
+    <string name="gps_error_coords">ꯆꯨꯝꯕꯥ ꯑꯃꯁꯨꯡ ꯁꯨꯟꯌ ꯅꯠꯇꯕꯥ ꯀꯣꯑꯣꯔꯗꯤꯅꯦꯠ ꯏꯕꯤꯌꯨ</string>
+    <string name="global_cities_section">ꯃꯥꯂꯦꯝ ꯄꯨꯝꯕꯗꯥ ꯊꯤꯕ</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">ꯍꯧꯔꯣ</string>
+    <string name="onb_continue">ꯃꯈꯥ ꯆꯠꯊꯧ</string>
+    <string name="onb_finish">ꯆꯣꯘꯗꯤꯌꯥ ꯁꯤꯖꯤꯟꯅꯕ ꯍꯧꯔꯣ</string>
+    <string name="onb_welcome_sample_title">ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯃꯨꯍꯨꯔꯠ ꯑꯃꯁꯨꯡ ꯃꯇꯝ</string>
+    <string name="onb_feat_timings_title">ꯑꯆꯨꯝꯕ ꯅꯨꯃꯤꯠꯀꯤ ꯃꯇꯝ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯚ ꯇꯥꯏꯃꯔ</string>
+    <string name="onb_feat_timings_desc">ꯑꯣꯐꯂꯥꯏꯟ NOAA ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄ-ꯇꯥꯕ, ꯅꯨꯃꯤꯠ/ꯑꯍꯤꯡ ꯆꯣꯘꯗꯤꯌꯥ ꯑꯃꯁꯨꯡ ꯔꯥꯍꯨ ꯀꯥꯜ।</string>
+    <string name="onb_feat_lang_title">ꯂꯣꯟ ꯲꯳, ꯈꯨꯗꯛꯇ ꯍꯣꯡꯕ</string>
+    <string name="onb_feat_lang_desc">ꯏꯪꯂꯤꯁ ꯑꯃꯁꯨꯡ ꯚꯥꯔꯠꯀꯤ ꯂꯣꯟ ꯲꯲ ꯈꯨꯗꯛꯇ ꯑꯣꯐꯂꯥꯏꯟ ꯍꯣꯡꯏ।</string>
+    <string name="onb_feat_city_title">ꯚꯥꯔꯠ ꯄꯨꯝꯕꯒꯤ ꯑꯣꯐꯂꯥꯏꯟ ꯁꯍꯔ ꯑꯃꯁꯨꯡ GPS</string>
+    <string name="onb_feat_city_desc">ꯚꯥꯔꯠꯀꯤ ꯁꯍꯔ ꯑꯃꯁꯨꯡ ꯈꯨꯡꯒꯪ ꯵,꯰꯰,꯰꯰꯰+ ꯑꯣꯐꯂꯥꯏꯟ ꯑꯃꯁꯨꯡ GPS।</string>
+    <string name="onb_lang_title">ꯅꯍꯥꯛꯀꯤ ꯂꯣꯟ ꯈꯟꯂꯣ</string>
+    <string name="onb_lang_subtitle">ꯄꯥꯝꯖꯕ ꯂꯣꯟ ꯈꯟꯂꯣ। ꯈꯨꯗꯛꯇ ꯑꯦꯞ ꯄꯨꯝꯕꯗ ꯆꯠꯅꯒꯅꯤ।</string>
+    <string name="onb_lang_search_hint">ꯂꯣꯟ ꯊꯤꯔꯣ…</string>
+    <string name="onb_lang_no_results">“%1$s” ꯒ ꯆꯥꯅꯕ ꯂꯣꯟ ꯂꯩꯇꯦ</string>
+    <string name="onb_city_title">ꯅꯍꯥꯛꯀꯤ ꯁꯍꯔ ꯈꯟꯂꯣ</string>
+    <string name="onb_city_subtitle">ꯃꯐꯝ ꯑꯗꯨꯃꯛ ꯈꯪꯗꯣꯛꯅꯕ ꯂꯣꯀꯦꯁꯟ ꯑꯌꯥꯕ ꯄꯤꯌꯨ, ꯅꯠꯇ꯭ꯔꯒ ꯃꯨꯝꯕꯥꯏꯒꯤꯗꯃꯛ ꯌꯥꯗꯦ ꯈꯟꯂꯣ।</string>
+    <string name="onb_city_detecting">ꯃꯣꯕꯥꯏꯜ ꯂꯣꯀꯦꯁꯟꯗꯒꯤ ꯁꯍꯔ ꯊꯤꯔꯤ…</string>
+    <string name="onb_city_detected_badge">ꯃꯣꯕꯥꯏꯜ ꯂꯣꯀꯦꯁꯟꯗꯒꯤ ꯈꯪꯗꯣꯛꯂꯦ</string>
+    <string name="onb_city_default_badge">ꯗꯤꯐꯣꯜꯠ ꯁꯍꯔ ꯈꯟꯂꯦ</string>
+    <string name="onb_city_manual_badge">ꯈꯟꯂꯕ ꯁꯍꯔ</string>
+    <string name="onb_city_denied_note">ꯂꯣꯀꯦꯁꯟ ꯑꯌꯥꯕ ꯄꯤꯗꯦ — ꯃꯨꯝꯕꯥꯏ, ꯏꯟꯗꯤꯌꯥ ꯃꯁꯥꯃꯛꯅ ꯈꯟꯂꯦ।</string>
+    <string name="onb_city_gps_off_note">ꯃꯣꯕꯥꯏꯜ GPS ꯃꯨꯠꯂꯤ — ꯃꯨꯝꯕꯥꯏ, ꯏꯟꯗꯤꯌꯥ ꯗꯤꯐꯣꯜꯠ ꯑꯣꯏꯅ ꯈꯟꯂꯦ।</string>
+    <string name="onb_city_allow_btn">ꯂꯣꯀꯦꯁꯟ ꯑꯌꯥꯕ ꯄꯤꯌꯨ</string>
+    <string name="onb_city_manual_toggle">ꯃꯁꯥꯅ ꯁꯍꯔ ꯈꯟꯂꯣ</string>
+    <string name="onb_city_hide_manual">ꯊꯤꯕ ꯂꯣꯠꯂꯣ</string>
+</resources>

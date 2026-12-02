@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gujarati -->
+<resources>
+    <string name="app_name">ચોઘડિયા</string>
+    <string name="app_tagline">દરરોજના શુભ મુહૂર્ત</string>
+    <string name="title_settings">સેટિંગ્સ</string>
+    <string name="title_city_search">શહેર પસંદ કરો</string>
+    <string name="title_understand">ચોઘડિયા સમજો</string>
+    <string name="title_about">એપ વિશે</string>
+    <string name="drawer_home">આજના ચોઘડિયા</string>
+    <string name="drawer_like">ચોઘડિયા પસંદ કરો</string>
+    <string name="drawer_share">ચોઘડિયા શેર કરો</string>
+    <string name="drawer_rate">ચોઘડિયાને રેટિંગ આપો</string>
+    <string name="drawer_feedback">પ્રતિસાદ મોકલો</string>
+    <string name="drawer_more_apps">વધુ એપ્સ</string>
+    <string name="drawer_version">આવૃત્તિ %1$s</string>
+    <string name="menu_settings">સેટિંગ્સ</string>
+    <string name="menu_today">આજ પર જાઓ</string>
+    <string name="menu_choose_date">તારીખ પસંદ કરો</string>
+    <string name="menu_change_city">શહેર બદલો</string>
+    <string name="menu_understand">ચોઘડિયા સમજો</string>
+    <string name="menu_share">એપ શેર કરો</string>
+    <string name="menu_exit">બહાર નીકળો</string>
+    <string name="cd_open_menu">નેવિગેશન મેનૂ ખોલો</string>
+    <string name="cd_back">પાછા</string>
+    <string name="cd_more">વધુ વિકલ્પો</string>
+    <string name="cd_choose_date">તારીખ પસંદ કરો</string>
+    <string name="cd_previous_day">પાછલો દિવસ</string>
+    <string name="cd_next_day">આગલો દિવસ</string>
+    <string name="cd_clear">સાફ કરો</string>
+    <string name="cd_selected">પસંદ કરેલું</string>
+    <string name="cd_delete_city">%1$s કાઢી નાખો</string>
+    <string name="cd_scroll_list">ઉપર અથવા નીચે સ્ક્રોલ કરો</string>
+    <string name="cd_app_logo">ચોઘડિયા લોગો</string>
+    <string name="like_title">ચોઘડિયા ગમે છે?</string>
+    <string name="like_message">એપ વાપરવા બદલ આભાર! એક રેટિંગ અથવા શેરથી વધુ લોકો તેને શોધી શકે છે.</string>
+    <string name="like_rate">હમણાં રેટિંગ આપો</string>
+    <string name="like_share">શેર કરો</string>
+    <string name="like_later">હમણાં નહીં</string>
+    <string name="share_message">%1$s – તમારા શહેર માટે દૈનિક ચોઘડિયા, રાહુ કાળ અને વેળાનો સમય. ડાઉનલોડ કરો: %2$s</string>
+    <string name="share_chooser_title">આના દ્વારા શેર કરો</string>
+    <string name="feedback_subject">%1$s પ્રતિસાદ (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nડિવાઇસ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">આ કાર્ય પૂર્ણ કરવા માટે કોઈ એપ મળી નથી</string>
+    <string name="day_choghadiya">દિવસના ચોઘડિયા</string>
+    <string name="night_choghadiya">રાત્રિના ચોઘડિયા</string>
+    <string name="sunrise_at">સૂર્યોદય %1$s</string>
+    <string name="sunset_at">સૂર્યાસ્ત %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">હમણાં</string>
+    <string name="rahu_kaal">રાહુ કાળ</string>
+    <string name="vela_vaar">વાર વેળા</string>
+    <string name="vela_kaal">કાળ વેળા</string>
+    <string name="vela_kaal_ratri">કાળ રાત્રિ</string>
+    <string name="polar_message">આ તારીખે %1$s માં સૂર્યોદય કે સૂર્યાસ્ત થતો નથી, તેથી ચોઘડિયાની ગણતરી કરી શકાતી નથી.</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">નોંધ</string>
+    <string name="note_timezone">બધા સમય %1$s (%2$s) ના સ્થાનિક સમય મુજબ છે અને જ્યાં લાગુ પડે ત્યાં ડેલાઇટ સેવિંગ મુજબ ગોઠવેલા છે.</string>
+    <string name="note_sunrise">ચોઘડિયાનો દિવસ સૂર્યોદયથી શરૂ થાય છે અને મધ્યરાત્રિ પછી પણ આગલા સૂર્યોદય સુધી ચાલે છે.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">શ્રેષ્ઠ</string>
+    <string name="quality_good">સારું</string>
+    <string name="quality_gain">લાભદાયી</string>
+    <string name="quality_neutral">સામાન્ય</string>
+    <string name="quality_bad">ખરાબ</string>
+    <string name="quality_loss">નુકસાનકારક</string>
+    <string name="quality_evil">અનિષ્ટ</string>
+    <string name="chog_amrit">અમૃત</string>
+    <string name="chog_shubh">શુભ</string>
+    <string name="chog_labh">લાભ</string>
+    <string name="chog_char">ચલ</string>
+    <string name="chog_udveg">ઉદ્વેગ</string>
+    <string name="chog_kaal">કાળ</string>
+    <string name="chog_rog">રોગ</string>
+    <string name="planet_sun">સૂર્ય</string>
+    <string name="planet_moon">ચંદ્ર</string>
+    <string name="planet_mars">મંગળ</string>
+    <string name="planet_mercury">બુધ</string>
+    <string name="planet_jupiter">ગુરુ (બૃહસ્પતિ)</string>
+    <string name="planet_venus">શુક્ર</string>
+    <string name="planet_saturn">શનિ</string>
+    <string name="meaning_amrit">સૌથી ઉત્તમ સમય, દરેક પ્રકારના શુભ કાર્ય માટે યોગ્ય.</string>
+    <string name="meaning_shubh">સમારંભ, લગ્ન અને ધાર્મિક વિધિ માટે સારું.</string>
+    <string name="meaning_labh">વ્યવસાય, અભ્યાસ અથવા નવી કુશળતા શીખવાની શરૂઆત માટે સારું.</string>
+    <string name="meaning_char">મુસાફરી અને હરફરવાળા કાર્યો માટે યોગ્ય.</string>
+    <string name="meaning_udveg">સામાન્ય રીતે શુભ કાર્યમાં ટાળવામાં આવે છે; સરકારી કાર્યો માટે યોગ્ય માનવામાં આવે છે.</string>
+    <string name="meaning_kaal">શુભ કાર્યમાં ટાળવામાં આવે છે; પરંપરાગત રીતે ધન સંચયના કાર્યો સાથે જોડાયેલું છે.</string>
+    <string name="meaning_rog">શુભ કાર્યમાં ટાળવામાં આવે છે; પરંપરાગત રીતે વિવાદ ઉકેલવા અને સ્પર્ધા સાથે જોડાયેલું છે.</string>
+    <string-array name="weekdays_short">
+        <item>રવિ</item>
+        <item>સોમ</item>
+        <item>મંગળ</item>
+        <item>બુધ</item>
+        <item>ગુરુ</item>
+        <item>શુક્ર</item>
+        <item>શનિ</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>રવિવાર</item>
+        <item>સોમવાર</item>
+        <item>મંગળવાર</item>
+        <item>બુધવાર</item>
+        <item>ગુરુવાર</item>
+        <item>શુક્રવાર</item>
+        <item>શનિવાર</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ર</item>
+        <item>સો</item>
+        <item>મં</item>
+        <item>બુ</item>
+        <item>ગુ</item>
+        <item>શુ</item>
+        <item>શ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>જાન્યુઆરી</item>
+        <item>ફેબ્રુઆરી</item>
+        <item>માર્ચ</item>
+        <item>એપ્રિલ</item>
+        <item>મે</item>
+        <item>જૂન</item>
+        <item>જુલાઈ</item>
+        <item>ઑગસ્ટ</item>
+        <item>સપ્ટેમ્બર</item>
+        <item>ઑક્ટોબર</item>
+        <item>નવેમ્બર</item>
+        <item>ડિસેમ્બર</item>
+    </string-array>
+    <string name="settings_language">ભાષા</string>
+    <string name="settings_language_device">ડિવાઇસની ભાષા</string>
+    <string name="settings_theme">થીમ</string>
+    <string name="theme_system">સિસ્ટમ મુજબ</string>
+    <string name="theme_light">ક્લાસિક</string>
+    <string name="theme_dark">ડાર્ક</string>
+    <string name="theme_red">લાલ</string>
+    <string name="theme_green">લીલો</string>
+    <string name="theme_blue">વાદળી</string>
+    <string name="settings_muhurat_icon">ચોઘડિયા મુહૂર્ત આઇકન</string>
+    <string name="icon_traditional">પરંપરાગત</string>
+    <string name="icon_modern">આધુનિક</string>
+    <string name="settings_clock">ઘડિયાળ ફોર્મેટ</string>
+    <string name="clock_24">24 કલાક</string>
+    <string name="clock_12">12 કલાક</string>
+    <string name="settings_sunrise">સૂર્યોદયની વ્યાખ્યા</string>
+    <string name="sunrise_upper">ખગોળીય</string>
+    <string name="sunrise_centre">હિન્દુ</string>
+    <string name="settings_show_rahu">રાહુ કાળ અને વેળા બતાવો</string>
+    <string name="settings_show_rahu_on">હા</string>
+    <string name="settings_show_rahu_off">ના</string>
+    <string name="settings_city">શહેર</string>
+    <string name="settings_add_city">નવું શહેર ઉમેરો</string>
+    <string name="settings_add_city_sub">અક્ષાંશ, રેખાંશ અને સમય ઝોન દાખલ કરો</string>
+    <string name="settings_privacy_choices">ગોપનીયતા વિકલ્પો</string>
+    <string name="settings_privacy_choices_sub">જાહેરાત અને ડેટા સંમતિ મેનેજ કરો</string>
+    <string name="dialog_cancel">રદ કરો</string>
+    <string name="dialog_ok">બરાબર</string>
+    <string name="search_hint">શહેર શોધો</string>
+    <string name="my_cities">મારાં શહેરો</string>
+    <string name="all_cities">બધાં શહેરો</string>
+    <string name="no_results">“%1$s” સાથે કોઈ શહેર મળ્યું નથી</string>
+    <string name="add_city_title">શહેર ઉમેરો</string>
+    <string name="field_city_name">શહેરનું નામ</string>
+    <string name="field_latitude">અક્ષાંશ (−90 થી 90)</string>
+    <string name="field_longitude">રેખાંશ (−180 થી 180)</string>
+    <string name="field_timezone">સમય ઝોન (દા.ત. Asia/Kolkata)</string>
+    <string name="error_name">શહેરનું નામ દાખલ કરો</string>
+    <string name="error_latitude">−90 અને 90 વચ્ચેનો અક્ષાંશ દાખલ કરો</string>
+    <string name="error_longitude">−180 અને 180 વચ્ચેનો રેખાંશ દાખલ કરો</string>
+    <string name="error_timezone">સૂચનોમાંથી માન્ય સમય ઝોન પસંદ કરો</string>
+    <string name="action_add">ઉમેરો</string>
+    <string name="picker_title">તારીખ પસંદ કરો</string>
+    <string name="picker_today">આજે</string>
+    <string name="u_what_title">ચોઘડિયા શું છે?</string>
+    <string name="u_what_body">ચોઘડિયા સમયને વહેંચવાની એક પરંપરાગત વૈદિક પદ્ધતિ છે, જેનાથી કોઈ પણ કાર્ય શરૂ કરવાનું શુભ મુહૂર્ત જાણી શકાય છે. સૂર્યોદયથી સૂર્યાસ્ત સુધીના દિવસને આઠ સરખા ભાગમાં અને સૂર્યાસ્તથી આગલા સૂર્યોદય સુધીની રાત્રિને પણ આઠ ભાગમાં વહેંચવામાં આવે છે. દરેક ભાગ આશરે ચાર ઘડી (લગભગ 90 મિનિટ) નો હોય છે, તેથી તેનું નામ પડ્યું: ચો (ચાર) + ઘડિયા (ઘડી). તેને ચતુર્ષ્ટિકા મુહૂર્ત પણ કહે છે.</string>
+    <string name="u_calc_title">તેની ગણતરી કેવી રીતે થાય છે?</string>
+    <string name="u_calc_body">ચોઘડિયા તમારા સ્થાનના વાસ્તવિક સૂર્યોદય અને સૂર્યાસ્ત પર આધાર રાખે છે, તેથી દરેક ભાગની અવધિ શહેર અને ઋતુ સાથે બદલાય છે. આ એપ પસંદ કરેલા શહેર માટે સૂર્યોદય અને સૂર્યાસ્તની ગણતરી કરે છે, દિવસ અને રાત્રિને આઠ-આઠ સરખા ભાગમાં વહેંચે છે અને વાર મુજબ દરેક ભાગને તેનું ચોઘડિયું આપે છે.</string>
+    <string name="u_types_title">સાત ચોઘડિયા</string>
+    <string name="u_planet">સ્વામી ગ્રહ: %1$s</string>
+    <string name="u_order_title">ચોઘડિયાનો ક્રમ</string>
+    <string name="u_order_body">દરેક ચોઘડિયાનો એક સ્વામી ગ્રહ હોય છે. દિવસનું પહેલું અને છેલ્લું ચોઘડિયું વારના સ્વામીનું હોય છે – જેમ કે રવિવારે ઉદ્વેગ (સૂર્ય) અને સોમવારે અમૃત (ચંદ્ર). બાકીના ભાગ ગ્રહોના એક નિશ્ચિત ચક્રીય ક્રમમાં આવે છે, અને રાત્રિનો પોતાનો અલગ નિશ્ચિત ક્રમ હોય છે.</string>
+    <string name="u_rahu_title">રાહુ કાળ</string>
+    <string name="u_rahu_body">રાહુ કાળ દિવસનો આઠમો ભાગ છે, જેને નવું કાર્ય શરૂ કરવા માટે અશુભ માનવામાં આવે છે. તેનું સ્થાન વાર મુજબ બદલાય છે (નીચેનું કોષ્ટક જુઓ). જ્યારે કોઈ શુભ ચોઘડિયું રાહુ કાળમાં આવે, ત્યારે ઘણા લોકો, ખાસ કરીને દક્ષિણ ભારતમાં, તેને ટાળવાનું પસંદ કરે છે.</string>
+    <string name="u_vela_title">વાર વેળા, કાળ વેળા અને કાળ રાત્રિ</string>
+    <string name="u_vela_body">વાર વેળા અને કાળ વેળા દિવસના ભાગ છે અને કાળ રાત્રિ રાત્રિનો એક ભાગ છે, જેને પરંપરાગત રીતે શુભ (માંગલિક) કાર્યો માટે પ્રતિકૂળ માનવામાં આવે છે. તેમાંના કોઈ સાથે મેળ ખાય તો સારું ચોઘડિયું પણ સામાન્ય રીતે છોડી દેવાય છે. સેટિંગ્સમાં “રાહુ કાળ અને વેળા બતાવો” ચાલુ હોય ત્યારે એપ તેમને સમયની યાદીમાં દર્શાવે છે.</string>
+    <string name="u_table_title">વાર મુજબ સંદર્ભ (દિવસ કે રાત્રિનો ભાગ, 1–8)</string>
+    <string name="u_table_weekday">વાર</string>
+    <string name="u_choose_title">સારો સમય કેવી રીતે પસંદ કરવો</string>
+    <string name="u_choose_body">મહત્વની શરૂઆત માટે અમૃત, શુભ અને લાભને, અને મુસાફરી માટે ચલને પ્રાધાન્ય આપો. શુભ કાર્યો માટે ઉદ્વેગ, કાળ અને રોગ ટાળો, અને રાહુ કાળ, વાર વેળા, કાળ વેળા કે કાળ રાત્રિ દર્શાવેલ ભાગ પણ છોડી દો. લગ્ન જેવા મોટા પ્રસંગો માટે કોઈ યોગ્ય જ્યોતિષીની સલાહ લો, જે તિથિ, નક્ષત્ર અને અન્ય બાબતો પણ ધ્યાનમાં લેશે.</string>
+    <string name="u_app_title">આ એપ કેવી રીતે વાંચવી</string>
+    <string name="u_app_body">લીલા ભાગ શુભ છે, રાખોડી સામાન્ય અને લાલ અશુભ. “હમણાં” લખેલી પ્રકાશિત પંક્તિ ચાલુ ચોઘડિયું છે, અને ઉપરનું બેનર તેના પૂર્ણ થવા સુધીની ઊલટી ગણતરી બતાવે છે. અન્ય દિવસો જોવા માટે તીર કે વાર ટૅબ, કોઈ પણ તારીખ માટે કૅલેન્ડર આઇકન અને સ્થાન બદલવા માટે શહેર પટ્ટીનો ઉપયોગ કરો.</string>
+    <string name="u_disclaimer_title">કૃપા કરીને નોંધ લો</string>
+    <string name="u_disclaimer_body">ચોઘડિયા પરંપરાગત માન્યતાનો ભાગ છે. સમયની ગણતરી ખગોળીય રીતે થાય છે અને સામાન્ય રીતે લગભગ એક મિનિટ સુધી ચોક્કસ હોય છે, પરંતુ તે ફક્ત સામાન્ય માર્ગદર્શન માટે છે.</string>
+    <string name="about_version">આવૃત્તિ %1$s (%2$s)</string>
+    <string name="about_developer">%1$s દ્વારા વિકસિત</string>
+    <string name="about_app_title">આ એપ વિશે</string>
+    <string name="about_app_body">ચોઘડિયા કોઈ પણ શહેરના સ્થાનિક સૂર્યોદય અને સૂર્યાસ્તના આધારે દિવસ અને રાત્રિના શુભ અને અશુભ સમય બતાવે છે. તે રાહુ કાળ, વાર વેળા, કાળ વેળા અને કાળ રાત્રિ પણ દર્શાવે છે અને ચાલુ ચોઘડિયાની લાઇવ ઊલટી ગણતરી બતાવે છે.</string>
+    <string name="about_features_title">વિશેષતાઓ</string>
+    <string-array name="about_features">
+        <item>કોઈ પણ તારીખના દિવસ અને રાત્રિના ચોઘડિયા</item>
+        <item>લાઇવ ઊલટી ગણતરી સાથે ચાલુ ચોઘડિયું</item>
+        <item>રાહુ કાળ, વાર વેળા, કાળ વેળા અને કાળ રાત્રિના સંકેત</item>
+        <item>ભારત અને વિશ્વનાં શહેરો, ઉપરાંત તમારાં પોતાનાં સ્થાન</item>
+        <item>અંગ્રેજી અને 22 ભારતીય ભાષાઓ</item>
+        <item>12 અથવા 24 કલાકની ઘડિયાળ, લાઇટ અને ડાર્ક થીમ</item>
+        <item>સંપૂર્ણ ઑફલાઇન કામ કરે છે</item>
+    </string-array>
+    <string name="about_calc_title">સમયની ગણતરી કેવી રીતે થાય છે</string>
+    <string name="about_calc_body">સૂર્યોદય અને સૂર્યાસ્તની ગણતરી તમારા ડિવાઇસ પર જ માનક ખગોળીય સમીકરણો (NOAA સૌર સ્થિતિ અલ્ગોરિધમ) વડે થાય છે, જેમાં શહેરના અક્ષાંશ, રેખાંશ અને સમય ઝોન, ડેલાઇટ સેવિંગ સહિત, વપરાય છે. સેટિંગ્સમાં તમે પસંદ કરી શકો કે સૂર્યોદય ત્યારે ગણાય જ્યારે સૂર્યની ઉપરની કિનારી કે તેનું કેન્દ્ર ક્ષિતિજ પર પહોંચે.</string>
+    <string name="about_privacy_title">ગોપનીયતા</string>
+    <string name="about_privacy_body">ચોઘડિયા માટે કોઈ એકાઉન્ટની જરૂર નથી. એપને મફત રાખવા માટે તેમાં Google AdMob ની જાહેરાતો દેખાય છે અને ઉપયોગ, ક્રેશ, જાહેરાત પ્રદર્શન અને લોકો એપ સુધી કેવી રીતે પહોંચે છે તે માપવા માટે Google Firebase અને AppsFlyer નો ઉપયોગ થાય છે. આ સેવાઓ તમારા ડિવાઇસનું જાહેરાત ID, તમારા IP સરનામા પરથી અંદાજિત સ્થાન અને ઉપયોગ ડેટા પ્રોસેસ કરી શકે છે. તમારાં શહેરો અને સેટિંગ્સ તમારા ડિવાઇસ પર જ રહે છે. કાયદા મુજબ જરૂરી હોય ત્યાં તમે સેટિંગ્સ → ગોપનીયતા વિકલ્પોમાં તમારી પસંદગી બદલી શકો છો.</string>
+    <string name="about_disclaimer_title">અસ્વીકરણ</string>
+    <string name="about_disclaimer_body">ચોઘડિયાનો સમય પરંપરાગત માન્યતાઓ પર આધારિત છે અને ફક્ત સામાન્ય માહિતી માટે આપવામાં આવ્યો છે. મહત્વના નિર્ણય લેતાં પહેલાં તમારા વિવેકનો ઉપયોગ કરો અથવા કોઈ નિષ્ણાતની સલાહ લો.</string>
+    <string name="about_contact_title">સંપર્ક અને સહાય</string>
+    <string name="about_email">અમને ઇમેઇલ કરો</string>
+    <string name="about_rate">Google Play પર રેટિંગ આપો</string>
+    <string name="about_share">મિત્રો સાથે શેર કરો</string>
+    <string name="about_more_apps">%1$s ની વધુ એપ્સ</string>
+    <string name="about_licenses_title">ઓપન-સોર્સ સૉફ્ટવેર</string>
+    <string name="about_licenses_body">Google ના Jetpack Compose, AndroidX અને Material Design આઇકન વડે બનાવેલ, જે Apache License 2.0 હેઠળ લાઇસન્સ પ્રાપ્ત છે.</string>
+    <string name="about_copyright">© %1$s %2$s. સર્વ હક્ક સુરક્ષિત.</string>
+    <string name="places_section">ભારતનાં સ્થળો</string>
+    <string name="places_more">%2$s માંથી %1$s સ્થળો બતાવ્યાં છે. વધુ અક્ષરો લખો અથવા રાજ્ય કે જિલ્લો ઉમેરો, દા.ત. “Rampur Bareilly”.</string>
+    <string name="places_loading">ભારતનાં સ્થળો શોધી રહ્યા છીએ…</string>
+    <string name="add_city_nearest">નજીકનું સ્થળ: %1$s (%2$s કિમી)</string>
+    <string name="add_city_tz_auto">સમય ઝોન આપમેળે શોધાયો: %1$s</string>
+    <string name="add_city_tz_mismatch">આ સમય ઝોન આ કોઓર્ડિનેટ્સના સ્થાનિક સૌર સમયથી %1$s કલાક અલગ છે. કૃપા કરીને રેખાંશ અને સમય ઝોન તપાસો.</string>
+    <string name="add_city_outside_india">આ કોઓર્ડિનેટ્સ ભારતની બહાર છે, પરંતુ સમય ઝોન ભારતીય માનક સમય છે.</string>
+    <string name="error_zero_coordinates">અક્ષાંશ 0, રેખાંશ 0 સમુદ્રમાં છે. સાચા કોઓર્ડિનેટ્સ દાખલ કરો.</string>
+    <string name="about_data_title">સ્થળ ડેટા</string>
+    <string name="about_data_body">ભારતનાં સ્થળોનાં નામ, જિલ્લા, રાજ્ય અને કોઓર્ડિનેટ્સ GeoNames (www.geonames.org) માંથી લેવાયાં છે, જે Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) હેઠળ લાઇસન્સ પ્રાપ્ત છે. ડેટાને ઑફલાઇન ઉપયોગ માટે ગાળીને રૂપાંતરિત કરાયો છે. GeoNames તેને કોઈ વોરંટી વિના “જેમ છે તેમ” પૂરો પાડે છે.</string>
+    <string name="title_gps_location">GPS સ્થાન</string>
+    <string name="choose_from_title">આમાંથી પસંદ કરો</string>
+    <string name="choose_manually">જાતે (ભલામણ કરેલ)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">શહેર</string>
+    <string name="gps_field_state">રાજ્ય</string>
+    <string name="gps_field_country">દેશ</string>
+    <string name="gps_field_latitude">અક્ષાંશ</string>
+    <string name="gps_field_longitude">રેખાંશ</string>
+    <string name="gps_field_timezone">સમય ઝોન (Olson)</string>
+    <string name="gps_field_elevation">ઊંચાઈ</string>
+    <string name="gps_field_offset">સમય ઝોન તફાવત</string>
+    <string name="action_save">સાચવો</string>
+    <string name="gps_fetching">GPS સ્થાન મેળવી રહ્યા છીએ…</string>
+    <string name="gps_permission_required">GPS વડે તમારા કોઓર્ડિનેટ્સ શોધવા સ્થાન પરવાનગી જરૂરી છે.</string>
+    <string name="gps_location_disabled">ડિવાઇસનું સ્થાન (GPS) બંધ છે. તેને ચાલુ કરો અથવા નીચે વિગતો દાખલ કરો.</string>
+    <string name="gps_unavailable">GPS સ્થાન મળ્યું નહીં. ફરી પ્રયાસ કરો અથવા નીચે વિગતો દાખલ કરો.</string>
+    <string name="gps_enable_location">GPS ચાલુ કરો</string>
+    <string name="gps_retry">GPS ફરી અજમાવો</string>
+    <string name="gps_grant_permission">GPS ની પરવાનગી આપો</string>
+    <string name="gps_error_city">શહેરનું નામ દાખલ કરો</string>
+    <string name="gps_error_coords">માન્ય અને શૂન્ય સિવાયના કોઓર્ડિનેટ્સ દાખલ કરો</string>
+    <string name="global_cities_section">વિશ્વ શોધ</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">શરૂ કરો</string>
+    <string name="onb_continue">આગળ વધો</string>
+    <string name="onb_finish">ચોઘડિયા શરૂ કરો</string>
+    <string name="onb_welcome_sample_title">દૈનિક મુહૂર્ત અને સમય</string>
+    <string name="onb_feat_timings_title">સચોટ સૌર સમય અને લાઇવ ટાઇમર</string>
+    <string name="onb_feat_timings_desc">ઑફલાઇન NOAA સૂર્યોદય-સૂર્યાસ્ત સાથે દિવસ-રાત્રિ ચોઘડિયા, રાહુ કાળ અને વેળા સંકેત.</string>
+    <string name="onb_feat_lang_title">23 ભાષાઓ, ત્વરિત ફેરફાર</string>
+    <string name="onb_feat_lang_desc">અંગ્રેજી અને 22 ભારતીય ભાષાઓમાં તરત જ બદલાય છે.</string>
+    <string name="onb_feat_city_title">સમગ્ર ભારતનાં ઑફલાઇન શહેરો અને GPS</string>
+    <string name="onb_feat_city_desc">5,00,000થી વધુ ભારતીય શહેરો-ગામડાં ઑફલાઇન અને સ્માર્ટ GPS ઓળખ.</string>
+    <string name="onb_lang_title">તમારી ભાષા પસંદ કરો</string>
+    <string name="onb_lang_subtitle">તમારી પસંદગીની ભાષા પસંદ કરો. તે સમગ્ર એપમાં તરત જ લાગુ થાય છે.</string>
+    <string name="onb_lang_search_hint">ભાષા શોધો…</string>
+    <string name="onb_lang_no_results">“%1$s” સાથે મેળ ખાતી કોઈ ભાષા નથી</string>
+    <string name="onb_city_title">તમારું શહેર પસંદ કરો</string>
+    <string name="onb_city_subtitle">તમારું શહેર આપમેળે શોધવા સ્થાન પરવાનગી આપો, અથવા મુંબઈ પસંદ કરવા નકારો.</string>
+    <string name="onb_city_detecting">મોબાઇલ સ્થાનથી તમારું શહેર શોધી રહ્યા છીએ…</string>
+    <string name="onb_city_detected_badge">મોબાઇલ સ્થાન દ્વારા શોધાયેલું</string>
+    <string name="onb_city_default_badge">મૂળભૂત શહેર પસંદ થયું</string>
+    <string name="onb_city_manual_badge">પસંદ કરેલું શહેર</string>
+    <string name="onb_city_denied_note">સ્થાન પરવાનગી નકારાઈ — મુંબઈ, ભારત આપમેળે મૂળભૂત શહેર તરીકે પસંદ થયું છે.</string>
+    <string name="onb_city_gps_off_note">મોબાઇલ GPS બંધ અથવા અનુપલબ્ધ છે — ચાલુ રાખવા મુંબઈ, ભારત પસંદ કરાયું છે.</string>
+    <string name="onb_city_allow_btn">સ્થાન પરવાનગી આપો</string>
+    <string name="onb_city_manual_toggle">જાતે શહેર પસંદ કરો</string>
+    <string name="onb_city_hide_manual">મેન્યુઅલ શોધ છુપાવો</string>
+</resources>

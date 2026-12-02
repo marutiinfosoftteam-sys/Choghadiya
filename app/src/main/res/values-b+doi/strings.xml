@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dogri (Devanagari) -->
+<resources>
+    <string name="app_name">चौघड़िया</string>
+    <string name="app_tagline">हर दिनै दे शुभ मुहूर्त</string>
+    <string name="title_settings">सैटिंगां</string>
+    <string name="title_city_search">शैहर चुनो</string>
+    <string name="title_understand">चौघड़िया समझो</string>
+    <string name="title_about">ऐप बारै</string>
+    <string name="drawer_home">अज्जै दा चौघड़िया</string>
+    <string name="drawer_like">चौघड़िया पसंद करो</string>
+    <string name="drawer_share">चौघड़िया सांझा करो</string>
+    <string name="drawer_rate">चौघड़िया गी रेटिंग देओ</string>
+    <string name="drawer_feedback">सुझाऽ भेजो</string>
+    <string name="drawer_more_apps">होर ऐप</string>
+    <string name="drawer_version">संस्करण %1$s</string>
+    <string name="menu_settings">सैटिंगां</string>
+    <string name="menu_today">अज्ज पर जाओ</string>
+    <string name="menu_choose_date">तरीक चुनो</string>
+    <string name="menu_change_city">शैहर बदलो</string>
+    <string name="menu_understand">चौघड़िया समझो</string>
+    <string name="menu_share">ऐप सांझी करो</string>
+    <string name="menu_exit">बाहर निकलो</string>
+    <string name="cd_open_menu">नेविगेशन मेन्यू खोलो</string>
+    <string name="cd_back">पिच्छें</string>
+    <string name="cd_more">होर विकल्प</string>
+    <string name="cd_choose_date">तरीक चुनो</string>
+    <string name="cd_previous_day">पिछला दिन</string>
+    <string name="cd_next_day">अगला दिन</string>
+    <string name="cd_clear">साफ करो</string>
+    <string name="cd_selected">चुनेआ गेआ</string>
+    <string name="cd_delete_city">%1$s मटाओ</string>
+    <string name="cd_scroll_list">उप्पर जां थल्लै स्क्रॉल करो</string>
+    <string name="cd_app_logo">चौघड़िया लोगो</string>
+    <string name="like_title">चौघड़िया पसंद आवा करदा ऐ?</string>
+    <string name="like_message">ऐप बरतने आस्तै धन्नवाद! इक रेटिंग जां सांझ कन्नै होर लोक इसगी लब्भी सकदे न।</string>
+    <string name="like_rate">हुनै रेटिंग देओ</string>
+    <string name="like_share">सांझा करो</string>
+    <string name="like_later">हुनै नेईं</string>
+    <string name="share_message">%1$s – तुंदे शैहर आस्तै रोजाना चौघड़िया, राहु काल ते वेला दे समें। डाउनलोड करो: %2$s</string>
+    <string name="share_chooser_title">इसदे राहें सांझा करो</string>
+    <string name="feedback_subject">%1$s सुझाऽ (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nडिवाइस: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">एह् कम्म पूरा करने आस्तै कोई ऐप नेईं लब्भी</string>
+    <string name="day_choghadiya">दिनै दा चौघड़िया</string>
+    <string name="night_choghadiya">रातीं दा चौघड़िया</string>
+    <string name="sunrise_at">सूर्योदय %1$s</string>
+    <string name="sunset_at">सूर्यास्त %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">हुनै</string>
+    <string name="rahu_kaal">राहु काल</string>
+    <string name="vela_vaar">वार वेला</string>
+    <string name="vela_kaal">काल वेला</string>
+    <string name="vela_kaal_ratri">काल रात्रि</string>
+    <string name="polar_message">इस तरीकै गी %1$s च सूरज नां चढ़दा ऐ नां डुब्बदा ऐ, इस करी चौघड़िया दी गणना नेईं होई सकदी।</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">टिप्पणियां</string>
+    <string name="note_timezone">सारे समें %1$s (%2$s) दे स्थानी समें मताबक न ते जित्थें लागू होऐ, डेलाइट सेविंग मताबक ठीक कीते गेदे न।</string>
+    <string name="note_sunrise">चौघड़िया दा दिन सूर्योदय कन्नै शुरू होंदा ऐ ते अद्धी राती परैंत बी अगले सूर्योदय तगर चलदा ऐ।</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">सारें शा बधिया</string>
+    <string name="quality_good">चंगा</string>
+    <string name="quality_gain">लाहेबंद</string>
+    <string name="quality_neutral">सधारण</string>
+    <string name="quality_bad">माड़ा</string>
+    <string name="quality_loss">नुक्सानदेह</string>
+    <string name="quality_evil">अनिष्टकारी</string>
+    <string name="chog_amrit">अमृत</string>
+    <string name="chog_shubh">शुभ</string>
+    <string name="chog_labh">लाभ</string>
+    <string name="chog_char">चर</string>
+    <string name="chog_udveg">उद्वेग</string>
+    <string name="chog_kaal">काल</string>
+    <string name="chog_rog">रोग</string>
+    <string name="planet_sun">सूरज</string>
+    <string name="planet_moon">चन्नरमा</string>
+    <string name="planet_mars">मंगल</string>
+    <string name="planet_mercury">बुध</string>
+    <string name="planet_jupiter">गुरु (बृहस्पति)</string>
+    <string name="planet_venus">शुक्र</string>
+    <string name="planet_saturn">शनि</string>
+    <string name="meaning_amrit">सारें शा उत्तम समां, हर किस्मै दे शुभ कम्मै आस्तै ठीक।</string>
+    <string name="meaning_shubh">समारोह, ब्याह ते धार्मिक रसमें आस्तै चंगा।</string>
+    <string name="meaning_labh">कारोबार, पढ़ाई जां नमां हुनर सिक्खना शुरू करने आस्तै चंगा।</string>
+    <string name="meaning_char">सफर ते औने-जाने आह्‌ले कम्में आस्तै ठीक।</string>
+    <string name="meaning_udveg">आमतौर पर शुभ कम्मै च टाली दित्ता जंदा ऐ; सरकारी कम्में आस्तै ठीक मन्नेआ जंदा ऐ।</string>
+    <string name="meaning_kaal">शुभ कम्मै च टाली दित्ता जंदा ऐ; रवायती तौर पर धन किट्ठा करने आह्‌ले कम्में कन्नै जुड़े दा ऐ।</string>
+    <string name="meaning_rog">शुभ कम्मै च टाली दित्ता जंदा ऐ; रवायती तौर पर झगड़े निबेड़ने ते मुकाबले कन्नै जुड़े दा ऐ।</string>
+    <string-array name="weekdays_short">
+        <item>ऐत</item>
+        <item>सोम</item>
+        <item>मंगल</item>
+        <item>बुध</item>
+        <item>बीर</item>
+        <item>शुक्कर</item>
+        <item>शनि</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ऐतवार</item>
+        <item>सोमवार</item>
+        <item>मंगलवार</item>
+        <item>बुधवार</item>
+        <item>बीरवार</item>
+        <item>शुक्करवार</item>
+        <item>शनिवार</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ऐ</item>
+        <item>सो</item>
+        <item>मं</item>
+        <item>बु</item>
+        <item>बी</item>
+        <item>शु</item>
+        <item>श</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>जनवरी</item>
+        <item>फरवरी</item>
+        <item>मार्च</item>
+        <item>अप्रैल</item>
+        <item>मेई</item>
+        <item>जून</item>
+        <item>जुलाई</item>
+        <item>अगस्त</item>
+        <item>सितंबर</item>
+        <item>अक्तूबर</item>
+        <item>नवंबर</item>
+        <item>दिसंबर</item>
+    </string-array>
+    <string name="settings_language">भाशा</string>
+    <string name="settings_language_device">डिवाइस दी भाशा</string>
+    <string name="settings_theme">थीम</string>
+    <string name="theme_system">सिस्टम मताबक</string>
+    <string name="theme_light">क्लासिक</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_red">लाल</string>
+    <string name="theme_green">हरा</string>
+    <string name="theme_blue">नीला</string>
+    <string name="settings_muhurat_icon">चौघड़िया मुहूर्त आइकन</string>
+    <string name="icon_traditional">रवायती</string>
+    <string name="icon_modern">आधुनिक</string>
+    <string name="settings_clock">घड़ी दा फार्मेट</string>
+    <string name="clock_24">24 घैंटे</string>
+    <string name="clock_12">12 घैंटे</string>
+    <string name="settings_sunrise">सूर्योदय दी परिभाशा</string>
+    <string name="sunrise_upper">खगोली</string>
+    <string name="sunrise_centre">हिंदू</string>
+    <string name="settings_show_rahu">राहु काल ते वेला दस्सो</string>
+    <string name="settings_show_rahu_on">हां</string>
+    <string name="settings_show_rahu_off">नेईं</string>
+    <string name="settings_city">शैहर</string>
+    <string name="settings_add_city">नमां शैहर जोड़ो</string>
+    <string name="settings_add_city_sub">अक्षांश, देशांतर ते समां खेतर दर्ज करो</string>
+    <string name="settings_privacy_choices">गोपनीयता विकल्प</string>
+    <string name="settings_privacy_choices_sub">इश्तिहार ते डेटा सैह्‌मती दा प्रबंध करो</string>
+    <string name="dialog_cancel">रद्द करो</string>
+    <string name="dialog_ok">ठीक ऐ</string>
+    <string name="search_hint">शैहर तुप्पो</string>
+    <string name="my_cities">मेरे शैहर</string>
+    <string name="all_cities">सारे शैहर</string>
+    <string name="no_results">“%1$s” कन्नै मेल खंदा कोई शैहर नेईं</string>
+    <string name="add_city_title">शैहर जोड़ो</string>
+    <string name="field_city_name">शैहरै दा नां</string>
+    <string name="field_latitude">अक्षांश (−90 थमां 90)</string>
+    <string name="field_longitude">देशांतर (−180 थमां 180)</string>
+    <string name="field_timezone">समां खेतर (जि’यां Asia/Kolkata)</string>
+    <string name="error_name">शैहरै दा नां दर्ज करो</string>
+    <string name="error_latitude">−90 ते 90 बिच्च अक्षांश दर्ज करो</string>
+    <string name="error_longitude">−180 ते 180 बिच्च देशांतर दर्ज करो</string>
+    <string name="error_timezone">सुझाएं बिच्चा इक जायज समां खेतर चुनो</string>
+    <string name="action_add">जोड़ो</string>
+    <string name="picker_title">तरीक चुनो</string>
+    <string name="picker_today">अज्ज</string>
+    <string name="u_what_title">चौघड़िया केह् ऐ?</string>
+    <string name="u_what_body">चौघड़िया समें गी बंडने दी इक रवायती वैदिक विधि ऐ, जिसदे कन्नै कुसै बी कम्मै गी शुरू करने दा शुभ मुहूर्त पता लगदा ऐ। सूर्योदय थमां सूर्यास्त तगर दे दिनै गी अट्ठ बरोबर हिस्सें च ते सूर्यास्त थमां अगले सूर्योदय तगर दी राती गी बी अट्ठ हिस्सें च बंडेआ जंदा ऐ। हर हिस्सा लगभग चार घड़ी (करीब 90 मिंट) दा होंदा ऐ, इस करी इसदा नां पेआ: चौ (चार) + घड़िया (घड़ी)। इसगी चतुर्ष्टिका मुहूर्त बी आखदे न।</string>
+    <string name="u_calc_title">इसदी गणना कि’यां होंदी ऐ?</string>
+    <string name="u_calc_body">चौघड़िया तुंदी थाह्‌र दे असली सूर्योदय ते सूर्यास्त पर निर्भर करदा ऐ, इस करी हर हिस्से दी लम्बाई शैहर ते रुत्तै कन्नै बदलदी ऐ। एह् ऐप चुने दे शैहर दा सूर्योदय ते सूर्यास्त कढदी ऐ, दिन ते राती गी अट्ठ-अट्ठ बरोबर हिस्सें च बंडदी ऐ ते वार मताबक हर हिस्से गी उसदा चौघड़िया दिंदी ऐ।</string>
+    <string name="u_types_title">सत्त चौघड़िये</string>
+    <string name="u_planet">सुआमी ग्रह: %1$s</string>
+    <string name="u_order_title">चौघड़िये दा क्रम</string>
+    <string name="u_order_body">हर चौघड़िये दा इक सुआमी ग्रह होंदा ऐ। दिनै दा पैह्‌ला ते आखरी चौघड़िया वार दे सुआमी दा होंदा ऐ – जि’यां ऐतवार गी उद्वेग (सूरज) ते सोमवार गी अमृत (चन्नरमा)। बाकी हिस्से ग्रहें दे इक पक्के चक्करी क्रम च औंदे न, ते राती दा अपना बक्खरा पक्का क्रम होंदा ऐ।</string>
+    <string name="u_rahu_title">राहु काल</string>
+    <string name="u_rahu_body">राहु काल दिनै दा अट्ठमां हिस्सा ऐ, जिसगी नमां कम्म शुरू करने आस्तै अशुभ मन्नेआ जंदा ऐ। इसदी थाह्‌र वार मताबक बदलदी ऐ (हेठ दित्ती दी सारणी दिक्खो)। जदूं कोई शुभ चौघड़िया राहु काल च औंदा ऐ, तां मते सारे लोक, खास करियै दक्खनी भारत च, उसगी टालना पसंद करदे न।</string>
+    <string name="u_vela_title">वार वेला, काल वेला ते काल रात्रि</string>
+    <string name="u_vela_body">वार वेला ते काल वेला दिनै दे हिस्से न ते काल रात्रि राती दा इक हिस्सा ऐ, जिनेंगी रवायती तौर पर शुभ (मंगल) कम्में आस्तै उल्टा मन्नेआ जंदा ऐ। इंदे बिच्चा कुसै कन्नै मिलने पर चंगा चौघड़िया बी अक्सर छोड़ी दित्ता जंदा ऐ। सैटिंगां च “राहु काल ते वेला दस्सो” चालू होने पर ऐप इनेंगी समें दी सूची च नशान लांदी ऐ।</string>
+    <string name="u_table_title">वार मताबक हवाला (दिन जां राती दा हिस्सा, 1–8)</string>
+    <string name="u_table_weekday">वार</string>
+    <string name="u_choose_title">चंगा समां कि’यां चुनचै</string>
+    <string name="u_choose_body">खास शुरुआत आस्तै अमृत, शुभ ते लाभ गी, ते सफर आस्तै चर गी पैह्‌ल देओ। शुभ कम्में आस्तै उद्वेग, काल ते रोग शा बचो, ते राहु काल, वार वेला, काल वेला जां काल रात्रि आह्‌ले हिस्से बी छोड़ी देओ। ब्याह जनेह् बड्डे समारोहें आस्तै कुसै काबल जोतशी दी सलाह लैओ, जेह्‌ड़ा तिथि, नक्षत्र ते होर गल्लें पर बी विचार करग।</string>
+    <string name="u_app_title">इस ऐप गी कि’यां पढ़चै</string>
+    <string name="u_app_body">हरे हिस्से शुभ न, सलेटी सधारण ते लाल अशुभ। “हुनै” लिखी दी उभरी दी कतार चलै दा चौघड़िया ऐ, ते उप्परला बैनर उसदे खत्म होने तगर पुट्ठी गिनती दसदा ऐ। होर दिन दिक्खने आस्तै तीर जां वार टैब, कोई बी तरीक चुनने आस्तै कैलंडर आइकन ते थाह्‌र बदलने आस्तै शैहर पट्टी बरतो।</string>
+    <string name="u_disclaimer_title">किरपा करियै ध्यान देओ</string>
+    <string name="u_disclaimer_body">चौघड़िया रवायती विश्वास दा हिस्सा ऐ। समें दी गणना खगोली तरीके कन्नै कीती जंदी ऐ ते आमतौर पर लगभग इक मिंट तगर ठीक होंदी ऐ, पर एह् सिर्फ आम रैह्‌नुमाई आस्तै ऐ।</string>
+    <string name="about_version">संस्करण %1$s (%2$s)</string>
+    <string name="about_developer">%1$s आसेआ बनाई दी</string>
+    <string name="about_app_title">इस ऐप बारै</string>
+    <string name="about_app_body">चौघड़िया कुसै बी शैहर दे स्थानी सूर्योदय ते सूर्यास्त दे अधार पर दिन ते राती दे शुभ ते अशुभ समें दसदी ऐ। एह् राहु काल, वार वेला, काल वेला ते काल रात्रि गी बी नशान लांदी ऐ ते चलै दे चौघड़िये दी लाइव पुट्ठी गिनती दसदी ऐ।</string>
+    <string name="about_features_title">खासियतां</string>
+    <string-array name="about_features">
+        <item>कुसै बी तरीकै दा दिन ते राती दा चौघड़िया</item>
+        <item>लाइव पुट्ठी गिनती कन्नै चलै दा चौघड़िया</item>
+        <item>राहु काल, वार वेला, काल वेला ते काल रात्रि दे नशान</item>
+        <item>भारत ते दुनिया दे शैहर, कन्नै गै तुंदियां अपनियां थाह्‌रां</item>
+        <item>अंग्रेजी ते 22 भारती भाशां</item>
+        <item>12 जां 24 घैंटे दी घड़ी, लाइट ते डार्क थीम</item>
+        <item>पूरी चाल्ली आफलाइन कम्म करदी ऐ</item>
+    </string-array>
+    <string name="about_calc_title">समें दी गणना कि’यां होंदी ऐ</string>
+    <string name="about_calc_body">सूर्योदय ते सूर्यास्त दी गणना तुंदे डिवाइस पर गै मानक खगोली समीकरणें (NOAA सूरजी थिति एल्गोरिदम) कन्नै, शैहर दे अक्षांश, देशांतर ते समां खेतर, डेलाइट सेविंग समेत, बरतियै कीती जंदी ऐ। सैटिंगां च तुस चुनी सकदे ओ जे सूर्योदय उसलै मन्नेआ जा जदूं सूरजै दा उप्परला कनारा जां केंद्र दिसहद्दे पर पुज्जै।</string>
+    <string name="about_privacy_title">पर्दादारी</string>
+    <string name="about_privacy_body">चौघड़िया आस्तै कुसै खाते दी लोड़ नेईं। ऐप गी मुफ्त रक्खने आस्तै इस च Google AdMob दे इश्तिहार दस्से जंदे न, ते बरतून, क्रैश, इश्तिहारें दी कारगुजारी ते लोक ऐप तगर कियां पुजदे न एह् मापने आस्तै Google Firebase ते AppsFlyer बरते जंदे न। एह् सेवां तुंदे डिवाइस दी इश्तिहारी ID, तुंदे IP पते थमां अंदाजन थाह्‌र ते बरतून डेटा प्रोसैस करी सकदियां न। तुंदे शैहर ते सैटिंगां तुंदे डिवाइस पर गै रौंह्‌दियां न। जित्थें कनून मताबक लोड़ होऐ, उत्थें तुस सैटिंगां → गोपनीयता विकल्प च अपनी पसंद बदली सकदे ओ।</string>
+    <string name="about_disclaimer_title">बेदावा</string>
+    <string name="about_disclaimer_body">चौघड़िया दे समें रवायती विश्वासें पर अधारत न ते सिर्फ आम जानकारी आस्तै दित्ते गेदे न। खास फैसले लैने शा पैह्‌लें अपनी समझ बरतो जां कुसै माहिर दी सलाह लैओ।</string>
+    <string name="about_contact_title">राबता ते मदद</string>
+    <string name="about_email">असेंगी ईमेल करो</string>
+    <string name="about_rate">Google Play पर रेटिंग देओ</string>
+    <string name="about_share">दोस्तें कन्नै सांझा करो</string>
+    <string name="about_more_apps">%1$s दियां होर ऐपां</string>
+    <string name="about_licenses_title">ओपन-सोर्स सॉफ्टवेयर</string>
+    <string name="about_licenses_body">Google दे Jetpack Compose, AndroidX ते Material Design आइकनें कन्नै बनी दी, जेह्‌ड़े Apache License 2.0 तैह्‌त लाइसेंसशुदा न।</string>
+    <string name="about_copyright">© %1$s %2$s. सारे हक्क राखवें न।</string>
+    <string name="places_section">भारत दियां थाह्‌रां</string>
+    <string name="places_more">%2$s बिच्चा %1$s थाह्‌रां दस्सियां जा करदियां न। होर अक्खर लिखो जां राज्य जां जिला जोड़ो, जि’यां “Rampur Bareilly”।</string>
+    <string name="places_loading">भारत दियां थाह्‌रां तुप्पियां जा करदियां न…</string>
+    <string name="add_city_nearest">नेड़ली थाह्‌र: %1$s (%2$s किमी)</string>
+    <string name="add_city_tz_auto">समां खेतर आपूं पछानेआ गेआ: %1$s</string>
+    <string name="add_city_tz_mismatch">एह् समां खेतर इनें निर्देशांकें दे स्थानी सूरजी समें शा %1$s घैंटे बक्खरा ऐ। किरपा करियै देशांतर ते समां खेतर जांचो।</string>
+    <string name="add_city_outside_india">एह् निर्देशांक भारत शा बाह्‌र न, पर समां खेतर भारती मानक समां ऐ।</string>
+    <string name="error_zero_coordinates">अक्षांश 0, देशांतर 0 समुंदरै च ऐ। सही निर्देशांक दर्ज करो।</string>
+    <string name="about_data_title">थाह्‌रें दा डेटा</string>
+    <string name="about_data_body">भारत दियें थाह्‌रें दे नां, जिले, राज्य ते निर्देशांक GeoNames (www.geonames.org) थमां लैते गेदे न, जेह्‌ड़े Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) तैह्‌त लाइसेंसशुदा न। डेटा गी आफलाइन बरतने आस्तै छांटियै बदलेआ गेदा ऐ। GeoNames इसगी बिना कुसै गारंटी दे “जि’यां ऐ” दिंदा ऐ।</string>
+    <string name="title_gps_location">GPS थाह्‌र</string>
+    <string name="choose_from_title">इत्थूं चुनो</string>
+    <string name="choose_manually">आपूं (सिफारशी)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">शैहर</string>
+    <string name="gps_field_state">राज्य</string>
+    <string name="gps_field_country">देश</string>
+    <string name="gps_field_latitude">अक्षांश</string>
+    <string name="gps_field_longitude">देशांतर</string>
+    <string name="gps_field_timezone">समां खेतर (Olson)</string>
+    <string name="gps_field_elevation">उचाई</string>
+    <string name="gps_field_offset">समां खेतर फर्क</string>
+    <string name="action_save">सांभो</string>
+    <string name="gps_fetching">GPS थाह्‌र लैती जा करदी ऐ…</string>
+    <string name="gps_permission_required">GPS राहें तुंदे निर्देशांक पता करने आस्तै थाह्‌र दी इजाजत चाहिदी ऐ।</string>
+    <string name="gps_location_disabled">डिवाइस दी थाह्‌र (GPS) बंद ऐ। इसगी चालू करो जां हेठ ब्यौरा दर्ज करो।</string>
+    <string name="gps_unavailable">GPS थाह्‌र पता नेईं लग्गी। परतियै कोशश करो जां हेठ ब्यौरा दर्ज करो।</string>
+    <string name="gps_enable_location">GPS चालू करो</string>
+    <string name="gps_retry">GPS परतियै अजमाओ</string>
+    <string name="gps_grant_permission">GPS दी इजाजत देओ</string>
+    <string name="gps_error_city">शैहरै दा नां दर्ज करो</string>
+    <string name="gps_error_coords">सही ते सिफर शा बक्खरे निर्देशांक दर्ज करो</string>
+    <string name="global_cities_section">दुनियां भर च तुप्पो</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">शुरू करो</string>
+    <string name="onb_continue">जारी रक्खो</string>
+    <string name="onb_finish">चौघड़िया शुरू करो</string>
+    <string name="onb_welcome_sample_title">दैनिक मुहूर्त ते समां</string>
+    <string name="onb_feat_timings_title">सटीक सौर समां ते लाइव टाइमर</string>
+    <string name="onb_feat_timings_desc">ऑफ़लाइन NOAA सूर्योदय-सूर्यास्त कन्नै दिन-रात चौघड़िया, राहु काल ते वेला।</string>
+    <string name="onb_feat_lang_title">23 भाशां, तुरंत बदलाव</string>
+    <string name="onb_feat_lang_desc">अंग्रेजी ते 22 भारतीय भाशां च बिना देरी तुरंत बदलो।</string>
+    <string name="onb_feat_city_title">सारे भारत दे ऑफ़लाइन शैह्र ते GPS</string>
+    <string name="onb_feat_city_desc">5,00,000+ भारतीय शैह्र ते ग्रां ऑफ़लाइन ते स्मार्ट GPS।</string>
+    <string name="onb_lang_title">अपनी भाशा चुनो</string>
+    <string name="onb_lang_subtitle">अपनी पसंदीदा भाशा चुनो। बदलाव तुरंत पूरे ऐप च लागू होंदा ऐ।</string>
+    <string name="onb_lang_search_hint">भाशा तुप्पो…</string>
+    <string name="onb_lang_no_results">“%1$s” कन्नै मेळ खांदी कोई भाशा नेईं</string>
+    <string name="onb_city_title">अपना शैह्र चुनो</string>
+    <string name="onb_city_subtitle">शैह्र अपने-आप प्छानने आस्तै थ्हार इजाजत देओ, जां मुंबई आस्तै नां करो।</string>
+    <string name="onb_city_detecting">मोबाइल लोकेशन थमां तुंदा शैह्र तुप्पेआ जा करदा ऐ…</string>
+    <string name="onb_city_detected_badge">मोबाइल लोकेशन कन्नै प्छानेआ गेआ</string>
+    <string name="onb_city_default_badge">डिफ़ॉल्ट शैह्र चुनेआ गेआ</string>
+    <string name="onb_city_manual_badge">चुनेआ दा शैह्र</string>
+    <string name="onb_city_denied_note">थ्हार इजाजत नेईं दित्ती गेई — मुंबई, भारत अपने-आप डिफ़ॉल्ट शैह्र चुनेआ गेआ ऐ।</string>
+    <string name="onb_city_gps_off_note">मोबाइल GPS बंद जां उपलब्ध नेईं — मुंबई, भारत डिफ़ॉल्ट चुनेआ गेआ ऐ।</string>
+    <string name="onb_city_allow_btn">थ्हार इजाजत देओ</string>
+    <string name="onb_city_manual_toggle">आपूं शैह्र चुनो</string>
+    <string name="onb_city_hide_manual">खोज लुकाओ</string>
+</resources>

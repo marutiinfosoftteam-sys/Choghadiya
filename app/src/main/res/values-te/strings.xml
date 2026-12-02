@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telugu -->
+<resources>
+    <string name="app_name">చౌఘడియా</string>
+    <string name="app_tagline">ప్రతి రోజుకూ శుభ సమయాలు</string>
+    <string name="title_settings">సెట్టింగ్‌లు</string>
+    <string name="title_city_search">నగరాన్ని ఎంచుకోండి</string>
+    <string name="title_understand">చౌఘడియాను అర్థం చేసుకోండి</string>
+    <string name="title_about">యాప్ గురించి</string>
+    <string name="drawer_home">నేటి చౌఘడియా</string>
+    <string name="drawer_like">చౌఘడియాను ఇష్టపడండి</string>
+    <string name="drawer_share">చౌఘడియాను షేర్ చేయండి</string>
+    <string name="drawer_rate">చౌఘడియాకు రేటింగ్ ఇవ్వండి</string>
+    <string name="drawer_feedback">అభిప్రాయం పంపండి</string>
+    <string name="drawer_more_apps">మరిన్ని యాప్‌లు</string>
+    <string name="drawer_version">వెర్షన్ %1$s</string>
+    <string name="menu_settings">సెట్టింగ్‌లు</string>
+    <string name="menu_today">ఈ రోజుకు వెళ్ళండి</string>
+    <string name="menu_choose_date">తేదీని ఎంచుకోండి</string>
+    <string name="menu_change_city">నగరం మార్చండి</string>
+    <string name="menu_understand">చౌఘడియాను అర్థం చేసుకోండి</string>
+    <string name="menu_share">యాప్‌ను షేర్ చేయండి</string>
+    <string name="menu_exit">నిష్క్రమించండి</string>
+    <string name="cd_open_menu">నావిగేషన్ మెనూ తెరవండి</string>
+    <string name="cd_back">వెనుకకు</string>
+    <string name="cd_more">మరిన్ని ఎంపికలు</string>
+    <string name="cd_choose_date">తేదీని ఎంచుకోండి</string>
+    <string name="cd_previous_day">మునుపటి రోజు</string>
+    <string name="cd_next_day">తర్వాతి రోజు</string>
+    <string name="cd_clear">క్లియర్ చేయండి</string>
+    <string name="cd_selected">ఎంచుకోబడింది</string>
+    <string name="cd_delete_city">%1$s ను తొలగించండి</string>
+    <string name="cd_scroll_list">పైకి లేదా కిందికి స్క్రోల్ చేయండి</string>
+    <string name="cd_app_logo">చౌఘడియా లోగో</string>
+    <string name="like_title">చౌఘడియా నచ్చిందా?</string>
+    <string name="like_message">యాప్ ఉపయోగిస్తున్నందుకు ధన్యవాదాలు! ఒక రేటింగ్ లేదా షేర్ మరింత మంది దీన్ని కనుగొనడానికి సహాయపడుతుంది.</string>
+    <string name="like_rate">ఇప్పుడే రేట్ చేయండి</string>
+    <string name="like_share">షేర్ చేయండి</string>
+    <string name="like_later">ఇప్పుడు కాదు</string>
+    <string name="share_message">%1$s – మీ నగరానికి రోజువారీ చౌఘడియా, రాహు కాలం మరియు వేళ సమయాలు. డౌన్‌లోడ్ చేయండి: %2$s</string>
+    <string name="share_chooser_title">దీని ద్వారా షేర్ చేయండి</string>
+    <string name="feedback_subject">%1$s అభిప్రాయం (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nపరికరం: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">ఈ చర్యను పూర్తి చేయడానికి యాప్ ఏదీ కనుగొనబడలేదు</string>
+    <string name="day_choghadiya">పగటి చౌఘడియా</string>
+    <string name="night_choghadiya">రాత్రి చౌఘడియా</string>
+    <string name="sunrise_at">సూర్యోదయం %1$s</string>
+    <string name="sunset_at">సూర్యాస్తమయం %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">ఇప్పుడు</string>
+    <string name="rahu_kaal">రాహు కాలం</string>
+    <string name="vela_vaar">వార వేళ</string>
+    <string name="vela_kaal">కాల వేళ</string>
+    <string name="vela_kaal_ratri">కాల రాత్రి</string>
+    <string name="polar_message">ఈ తేదీన %1$s లో సూర్యోదయం లేదా సూర్యాస్తమయం జరగదు, కాబట్టి చౌఘడియాను లెక్కించలేము.</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">గమనికలు</string>
+    <string name="note_timezone">అన్ని సమయాలు %1$s (%2$s) స్థానిక సమయంలో ఉన్నాయి; వర్తించే చోట డేలైట్ సేవింగ్ ప్రకారం సర్దుబాటు చేయబడ్డాయి.</string>
+    <string name="note_sunrise">చౌఘడియా రోజు సూర్యోదయంతో మొదలై, అర్ధరాత్రి దాటి తదుపరి సూర్యోదయం వరకు కొనసాగుతుంది.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">అత్యుత్తమం</string>
+    <string name="quality_good">మంచిది</string>
+    <string name="quality_gain">లాభం</string>
+    <string name="quality_neutral">తటస్థం</string>
+    <string name="quality_bad">చెడు</string>
+    <string name="quality_loss">నష్టం</string>
+    <string name="quality_evil">అనిష్టం</string>
+    <string name="chog_amrit">అమృత్</string>
+    <string name="chog_shubh">శుభ్</string>
+    <string name="chog_labh">లాభ్</string>
+    <string name="chog_char">చర్</string>
+    <string name="chog_udveg">ఉద్వేగ్</string>
+    <string name="chog_kaal">కాల్</string>
+    <string name="chog_rog">రోగ్</string>
+    <string name="planet_sun">సూర్యుడు</string>
+    <string name="planet_moon">చంద్రుడు</string>
+    <string name="planet_mars">కుజుడు (అంగారకుడు)</string>
+    <string name="planet_mercury">బుధుడు</string>
+    <string name="planet_jupiter">గురువు (బృహస్పతి)</string>
+    <string name="planet_venus">శుక్రుడు</string>
+    <string name="planet_saturn">శని</string>
+    <string name="meaning_amrit">అత్యుత్తమ సమయం, అన్ని రకాల శుభ కార్యాలకు అనుకూలం.</string>
+    <string name="meaning_shubh">వేడుకలు, వివాహం మరియు మతపరమైన ఆచారాలకు మంచిది.</string>
+    <string name="meaning_labh">వ్యాపారం, విద్య లేదా కొత్త నైపుణ్యం నేర్చుకోవడం ప్రారంభించడానికి మంచిది.</string>
+    <string name="meaning_char">ప్రయాణం మరియు కదలికతో కూడిన పనులకు అనుకూలం.</string>
+    <string name="meaning_udveg">సాధారణంగా శుభ కార్యాలకు నివారిస్తారు; ప్రభుత్వ సంబంధిత పనులకు అనుకూలమని భావిస్తారు.</string>
+    <string name="meaning_kaal">శుభ కార్యాలకు నివారిస్తారు; సంప్రదాయంగా ధనసంపాదన పనులతో ముడిపడి ఉంటుంది.</string>
+    <string name="meaning_rog">శుభ కార్యాలకు నివారిస్తారు; సంప్రదాయంగా వివాదాల పరిష్కారం మరియు పోటీతో ముడిపడి ఉంటుంది.</string>
+    <string-array name="weekdays_short">
+        <item>ఆది</item>
+        <item>సోమ</item>
+        <item>మంగళ</item>
+        <item>బుధ</item>
+        <item>గురు</item>
+        <item>శుక్ర</item>
+        <item>శని</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ఆదివారం</item>
+        <item>సోమవారం</item>
+        <item>మంగళవారం</item>
+        <item>బుధవారం</item>
+        <item>గురువారం</item>
+        <item>శుక్రవారం</item>
+        <item>శనివారం</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ఆ</item>
+        <item>సో</item>
+        <item>మం</item>
+        <item>బు</item>
+        <item>గు</item>
+        <item>శు</item>
+        <item>శ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>జనవరి</item>
+        <item>ఫిబ్రవరి</item>
+        <item>మార్చి</item>
+        <item>ఏప్రిల్</item>
+        <item>మే</item>
+        <item>జూన్</item>
+        <item>జూలై</item>
+        <item>ఆగస్టు</item>
+        <item>సెప్టెంబర్</item>
+        <item>అక్టోబర్</item>
+        <item>నవంబర్</item>
+        <item>డిసెంబర్</item>
+    </string-array>
+    <string name="settings_language">భాష</string>
+    <string name="settings_language_device">పరికర భాష</string>
+    <string name="settings_theme">థీమ్</string>
+    <string name="theme_system">సిస్టమ్‌ను అనుసరించు</string>
+    <string name="theme_light">క్లాసిక్</string>
+    <string name="theme_dark">డార్క్</string>
+    <string name="theme_red">ఎరుపు</string>
+    <string name="theme_green">ఆకుపచ్చ</string>
+    <string name="theme_blue">నీలం</string>
+    <string name="settings_muhurat_icon">చౌఘడియా ముహూర్త ఐకాన్</string>
+    <string name="icon_traditional">సాంప్రదాయ</string>
+    <string name="icon_modern">ఆధునిక</string>
+    <string name="settings_clock">గడియారం ఫార్మాట్</string>
+    <string name="clock_24">24 గంటలు</string>
+    <string name="clock_12">12 గంటలు</string>
+    <string name="settings_sunrise">సూర్యోదయ నిర్వచనం</string>
+    <string name="sunrise_upper">ఖగోళ</string>
+    <string name="sunrise_centre">హిందూ</string>
+    <string name="settings_show_rahu">రాహు కాలం మరియు వేళ చూపించు</string>
+    <string name="settings_show_rahu_on">అవును</string>
+    <string name="settings_show_rahu_off">కాదు</string>
+    <string name="settings_city">నగరం</string>
+    <string name="settings_add_city">కొత్త నగరాన్ని జోడించండి</string>
+    <string name="settings_add_city_sub">అక్షాంశం, రేఖాంశం మరియు టైమ్ జోన్ నమోదు చేయండి</string>
+    <string name="settings_privacy_choices">గోప్యతా ఎంపికలు</string>
+    <string name="settings_privacy_choices_sub">ప్రకటన మరియు డేటా సమ్మతిని నిర్వహించండి</string>
+    <string name="dialog_cancel">రద్దు చేయండి</string>
+    <string name="dialog_ok">సరే</string>
+    <string name="search_hint">నగరాన్ని వెతకండి</string>
+    <string name="my_cities">నా నగరాలు</string>
+    <string name="all_cities">అన్ని నగరాలు</string>
+    <string name="no_results">“%1$s” కు సరిపోలే నగరం లేదు</string>
+    <string name="add_city_title">నగరాన్ని జోడించండి</string>
+    <string name="field_city_name">నగరం పేరు</string>
+    <string name="field_latitude">అక్షాంశం (−90 నుండి 90)</string>
+    <string name="field_longitude">రేఖాంశం (−180 నుండి 180)</string>
+    <string name="field_timezone">టైమ్ జోన్ (ఉదా. Asia/Kolkata)</string>
+    <string name="error_name">నగరం పేరు నమోదు చేయండి</string>
+    <string name="error_latitude">−90 మరియు 90 మధ్య అక్షాంశాన్ని నమోదు చేయండి</string>
+    <string name="error_longitude">−180 మరియు 180 మధ్య రేఖాంశాన్ని నమోదు చేయండి</string>
+    <string name="error_timezone">సూచనల నుండి చెల్లుబాటు అయ్యే టైమ్ జోన్‌ను ఎంచుకోండి</string>
+    <string name="action_add">జోడించు</string>
+    <string name="picker_title">తేదీని ఎంచుకోండి</string>
+    <string name="picker_today">ఈ రోజు</string>
+    <string name="u_what_title">చౌఘడియా అంటే ఏమిటి?</string>
+    <string name="u_what_body">చౌఘడియా అనేది ఏదైనా పనిని ప్రారంభించడానికి శుభ ముహూర్తాన్ని తెలుసుకునేందుకు సమయాన్ని విభజించే ఒక సాంప్రదాయ వైదిక పద్ధతి. సూర్యోదయం నుండి సూర్యాస్తమయం వరకు ఉన్న పగటిని ఎనిమిది సమాన భాగాలుగా, సూర్యాస్తమయం నుండి తదుపరి సూర్యోదయం వరకు ఉన్న రాత్రిని మరో ఎనిమిది భాగాలుగా విభజిస్తారు. ప్రతి భాగం సుమారు నాలుగు ఘడియలు (దాదాపు 90 నిమిషాలు) ఉంటుంది, అందుకే ఈ పేరు: చౌ (నాలుగు) + ఘడియా (ఘడియ). దీనిని చతుర్ష్టికా ముహూర్తం అని కూడా అంటారు.</string>
+    <string name="u_calc_title">దీన్ని ఎలా లెక్కిస్తారు?</string>
+    <string name="u_calc_body">చౌఘడియా మీ ప్రదేశంలోని వాస్తవ సూర్యోదయం మరియు సూర్యాస్తమయంపై ఆధారపడుతుంది, కాబట్టి ప్రతి భాగం పొడవు నగరం మరియు ఋతువుతో మారుతుంది. ఈ యాప్ ఎంచుకున్న నగరానికి సూర్యోదయం మరియు సూర్యాస్తమయాన్ని లెక్కించి, పగలు మరియు రాత్రిని ఒక్కొక్కటి ఎనిమిది సమాన భాగాలుగా విభజించి, వారం రోజు ప్రకారం ప్రతి భాగానికి దాని చౌఘడియాను ఇస్తుంది.</string>
+    <string name="u_types_title">ఏడు చౌఘడియాలు</string>
+    <string name="u_planet">అధిపతి గ్రహం: %1$s</string>
+    <string name="u_order_title">చౌఘడియాల క్రమం</string>
+    <string name="u_order_body">ప్రతి చౌఘడియాకు ఒక అధిపతి గ్రహం ఉంటుంది. పగటి మొదటి మరియు చివరి చౌఘడియా వారాధిపతిది – ఉదాహరణకు ఆదివారం ఉద్వేగ్ (సూర్యుడు), సోమవారం అమృత్ (చంద్రుడు). మిగిలిన భాగాలు గ్రహాల నిర్ణీత చక్రీయ క్రమంలో వస్తాయి, రాత్రికి తనదైన వేరే నిర్ణీత క్రమం ఉంటుంది.</string>
+    <string name="u_rahu_title">రాహు కాలం</string>
+    <string name="u_rahu_body">రాహు కాలం పగటిలో ఎనిమిదో వంతు, కొత్త పని ప్రారంభించడానికి అశుభంగా భావిస్తారు. దీని స్థానం వారం రోజుతో మారుతుంది (క్రింది పట్టిక చూడండి). ఏదైనా శుభ చౌఘడియా రాహు కాలంలో వస్తే, చాలా మంది, ముఖ్యంగా దక్షిణ భారతదేశంలో, దాన్ని నివారించడానికి ఇష్టపడతారు.</string>
+    <string name="u_vela_title">వార వేళ, కాల వేళ మరియు కాల రాత్రి</string>
+    <string name="u_vela_body">వార వేళ మరియు కాల వేళ పగటి భాగాలు, కాల రాత్రి రాత్రిలోని ఒక భాగం; వీటిని సంప్రదాయంగా శుభ (మంగళ) కార్యాలకు ప్రతికూలమని భావిస్తారు. వీటిలో దేనితోనైనా కలిస్తే మంచి చౌఘడియాను కూడా సాధారణంగా వదిలేస్తారు. సెట్టింగ్‌లలో “రాహు కాలం మరియు వేళ చూపించు” ఆన్‌లో ఉంటే యాప్ వీటిని సమయాల జాబితాలో గుర్తిస్తుంది.</string>
+    <string name="u_table_title">వారం వారీ సూచిక (పగలు లేదా రాత్రి భాగం, 1–8)</string>
+    <string name="u_table_weekday">రోజు</string>
+    <string name="u_choose_title">మంచి సమయాన్ని ఎలా ఎంచుకోవాలి</string>
+    <string name="u_choose_body">ముఖ్యమైన ప్రారంభాలకు అమృత్, శుభ్, లాభ్‌లకు, ప్రయాణానికి చర్‌కు ప్రాధాన్యత ఇవ్వండి. శుభ కార్యాలకు ఉద్వేగ్, కాల్, రోగ్‌లను నివారించండి, రాహు కాలం, వార వేళ, కాల వేళ లేదా కాల రాత్రిగా గుర్తించిన భాగాలను కూడా వదిలేయండి. వివాహం వంటి పెద్ద కార్యక్రమాలకు తిథి, నక్షత్రం మరియు ఇతర అంశాలను కూడా పరిగణించే అర్హత గల జ్యోతిష్యుడిని సంప్రదించండి.</string>
+    <string name="u_app_title">ఈ యాప్‌ను ఎలా చదవాలి</string>
+    <string name="u_app_body">ఆకుపచ్చ భాగాలు శుభం, బూడిద రంగు తటస్థం, ఎరుపు అశుభం. “ఇప్పుడు” అని గుర్తించిన హైలైట్ వరుస ప్రస్తుత చౌఘడియా; పైన ఉన్న బ్యానర్ అది ముగిసే వరకు కౌంట్‌డౌన్ చూపిస్తుంది. ఇతర రోజులు చూడడానికి బాణాలు లేదా వారం ట్యాబ్‌లు, ఏదైనా తేదీ ఎంచుకోవడానికి క్యాలెండర్ ఐకాన్, స్థానం మార్చడానికి నగరం బార్ ఉపయోగించండి.</string>
+    <string name="u_disclaimer_title">దయచేసి గమనించండి</string>
+    <string name="u_disclaimer_body">చౌఘడియా సాంప్రదాయ నమ్మకంలో భాగం. సమయాలు ఖగోళ శాస్త్రం ప్రకారం లెక్కించబడతాయి, సాధారణంగా సుమారు ఒక నిమిషం వరకు ఖచ్చితంగా ఉంటాయి, కానీ ఇవి సాధారణ మార్గదర్శనం కోసం మాత్రమే.</string>
+    <string name="about_version">వెర్షన్ %1$s (%2$s)</string>
+    <string name="about_developer">%1$s అభివృద్ధి చేసింది</string>
+    <string name="about_app_title">ఈ యాప్ గురించి</string>
+    <string name="about_app_body">చౌఘడియా ఏ నగరానికైనా స్థానిక సూర్యోదయం మరియు సూర్యాస్తమయం ఆధారంగా పగలు మరియు రాత్రి శుభ, అశుభ సమయాలను చూపిస్తుంది. ఇది రాహు కాలం, వార వేళ, కాల వేళ మరియు కాల రాత్రిని కూడా గుర్తించి, ప్రస్తుత చౌఘడియాకు లైవ్ కౌంట్‌డౌన్ చూపిస్తుంది.</string>
+    <string name="about_features_title">ఫీచర్లు</string>
+    <string-array name="about_features">
+        <item>ఏ తేదీకైనా పగలు మరియు రాత్రి చౌఘడియా</item>
+        <item>లైవ్ కౌంట్‌డౌన్‌తో ప్రస్తుత చౌఘడియా</item>
+        <item>రాహు కాలం, వార వేళ, కాల వేళ, కాల రాత్రి గుర్తులు</item>
+        <item>భారత మరియు ప్రపంచ నగరాలు, మీ స్వంత ప్రదేశాలతో పాటు</item>
+        <item>ఇంగ్లీష్ మరియు 22 భారతీయ భాషలు</item>
+        <item>12 లేదా 24 గంటల గడియారం, లైట్ మరియు డార్క్ థీమ్‌లు</item>
+        <item>పూర్తిగా ఆఫ్‌లైన్‌లో పనిచేస్తుంది</item>
+    </string-array>
+    <string name="about_calc_title">సమయాలను ఎలా లెక్కిస్తారు</string>
+    <string name="about_calc_body">సూర్యోదయం మరియు సూర్యాస్తమయం మీ పరికరంలోనే ప్రామాణిక ఖగోళ సమీకరణాల (NOAA సౌర స్థాన అల్గారిథం) ద్వారా, నగరం అక్షాంశం, రేఖాంశం మరియు టైమ్ జోన్‌ను, డేలైట్ సేవింగ్‌తో సహా, ఉపయోగించి లెక్కించబడతాయి. సూర్యుని పై అంచు లేదా మధ్యభాగం క్షితిజాన్ని చేరిన క్షణాన్ని సూర్యోదయంగా తీసుకోవాలో సెట్టింగ్‌లలో ఎంచుకోవచ్చు.</string>
+    <string name="about_privacy_title">గోప్యత</string>
+    <string name="about_privacy_body">చౌఘడియాకు ఖాతా అవసరం లేదు. యాప్‌ను ఉచితంగా ఉంచడానికి ఇందులో Google AdMob ప్రకటనలు చూపబడతాయి, వినియోగం, క్రాష్‌లు, ప్రకటనల పనితీరు మరియు వ్యక్తులు యాప్‌ను ఎలా కనుగొంటారో కొలవడానికి Google Firebase మరియు AppsFlyer ఉపయోగించబడతాయి. ఈ సేవలు మీ పరికరం యొక్క ప్రకటన ID, మీ IP చిరునామా నుండి సుమారు స్థానం మరియు వినియోగ డేటాను ప్రాసెస్ చేయవచ్చు. మీ నగరాలు మరియు సెట్టింగ్‌లు మీ పరికరంలోనే ఉంటాయి. చట్టం ప్రకారం అవసరమైన చోట, మీరు సెట్టింగ్‌లు → గోప్యతా ఎంపికలులో మీ ఎంపికలను మార్చవచ్చు.</string>
+    <string name="about_disclaimer_title">నిరాకరణ</string>
+    <string name="about_disclaimer_body">చౌఘడియా సమయాలు సాంప్రదాయ నమ్మకాలపై ఆధారపడినవి, సాధారణ సమాచారం కోసం మాత్రమే అందించబడ్డాయి. ముఖ్యమైన నిర్ణయాలు తీసుకునే ముందు మీ స్వంత విచక్షణను ఉపయోగించండి లేదా నిపుణుడిని సంప్రదించండి.</string>
+    <string name="about_contact_title">సంప్రదింపు మరియు సహాయం</string>
+    <string name="about_email">మాకు ఇమెయిల్ చేయండి</string>
+    <string name="about_rate">Google Playలో రేట్ చేయండి</string>
+    <string name="about_share">స్నేహితులతో షేర్ చేయండి</string>
+    <string name="about_more_apps">%1$s నుండి మరిన్ని యాప్‌లు</string>
+    <string name="about_licenses_title">ఓపెన్-సోర్స్ సాఫ్ట్‌వేర్</string>
+    <string name="about_licenses_body">Google యొక్క Jetpack Compose, AndroidX మరియు Material Design ఐకాన్‌లతో రూపొందించబడింది; ఇవి Apache License 2.0 కింద లైసెన్స్ పొందాయి.</string>
+    <string name="about_copyright">© %1$s %2$s. అన్ని హక్కులు ప్రత్యేకించబడినవి.</string>
+    <string name="places_section">భారతదేశంలోని ప్రదేశాలు</string>
+    <string name="places_more">%2$s ప్రదేశాలలో %1$s చూపబడుతున్నాయి. మరిన్ని అక్షరాలు టైప్ చేయండి లేదా రాష్ట్రం లేదా జిల్లాను జోడించండి, ఉదా. “Rampur Bareilly”.</string>
+    <string name="places_loading">భారతదేశంలో ప్రదేశాల కోసం వెతుకుతోంది…</string>
+    <string name="add_city_nearest">సమీప ప్రదేశం: %1$s (%2$s కి.మీ)</string>
+    <string name="add_city_tz_auto">టైమ్ జోన్ స్వయంచాలకంగా గుర్తించబడింది: %1$s</string>
+    <string name="add_city_tz_mismatch">ఈ టైమ్ జోన్ ఈ కోఆర్డినేట్ల స్థానిక సౌర సమయానికి %1$s గంటలు భిన్నంగా ఉంది. దయచేసి రేఖాంశం మరియు టైమ్ జోన్ తనిఖీ చేయండి.</string>
+    <string name="add_city_outside_india">ఈ కోఆర్డినేట్లు భారతదేశం వెలుపల ఉన్నాయి, కానీ టైమ్ జోన్ భారత ప్రామాణిక సమయం.</string>
+    <string name="error_zero_coordinates">అక్షాంశం 0, రేఖాంశం 0 సముద్రంలో ఉంది. సరైన కోఆర్డినేట్లను నమోదు చేయండి.</string>
+    <string name="about_data_title">ప్రదేశాల డేటా</string>
+    <string name="about_data_body">భారతదేశంలోని ప్రదేశాల పేర్లు, జిల్లాలు, రాష్ట్రాలు మరియు కోఆర్డినేట్లు GeoNames (www.geonames.org) నుండి తీసుకోబడ్డాయి; ఇవి Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) కింద లైసెన్స్ పొందాయి. డేటా ఆఫ్‌లైన్ వినియోగం కోసం ఫిల్టర్ చేసి మార్చబడింది. GeoNames దీన్ని ఎలాంటి వారంటీ లేకుండా “ఉన్నది ఉన్నట్లుగా” అందిస్తుంది.</string>
+    <string name="title_gps_location">GPS స్థానం</string>
+    <string name="choose_from_title">దీని నుండి ఎంచుకోండి</string>
+    <string name="choose_manually">మాన్యువల్‌గా (సిఫార్సు చేయబడింది)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">నగరం</string>
+    <string name="gps_field_state">రాష్ట్రం</string>
+    <string name="gps_field_country">దేశం</string>
+    <string name="gps_field_latitude">అక్షాంశం</string>
+    <string name="gps_field_longitude">రేఖాంశం</string>
+    <string name="gps_field_timezone">టైమ్ జోన్ (Olson)</string>
+    <string name="gps_field_elevation">ఎత్తు</string>
+    <string name="gps_field_offset">టైమ్ జోన్ వ్యత్యాసం</string>
+    <string name="action_save">సేవ్ చేయి</string>
+    <string name="gps_fetching">GPS స్థానాన్ని పొందుతోంది…</string>
+    <string name="gps_permission_required">GPS ద్వారా మీ కోఆర్డినేట్లను గుర్తించడానికి స్థాన అనుమతి అవసరం.</string>
+    <string name="gps_location_disabled">పరికర స్థానం (GPS) ఆఫ్‌లో ఉంది. దాన్ని ఆన్ చేయండి లేదా కింద వివరాలు నమోదు చేయండి.</string>
+    <string name="gps_unavailable">GPS స్థానం గుర్తించలేకపోయాం. మళ్లీ ప్రయత్నించండి లేదా కింద వివరాలు నమోదు చేయండి.</string>
+    <string name="gps_enable_location">GPS ఆన్ చేయి</string>
+    <string name="gps_retry">GPS మళ్లీ ప్రయత్నించు</string>
+    <string name="gps_grant_permission">GPS కి అనుమతించు</string>
+    <string name="gps_error_city">నగరం పేరు నమోదు చేయండి</string>
+    <string name="gps_error_coords">సరైన, సున్నా కాని కోఆర్డినేట్లను నమోదు చేయండి</string>
+    <string name="global_cities_section">ప్రపంచవ్యాప్త శోధన</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">ప్రారంభించండి</string>
+    <string name="onb_continue">కొనసాగించండి</string>
+    <string name="onb_finish">చోఘడియా ప్రారంభించండి</string>
+    <string name="onb_welcome_sample_title">రోజువారీ ముహూర్తం &amp; సమయాలు</string>
+    <string name="onb_feat_timings_title">ఖచ్చితమైన సౌర సమయాలు &amp; లైవ్ టైమర్</string>
+    <string name="onb_feat_timings_desc">ఆఫ్‌లైన్ NOAA సూర్యోదయ-సూర్యాస్తమయాలతో పగలు/రాత్రి చోఘడియా, రాహు కాలం &amp; వేల.</string>
+    <string name="onb_feat_lang_title">23 భాషలు, తక్షణ మార్పు</string>
+    <string name="onb_feat_lang_desc">ఇంగ్లీష్ మరియు 22 భారతీయ భాషల్లో వెంటనే ఆఫ్‌లైన్ మార్పు.</string>
+    <string name="onb_feat_city_title">భారతదేశ ఆఫ్‌లైన్ నగరాలు &amp; GPS</string>
+    <string name="onb_feat_city_desc">5,00,000+ భారతీయ పట్టణాలు, గ్రామాలు ఆఫ్‌లైన్ మరియు స్మార్ట్ GPS.</string>
+    <string name="onb_lang_title">మీ భాషను ఎంచుకోండి</string>
+    <string name="onb_lang_subtitle">మీకు ఇష్టమైన భాషను ఎంచుకోండి. మార్పులు వెంటనే వర్తిస్తాయి.</string>
+    <string name="onb_lang_search_hint">భాషను శోధించండి…</string>
+    <string name="onb_lang_no_results">“%1$s” కు సరిపోలే భాష లేదు</string>
+    <string name="onb_city_title">మీ నగరాన్ని ఎంచుకోండి</string>
+    <string name="onb_city_subtitle">మీ నగరాన్ని ఆటోమేటిక్‌గా గుర్తించడానికి లొకేషన్ అనుమతి ఇవ్వండి, లేదా ముంబై కోసం తిరస్కరించండి.</string>
+    <string name="onb_city_detecting">మొబైల్ లొకేషన్ ద్వారా మీ నగరం గుర్తించబడుతోంది…</string>
+    <string name="onb_city_detected_badge">మొబైల్ లొకేషన్ ద్వారా గుర్తించబడింది</string>
+    <string name="onb_city_default_badge">డిఫాల్ట్ నగరం ఎంచుకోబడింది</string>
+    <string name="onb_city_manual_badge">ఎంచుకున్న నగరం</string>
+    <string name="onb_city_denied_note">లొకేషన్ అనుమతి తిరస్కరించబడింది — ముంబై, భారత్ ఆటోమేటిక్‌గా ఎంచుకోబడింది.</string>
+    <string name="onb_city_gps_off_note">మొబైల్ GPS ఆఫ్‌లో ఉంది లేదా అందుబాటులో లేదు — ముంబై, భారత్ డిఫాల్ట్‌గా ఎంచుకోబడింది.</string>
+    <string name="onb_city_allow_btn">లొకేషన్ అనుమతించు</string>
+    <string name="onb_city_manual_toggle">నగరాన్ని మాన్యువల్‌గా ఎంచుకోండి</string>
+    <string name="onb_city_hide_manual">శోధనను దాచు</string>
+</resources>

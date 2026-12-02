@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malayalam -->
+<resources>
+    <string name="app_name">ചൗഘഡിയ</string>
+    <string name="app_tagline">എല്ലാ ദിവസത്തെയും ശുഭ മുഹൂർത്തങ്ങൾ</string>
+    <string name="title_settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="title_city_search">നഗരം തിരഞ്ഞെടുക്കുക</string>
+    <string name="title_understand">ചൗഘഡിയ മനസ്സിലാക്കാം</string>
+    <string name="title_about">ആപ്പിനെക്കുറിച്ച്</string>
+    <string name="drawer_home">ഇന്നത്തെ ചൗഘഡിയ</string>
+    <string name="drawer_like">ചൗഘഡിയ ഇഷ്ടപ്പെടൂ</string>
+    <string name="drawer_share">ചൗഘഡിയ പങ്കിടൂ</string>
+    <string name="drawer_rate">ചൗഘഡിയയ്ക്ക് റേറ്റിംഗ് നൽകൂ</string>
+    <string name="drawer_feedback">അഭിപ്രായം അയയ്ക്കൂ</string>
+    <string name="drawer_more_apps">കൂടുതൽ ആപ്പുകൾ</string>
+    <string name="drawer_version">പതിപ്പ് %1$s</string>
+    <string name="menu_settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="menu_today">ഇന്നിലേക്ക് പോകുക</string>
+    <string name="menu_choose_date">തീയതി തിരഞ്ഞെടുക്കുക</string>
+    <string name="menu_change_city">നഗരം മാറ്റുക</string>
+    <string name="menu_understand">ചൗഘഡിയ മനസ്സിലാക്കാം</string>
+    <string name="menu_share">ആപ്പ് പങ്കിടുക</string>
+    <string name="menu_exit">പുറത്തുകടക്കുക</string>
+    <string name="cd_open_menu">നാവിഗേഷൻ മെനു തുറക്കുക</string>
+    <string name="cd_back">തിരികെ</string>
+    <string name="cd_more">കൂടുതൽ ഓപ്ഷനുകൾ</string>
+    <string name="cd_choose_date">തീയതി തിരഞ്ഞെടുക്കുക</string>
+    <string name="cd_previous_day">മുൻ ദിവസം</string>
+    <string name="cd_next_day">അടുത്ത ദിവസം</string>
+    <string name="cd_clear">മായ്ക്കുക</string>
+    <string name="cd_selected">തിരഞ്ഞെടുത്തത്</string>
+    <string name="cd_delete_city">%1$s ഇല്ലാതാക്കുക</string>
+    <string name="cd_scroll_list">മുകളിലേക്കോ താഴേക്കോ സ്ക്രോൾ ചെയ്യുക</string>
+    <string name="cd_app_logo">ചൗഘഡിയ ലോഗോ</string>
+    <string name="like_title">ചൗഘഡിയ ഇഷ്ടമായോ?</string>
+    <string name="like_message">ആപ്പ് ഉപയോഗിക്കുന്നതിന് നന്ദി! ഒരു റേറ്റിംഗോ പങ്കിടലോ കൂടുതൽ ആളുകൾക്ക് ഇത് കണ്ടെത്താൻ സഹായിക്കും.</string>
+    <string name="like_rate">ഇപ്പോൾ റേറ്റ് ചെയ്യൂ</string>
+    <string name="like_share">പങ്കിടുക</string>
+    <string name="like_later">ഇപ്പോൾ വേണ്ട</string>
+    <string name="share_message">%1$s – നിങ്ങളുടെ നഗരത്തിനായുള്ള ദിവസേനയുള്ള ചൗഘഡിയ, രാഹു കാലം, വേള സമയങ്ങൾ. ഡൗൺലോഡ് ചെയ്യൂ: %2$s</string>
+    <string name="share_chooser_title">ഇതുവഴി പങ്കിടുക</string>
+    <string name="feedback_subject">%1$s അഭിപ്രായം (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nഉപകരണം: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">ഈ പ്രവർത്തനം പൂർത്തിയാക്കാൻ ആപ്പ് ഒന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="day_choghadiya">പകൽ ചൗഘഡിയ</string>
+    <string name="night_choghadiya">രാത്രി ചൗഘഡിയ</string>
+    <string name="sunrise_at">സൂര്യോദയം %1$s</string>
+    <string name="sunset_at">സൂര്യാസ്തമയം %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">ഇപ്പോൾ</string>
+    <string name="rahu_kaal">രാഹു കാലം</string>
+    <string name="vela_vaar">വാര വേള</string>
+    <string name="vela_kaal">കാല വേള</string>
+    <string name="vela_kaal_ratri">കാല രാത്രി</string>
+    <string name="polar_message">ഈ തീയതിയിൽ %1$s ൽ സൂര്യോദയമോ അസ്തമയമോ ഇല്ലാത്തതിനാൽ ചൗഘഡിയ കണക്കാക്കാൻ കഴിയില്ല.</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">കുറിപ്പുകൾ</string>
+    <string name="note_timezone">എല്ലാ സമയങ്ങളും %1$s (%2$s) ലെ പ്രാദേശിക സമയത്തിലാണ്; ബാധകമായ ഇടങ്ങളിൽ ഡേലൈറ്റ് സേവിംഗ് അനുസരിച്ച് ക്രമീകരിച്ചിരിക്കുന്നു.</string>
+    <string name="note_sunrise">ചൗഘഡിയ ദിവസം സൂര്യോദയത്തിൽ തുടങ്ങി അർധരാത്രി കടന്ന് അടുത്ത സൂര്യോദയം വരെ തുടരുന്നു.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">ഏറ്റവും ഉത്തമം</string>
+    <string name="quality_good">നല്ലത്</string>
+    <string name="quality_gain">ലാഭം</string>
+    <string name="quality_neutral">നിഷ്പക്ഷം</string>
+    <string name="quality_bad">മോശം</string>
+    <string name="quality_loss">നഷ്ടം</string>
+    <string name="quality_evil">ദോഷം</string>
+    <string name="chog_amrit">അമൃത്</string>
+    <string name="chog_shubh">ശുഭ്</string>
+    <string name="chog_labh">ലാഭ്</string>
+    <string name="chog_char">ചർ</string>
+    <string name="chog_udveg">ഉദ്വേഗ്</string>
+    <string name="chog_kaal">കാൽ</string>
+    <string name="chog_rog">രോഗ്</string>
+    <string name="planet_sun">സൂര്യൻ</string>
+    <string name="planet_moon">ചന്ദ്രൻ</string>
+    <string name="planet_mars">ചൊവ്വ</string>
+    <string name="planet_mercury">ബുധൻ</string>
+    <string name="planet_jupiter">വ്യാഴം (ഗുരു)</string>
+    <string name="planet_venus">ശുക്രൻ</string>
+    <string name="planet_saturn">ശനി</string>
+    <string name="meaning_amrit">ഏറ്റവും ഉത്തമമായ സമയം, എല്ലാ തരം ശുഭകാര്യങ്ങൾക്കും അനുയോജ്യം.</string>
+    <string name="meaning_shubh">ചടങ്ങുകൾ, വിവാഹം, മതപരമായ കർമ്മങ്ങൾ എന്നിവയ്ക്ക് നല്ലത്.</string>
+    <string name="meaning_labh">വ്യാപാരം, പഠനം അല്ലെങ്കിൽ പുതിയ കഴിവ് പഠിക്കൽ തുടങ്ങാൻ നല്ലത്.</string>
+    <string name="meaning_char">യാത്രയ്ക്കും സഞ്ചാരം ഉൾപ്പെടുന്ന ജോലികൾക്കും അനുയോജ്യം.</string>
+    <string name="meaning_udveg">സാധാരണയായി ശുഭകാര്യങ്ങൾക്ക് ഒഴിവാക്കുന്നു; സർക്കാർ സംബന്ധമായ കാര്യങ്ങൾക്ക് അനുയോജ്യമെന്ന് കരുതുന്നു.</string>
+    <string name="meaning_kaal">ശുഭകാര്യങ്ങൾക്ക് ഒഴിവാക്കുന്നു; പരമ്പരാഗതമായി ധനസമ്പാദന പ്രവൃത്തികളുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു.</string>
+    <string name="meaning_rog">ശുഭകാര്യങ്ങൾക്ക് ഒഴിവാക്കുന്നു; പരമ്പരാഗതമായി തർക്കപരിഹാരവും മത്സരവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു.</string>
+    <string-array name="weekdays_short">
+        <item>ഞായർ</item>
+        <item>തിങ്കൾ</item>
+        <item>ചൊവ്വ</item>
+        <item>ബുധൻ</item>
+        <item>വ്യാഴം</item>
+        <item>വെള്ളി</item>
+        <item>ശനി</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ഞായറാഴ്ച</item>
+        <item>തിങ്കളാഴ്ച</item>
+        <item>ചൊവ്വാഴ്ച</item>
+        <item>ബുധനാഴ്ച</item>
+        <item>വ്യാഴാഴ്ച</item>
+        <item>വെള്ളിയാഴ്ച</item>
+        <item>ശനിയാഴ്ച</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ഞാ</item>
+        <item>തി</item>
+        <item>ചൊ</item>
+        <item>ബു</item>
+        <item>വ്യാ</item>
+        <item>വെ</item>
+        <item>ശ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>ജനുവരി</item>
+        <item>ഫെബ്രുവരി</item>
+        <item>മാർച്ച്</item>
+        <item>ഏപ്രിൽ</item>
+        <item>മേയ്</item>
+        <item>ജൂൺ</item>
+        <item>ജൂലൈ</item>
+        <item>ഓഗസ്റ്റ്</item>
+        <item>സെപ്റ്റംബർ</item>
+        <item>ഒക്ടോബർ</item>
+        <item>നവംബർ</item>
+        <item>ഡിസംബർ</item>
+    </string-array>
+    <string name="settings_language">ഭാഷ</string>
+    <string name="settings_language_device">ഉപകരണത്തിന്റെ ഭാഷ</string>
+    <string name="settings_theme">തീം</string>
+    <string name="theme_system">സിസ്റ്റം പിന്തുടരുക</string>
+    <string name="theme_light">ക്ലാസിക്</string>
+    <string name="theme_dark">ഡാർക്ക്</string>
+    <string name="theme_red">ചുവപ്പ്</string>
+    <string name="theme_green">പച്ച</string>
+    <string name="theme_blue">നീല</string>
+    <string name="settings_muhurat_icon">ചൗഘഡിയ മുഹൂർത്ത ഐക്കൺ</string>
+    <string name="icon_traditional">പരമ്പരാഗതം</string>
+    <string name="icon_modern">ആധുനികം</string>
+    <string name="settings_clock">ക്ലോക്ക് ഫോർമാറ്റ്</string>
+    <string name="clock_24">24 മണിക്കൂർ</string>
+    <string name="clock_12">12 മണിക്കൂർ</string>
+    <string name="settings_sunrise">സൂര്യോദയ നിർവചനം</string>
+    <string name="sunrise_upper">ജ്യോതിശാസ്ത്രപരം</string>
+    <string name="sunrise_centre">ഹിന്ദു</string>
+    <string name="settings_show_rahu">രാഹു കാലവും വേളയും കാണിക്കുക</string>
+    <string name="settings_show_rahu_on">അതെ</string>
+    <string name="settings_show_rahu_off">ഇല്ല</string>
+    <string name="settings_city">നഗരം</string>
+    <string name="settings_add_city">പുതിയ നഗരം ചേർക്കുക</string>
+    <string name="settings_add_city_sub">അക്ഷാംശം, രേഖാംശം, സമയമേഖല നൽകുക</string>
+    <string name="settings_privacy_choices">സ്വകാര്യതാ തിരഞ്ഞെടുപ്പുകൾ</string>
+    <string name="settings_privacy_choices_sub">പരസ്യ, ഡാറ്റ സമ്മതം നിയന്ത്രിക്കുക</string>
+    <string name="dialog_cancel">റദ്ദാക്കുക</string>
+    <string name="dialog_ok">ശരി</string>
+    <string name="search_hint">നഗരം തിരയുക</string>
+    <string name="my_cities">എന്റെ നഗരങ്ങൾ</string>
+    <string name="all_cities">എല്ലാ നഗരങ്ങളും</string>
+    <string name="no_results">“%1$s” ന് യോജിക്കുന്ന നഗരമില്ല</string>
+    <string name="add_city_title">നഗരം ചേർക്കുക</string>
+    <string name="field_city_name">നഗരത്തിന്റെ പേര്</string>
+    <string name="field_latitude">അക്ഷാംശം (−90 മുതൽ 90 വരെ)</string>
+    <string name="field_longitude">രേഖാംശം (−180 മുതൽ 180 വരെ)</string>
+    <string name="field_timezone">സമയമേഖല (ഉദാ. Asia/Kolkata)</string>
+    <string name="error_name">നഗരത്തിന്റെ പേര് നൽകുക</string>
+    <string name="error_latitude">−90 നും 90 നും ഇടയിലുള്ള അക്ഷാംശം നൽകുക</string>
+    <string name="error_longitude">−180 നും 180 നും ഇടയിലുള്ള രേഖാംശം നൽകുക</string>
+    <string name="error_timezone">നിർദ്ദേശങ്ങളിൽ നിന്ന് സാധുവായ സമയമേഖല തിരഞ്ഞെടുക്കുക</string>
+    <string name="action_add">ചേർക്കുക</string>
+    <string name="picker_title">തീയതി തിരഞ്ഞെടുക്കുക</string>
+    <string name="picker_today">ഇന്ന്</string>
+    <string name="u_what_title">ചൗഘഡിയ എന്താണ്?</string>
+    <string name="u_what_body">ഏതൊരു കാര്യവും തുടങ്ങാനുള്ള ശുഭ മുഹൂർത്തം അറിയാൻ സമയം വിഭജിക്കുന്ന ഒരു പരമ്പരാഗത വൈദിക രീതിയാണ് ചൗഘഡിയ. സൂര്യോദയം മുതൽ അസ്തമയം വരെയുള്ള പകൽ എട്ട് തുല്യ ഭാഗങ്ങളായും, അസ്തമയം മുതൽ അടുത്ത ഉദയം വരെയുള്ള രാത്രി മറ്റൊരു എട്ട് ഭാഗങ്ങളായും വിഭജിക്കുന്നു. ഓരോ ഭാഗവും ഏകദേശം നാല് നാഴിക (ഏകദേശം 90 മിനിറ്റ്) ആണ്, അതിനാലാണ് ഈ പേര്: ചൗ (നാല്) + ഘഡിയ (നാഴിക). ഇതിനെ ചതുർഷ്ടികാ മുഹൂർത്തം എന്നും വിളിക്കുന്നു.</string>
+    <string name="u_calc_title">ഇത് എങ്ങനെ കണക്കാക്കുന്നു?</string>
+    <string name="u_calc_body">ചൗഘഡിയ നിങ്ങളുടെ സ്ഥലത്തെ യഥാർഥ സൂര്യോദയത്തെയും അസ്തമയത്തെയും ആശ്രയിക്കുന്നു, അതിനാൽ ഓരോ ഭാഗത്തിന്റെയും ദൈർഘ്യം നഗരത്തിനും ഋതുവിനും അനുസരിച്ച് മാറുന്നു. ഈ ആപ്പ് തിരഞ്ഞെടുത്ത നഗരത്തിന്റെ സൂര്യോദയവും അസ്തമയവും കണക്കാക്കി, പകലും രാത്രിയും എട്ട് തുല്യ ഭാഗങ്ങൾ വീതമായി വിഭജിച്ച്, ആഴ്ചയിലെ ദിവസം അനുസരിച്ച് ഓരോ ഭാഗത്തിനും അതിന്റെ ചൗഘഡിയ നൽകുന്നു.</string>
+    <string name="u_types_title">ഏഴ് ചൗഘഡിയകൾ</string>
+    <string name="u_planet">അധിപതി ഗ്രഹം: %1$s</string>
+    <string name="u_order_title">ചൗഘഡിയകളുടെ ക്രമം</string>
+    <string name="u_order_body">ഓരോ ചൗഘഡിയയ്ക്കും ഒരു അധിപതി ഗ്രഹമുണ്ട്. പകലിലെ ആദ്യത്തെയും അവസാനത്തെയും ചൗഘഡിയ ആഴ്ചദിവസത്തിന്റെ അധിപതിയുടേതാണ് – ഉദാഹരണത്തിന് ഞായറാഴ്ച ഉദ്വേഗ് (സൂര്യൻ), തിങ്കളാഴ്ച അമൃത് (ചന്ദ്രൻ). ബാക്കി ഭാഗങ്ങൾ ഗ്രഹങ്ങളുടെ നിശ്ചിതമായ ചാക്രിക ക്രമത്തിൽ വരുന്നു, രാത്രിക്ക് സ്വന്തമായ മറ്റൊരു നിശ്ചിത ക്രമമുണ്ട്.</string>
+    <string name="u_rahu_title">രാഹു കാലം</string>
+    <string name="u_rahu_body">രാഹു കാലം പകലിന്റെ എട്ടിലൊന്ന് ഭാഗമാണ്, പുതിയ കാര്യം തുടങ്ങാൻ അശുഭമായി കരുതുന്നു. അതിന്റെ സ്ഥാനം ആഴ്ചദിവസം അനുസരിച്ച് മാറുന്നു (താഴെയുള്ള പട്ടിക കാണുക). ഒരു ശുഭ ചൗഘഡിയ രാഹു കാലത്തിൽ വന്നാൽ, പലരും, പ്രത്യേകിച്ച് ദക്ഷിണേന്ത്യയിൽ, അത് ഒഴിവാക്കാൻ ഇഷ്ടപ്പെടുന്നു.</string>
+    <string name="u_vela_title">വാര വേള, കാല വേള, കാല രാത്രി</string>
+    <string name="u_vela_body">വാര വേളയും കാല വേളയും പകലിലെ ഭാഗങ്ങളും കാല രാത്രി രാത്രിയിലെ ഒരു ഭാഗവുമാണ്; ഇവ പരമ്പരാഗതമായി ശുഭ (മംഗള) കാര്യങ്ങൾക്ക് പ്രതികൂലമായി കരുതുന്നു. ഇവയിലൊന്നുമായി ചേർന്നുവന്നാൽ നല്ല ചൗഘഡിയയും സാധാരണ ഒഴിവാക്കുന്നു. ക്രമീകരണങ്ങളിൽ “രാഹു കാലവും വേളയും കാണിക്കുക” ഓണായിരിക്കുമ്പോൾ ആപ്പ് ഇവ സമയ പട്ടികയിൽ അടയാളപ്പെടുത്തുന്നു.</string>
+    <string name="u_table_title">ആഴ്ചദിവസ സൂചിക (പകലിന്റെയോ രാത്രിയുടെയോ ഭാഗം, 1–8)</string>
+    <string name="u_table_weekday">ദിവസം</string>
+    <string name="u_choose_title">നല്ല സമയം എങ്ങനെ തിരഞ്ഞെടുക്കാം</string>
+    <string name="u_choose_body">പ്രധാന തുടക്കങ്ങൾക്ക് അമൃത്, ശുഭ്, ലാഭ് എന്നിവയ്ക്കും യാത്രയ്ക്ക് ചർ-നും മുൻഗണന നൽകുക. ശുഭകാര്യങ്ങൾക്ക് ഉദ്വേഗ്, കാൽ, രോഗ് എന്നിവ ഒഴിവാക്കുക, രാഹു കാലം, വാര വേള, കാല വേള അല്ലെങ്കിൽ കാല രാത്രി എന്ന് അടയാളപ്പെടുത്തിയ ഭാഗങ്ങളും വിട്ടുകളയുക. വിവാഹം പോലുള്ള വലിയ ചടങ്ങുകൾക്ക് തിഥി, നക്ഷത്രം തുടങ്ങിയവയും പരിഗണിക്കുന്ന യോഗ്യനായ ജ്യോതിഷിയെ സമീപിക്കുക.</string>
+    <string name="u_app_title">ഈ ആപ്പ് എങ്ങനെ വായിക്കാം</string>
+    <string name="u_app_body">പച്ച ഭാഗങ്ങൾ ശുഭം, ചാരനിറം നിഷ്പക്ഷം, ചുവപ്പ് അശുഭം. “ഇപ്പോൾ” എന്ന് അടയാളപ്പെടുത്തിയ ഹൈലൈറ്റ് ചെയ്ത വരി നടക്കുന്ന ചൗഘഡിയയാണ്; മുകളിലെ ബാനർ അത് അവസാനിക്കുന്നത് വരെയുള്ള കൗണ്ട്ഡൗൺ കാണിക്കുന്നു. മറ്റ് ദിവസങ്ങൾ കാണാൻ അമ്പുകളോ ആഴ്ചദിവസ ടാബുകളോ, ഏത് തീയതിയും തിരഞ്ഞെടുക്കാൻ കലണ്ടർ ഐക്കണും, സ്ഥലം മാറ്റാൻ നഗര ബാറും ഉപയോഗിക്കുക.</string>
+    <string name="u_disclaimer_title">ദയവായി ശ്രദ്ധിക്കുക</string>
+    <string name="u_disclaimer_body">ചൗഘഡിയ പരമ്പരാഗത വിശ്വാസത്തിന്റെ ഭാഗമാണ്. സമയങ്ങൾ ജ്യോതിശാസ്ത്രപരമായി കണക്കാക്കുന്നതും സാധാരണ ഏകദേശം ഒരു മിനിറ്റ് വരെ കൃത്യവുമാണ്, എന്നാൽ ഇവ പൊതുവായ മാർഗനിർദ്ദേശത്തിന് മാത്രമാണ്.</string>
+    <string name="about_version">പതിപ്പ് %1$s (%2$s)</string>
+    <string name="about_developer">%1$s വികസിപ്പിച്ചത്</string>
+    <string name="about_app_title">ഈ ആപ്പിനെക്കുറിച്ച്</string>
+    <string name="about_app_body">ഏതൊരു നഗരത്തിന്റെയും പ്രാദേശിക സൂര്യോദയവും അസ്തമയവും അടിസ്ഥാനമാക്കി പകലിന്റെയും രാത്രിയുടെയും ശുഭവും അശുഭവുമായ സമയങ്ങൾ ചൗഘഡിയ കാണിക്കുന്നു. രാഹു കാലം, വാര വേള, കാല വേള, കാല രാത്രി എന്നിവയും അടയാളപ്പെടുത്തി, നടക്കുന്ന ചൗഘഡിയയുടെ ലൈവ് കൗണ്ട്ഡൗൺ കാണിക്കുന്നു.</string>
+    <string name="about_features_title">സവിശേഷതകൾ</string>
+    <string-array name="about_features">
+        <item>ഏത് തീയതിക്കും പകലും രാത്രിയും ചൗഘഡിയ</item>
+        <item>ലൈവ് കൗണ്ട്ഡൗണോടെ നടക്കുന്ന ചൗഘഡിയ</item>
+        <item>രാഹു കാലം, വാര വേള, കാല വേള, കാല രാത്രി അടയാളങ്ങൾ</item>
+        <item>ഇന്ത്യയിലെയും ലോകത്തിലെയും നഗരങ്ങൾ, നിങ്ങളുടെ സ്വന്തം സ്ഥലങ്ങളും</item>
+        <item>ഇംഗ്ലീഷും 22 ഇന്ത്യൻ ഭാഷകളും</item>
+        <item>12 അല്ലെങ്കിൽ 24 മണിക്കൂർ ക്ലോക്ക്, ലൈറ്റ്, ഡാർക്ക് തീമുകൾ</item>
+        <item>പൂർണ്ണമായും ഓഫ്‌ലൈനായി പ്രവർത്തിക്കുന്നു</item>
+    </string-array>
+    <string name="about_calc_title">സമയങ്ങൾ എങ്ങനെ കണക്കാക്കുന്നു</string>
+    <string name="about_calc_body">സൂര്യോദയവും അസ്തമയവും നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ സാധാരണ ജ്യോതിശാസ്ത്ര സമവാക്യങ്ങൾ (NOAA സൗര സ്ഥാന അൽഗോരിതം) ഉപയോഗിച്ച്, നഗരത്തിന്റെ അക്ഷാംശം, രേഖാംശം, സമയമേഖല എന്നിവ, ഡേലൈറ്റ് സേവിംഗ് ഉൾപ്പെടെ, കണക്കിലെടുത്ത് കണക്കാക്കുന്നു. സൂര്യന്റെ മുകളിലെ അറ്റമോ മധ്യമോ ചക്രവാളത്തിലെത്തുന്ന നിമിഷമാണോ സൂര്യോദയം എന്ന് ക്രമീകരണങ്ങളിൽ തിരഞ്ഞെടുക്കാം.</string>
+    <string name="about_privacy_title">സ്വകാര്യത</string>
+    <string name="about_privacy_body">ചൗഘഡിയയ്ക്ക് അക്കൗണ്ട് ആവശ്യമില്ല. ആപ്പ് സൗജന്യമായി നിലനിർത്താൻ ഇതിൽ Google AdMob പരസ്യങ്ങൾ കാണിക്കുന്നു; ഉപയോഗം, ക്രാഷുകൾ, പരസ്യ പ്രകടനം, ആളുകൾ ആപ്പ് എങ്ങനെ കണ്ടെത്തുന്നു എന്നിവ അളക്കാൻ Google Firebase, AppsFlyer എന്നിവ ഉപയോഗിക്കുന്നു. ഈ സേവനങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിന്റെ പരസ്യ ഐഡി, നിങ്ങളുടെ IP വിലാസത്തിൽ നിന്നുള്ള ഏകദേശ സ്ഥാനം, ഉപയോഗ ഡാറ്റ എന്നിവ പ്രോസസ്സ് ചെയ്തേക്കാം. നിങ്ങളുടെ നഗരങ്ങളും ക്രമീകരണങ്ങളും നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ തുടരും. നിയമപ്രകാരം ആവശ്യമുള്ളിടത്ത്, ക്രമീകരണങ്ങൾ → സ്വകാര്യതാ തിരഞ്ഞെടുപ്പുകൾ എന്നതിൽ നിങ്ങളുടെ തിരഞ്ഞെടുപ്പുകൾ മാറ്റാം.</string>
+    <string name="about_disclaimer_title">നിരാകരണം</string>
+    <string name="about_disclaimer_body">ചൗഘഡിയ സമയങ്ങൾ പരമ്പരാഗത വിശ്വാസങ്ങളെ അടിസ്ഥാനമാക്കിയുള്ളതും പൊതുവായ വിവരത്തിന് മാത്രം നൽകുന്നതുമാണ്. പ്രധാന തീരുമാനങ്ങൾ എടുക്കുന്നതിന് മുമ്പ് സ്വന്തം വിവേകം ഉപയോഗിക്കുക അല്ലെങ്കിൽ വിദഗ്ധനെ സമീപിക്കുക.</string>
+    <string name="about_contact_title">ബന്ധപ്പെടലും പിന്തുണയും</string>
+    <string name="about_email">ഞങ്ങൾക്ക് ഇമെയിൽ ചെയ്യുക</string>
+    <string name="about_rate">Google Play-യിൽ റേറ്റ് ചെയ്യുക</string>
+    <string name="about_share">സുഹൃത്തുക്കളുമായി പങ്കിടുക</string>
+    <string name="about_more_apps">%1$s ന്റെ കൂടുതൽ ആപ്പുകൾ</string>
+    <string name="about_licenses_title">ഓപ്പൺ സോഴ്സ് സോഫ്റ്റ്‌വെയർ</string>
+    <string name="about_licenses_body">Google ന്റെ Jetpack Compose, AndroidX, Material Design ഐക്കണുകൾ എന്നിവ ഉപയോഗിച്ച് നിർമ്മിച്ചത്; ഇവ Apache License 2.0 പ്രകാരം ലൈസൻസ് ചെയ്തവയാണ്.</string>
+    <string name="about_copyright">© %1$s %2$s. എല്ലാ അവകാശങ്ങളും സംരക്ഷിതം.</string>
+    <string name="places_section">ഇന്ത്യയിലെ സ്ഥലങ്ങൾ</string>
+    <string name="places_more">%2$s സ്ഥലങ്ങളിൽ %1$s എണ്ണം കാണിക്കുന്നു. കൂടുതൽ അക്ഷരങ്ങൾ ടൈപ്പ് ചെയ്യുക അല്ലെങ്കിൽ സംസ്ഥാനമോ ജില്ലയോ ചേർക്കുക, ഉദാ. “Rampur Bareilly”.</string>
+    <string name="places_loading">ഇന്ത്യയിലെ സ്ഥലങ്ങൾ തിരയുന്നു…</string>
+    <string name="add_city_nearest">അടുത്തുള്ള സ്ഥലം: %1$s (%2$s കി.മീ)</string>
+    <string name="add_city_tz_auto">സമയമേഖല സ്വയം കണ്ടെത്തി: %1$s</string>
+    <string name="add_city_tz_mismatch">ഈ സമയമേഖല ഈ കോർഡിനേറ്റുകളിലെ പ്രാദേശിക സൗരസമയത്തിൽ നിന്ന് %1$s മണിക്കൂർ വ്യത്യസ്തമാണ്. രേഖാംശവും സമയമേഖലയും പരിശോധിക്കുക.</string>
+    <string name="add_city_outside_india">ഈ കോർഡിനേറ്റുകൾ ഇന്ത്യക്ക് പുറത്താണ്, എന്നാൽ സമയമേഖല ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് ടൈം ആണ്.</string>
+    <string name="error_zero_coordinates">അക്ഷാംശം 0, രേഖാംശം 0 സമുദ്രത്തിലാണ്. ശരിയായ കോർഡിനേറ്റുകൾ നൽകുക.</string>
+    <string name="about_data_title">സ്ഥല വിവരങ്ങൾ</string>
+    <string name="about_data_body">ഇന്ത്യയിലെ സ്ഥലങ്ങളുടെ പേരുകൾ, ജില്ലകൾ, സംസ്ഥാനങ്ങൾ, കോർഡിനേറ്റുകൾ എന്നിവ GeoNames (www.geonames.org) ൽ നിന്നുള്ളതാണ്; ഇവ Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) പ്രകാരം ലൈസൻസ് ചെയ്തവയാണ്. ഓഫ്‌ലൈൻ ഉപയോഗത്തിനായി ഡാറ്റ തിരഞ്ഞെടുത്ത് മാറ്റിയിട്ടുണ്ട്. GeoNames ഇത് യാതൊരു വാറന്റിയുമില്ലാതെ “ഉള്ളതുപോലെ” നൽകുന്നു.</string>
+    <string name="title_gps_location">GPS സ്ഥാനം</string>
+    <string name="choose_from_title">ഇതിൽ നിന്ന് തിരഞ്ഞെടുക്കുക</string>
+    <string name="choose_manually">സ്വയം (ശുപാർശ ചെയ്യുന്നു)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">നഗരം</string>
+    <string name="gps_field_state">സംസ്ഥാനം</string>
+    <string name="gps_field_country">രാജ്യം</string>
+    <string name="gps_field_latitude">അക്ഷാംശം</string>
+    <string name="gps_field_longitude">രേഖാംശം</string>
+    <string name="gps_field_timezone">സമയമേഖല (Olson)</string>
+    <string name="gps_field_elevation">ഉയരം</string>
+    <string name="gps_field_offset">സമയമേഖല വ്യത്യാസം</string>
+    <string name="action_save">സംരക്ഷിക്കുക</string>
+    <string name="gps_fetching">GPS സ്ഥാനം ലഭ്യമാക്കുന്നു…</string>
+    <string name="gps_permission_required">GPS വഴി നിങ്ങളുടെ കോർഡിനേറ്റുകൾ കണ്ടെത്താൻ ലൊക്കേഷൻ അനുമതി ആവശ്യമാണ്.</string>
+    <string name="gps_location_disabled">ഉപകരണ ലൊക്കേഷൻ (GPS) ഓഫാണ്. അത് ഓണാക്കുക അല്ലെങ്കിൽ താഴെ വിവരങ്ങൾ നൽകുക.</string>
+    <string name="gps_unavailable">GPS സ്ഥാനം കണ്ടെത്താനായില്ല. വീണ്ടും ശ്രമിക്കുക അല്ലെങ്കിൽ താഴെ വിവരങ്ങൾ നൽകുക.</string>
+    <string name="gps_enable_location">GPS ഓണാക്കുക</string>
+    <string name="gps_retry">GPS വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="gps_grant_permission">GPS അനുവദിക്കുക</string>
+    <string name="gps_error_city">നഗരത്തിന്റെ പേര് നൽകുക</string>
+    <string name="gps_error_coords">ശരിയായ, പൂജ്യമല്ലാത്ത കോർഡിനേറ്റുകൾ നൽകുക</string>
+    <string name="global_cities_section">ആഗോള തിരയൽ</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">ആരംഭിക്കുക</string>
+    <string name="onb_continue">തുടരുക</string>
+    <string name="onb_finish">ചോഘഡിയ ഉപയോഗിക്കാം</string>
+    <string name="onb_welcome_sample_title">ദിവസേനയുള്ള മുഹൂർത്തവും സമയവും</string>
+    <string name="onb_feat_timings_title">കൃത്യമായ സൗരസമയവും ലൈവ് ടൈമറും</string>
+    <string name="onb_feat_timings_desc">ഓഫ്‌ലൈൻ NOAA സൂര്യോദയ-അസ്തമയവും രാഹുകാല, വേല മുന്നറിയിപ്പുകളും.</string>
+    <string name="onb_feat_lang_title">23 ഭാഷകൾ, ഉടനടി മാറ്റം</string>
+    <string name="onb_feat_lang_desc">ഇംഗ്ലീഷും 22 ഇന്ത്യൻ ഭാഷകളും തത്സമയം മാറുന്നു.</string>
+    <string name="onb_feat_city_title">ഇന്ത്യൻ ഓഫ്‌ലൈൻ നഗരങ്ങളും GPS-ഉം</string>
+    <string name="onb_feat_city_desc">5,00,000+ ഇന്ത്യൻ പട്ടണങ്ങളും ഗ്രാമങ്ങളും ഓഫ്‌ലൈൻ തിരയലും സ്മാർട്ട് GPS-ഉം.</string>
+    <string name="onb_lang_title">നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="onb_lang_subtitle">ഇഷ്ടപ്പെട്ട ഭാഷ തിരഞ്ഞെടുക്കുക. മാറ്റങ്ങൾ ഉടൻ ബാധകമാകും.</string>
+    <string name="onb_lang_search_hint">ഭാഷ തിരയുക…</string>
+    <string name="onb_lang_no_results">“%1$s” യുമായി പൊരുത്തപ്പെടുന്ന ഭാഷയില്ല</string>
+    <string name="onb_city_title">നിങ്ങളുടെ നഗരം തിരഞ്ഞെടുക്കുക</string>
+    <string name="onb_city_subtitle">നഗരം സ്വയം കണ്ടെത്താൻ ലൊക്കേഷൻ അനുമതി നൽകുക, അല്ലെങ്കിൽ മുംബൈ തിരഞ്ഞെടുക്കാൻ നിരസിക്കുക.</string>
+    <string name="onb_city_detecting">മൊബൈൽ ലൊക്കേഷനിൽ നിന്ന് നഗരം കണ്ടെത്തുന്നു…</string>
+    <string name="onb_city_detected_badge">മൊബൈൽ ലൊക്കേഷനിൽ നിന്ന് കണ്ടെത്തി</string>
+    <string name="onb_city_default_badge">ഡിഫോൾട്ട് നഗരം തിരഞ്ഞെടുത്തു</string>
+    <string name="onb_city_manual_badge">തിരഞ്ഞെടുത്ത നഗരം</string>
+    <string name="onb_city_denied_note">ലൊക്കേഷൻ അനുമതി നിരസിച്ചു — മുംബൈ, ഇന്ത്യ സ്വയമേവ തിരഞ്ഞെടുത്തു.</string>
+    <string name="onb_city_gps_off_note">മൊബൈൽ GPS ഓഫ് ആണ് — മുംബൈ, ഇന്ത്യ ഡിഫോൾട്ടായി തിരഞ്ഞെടുത്തു.</string>
+    <string name="onb_city_allow_btn">ലൊക്കേഷൻ അനുവദിക്കുക</string>
+    <string name="onb_city_manual_toggle">നഗരം സ്വയം തിരഞ്ഞെടുക്കുക</string>
+    <string name="onb_city_hide_manual">തിരയൽ മറയ്ക്കുക</string>
+</resources>

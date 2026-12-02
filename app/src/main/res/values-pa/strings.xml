@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Punjabi (Gurmukhi) -->
+<resources>
+    <string name="app_name">ਚੌਘੜੀਆ</string>
+    <string name="app_tagline">ਹਰ ਦਿਨ ਦੇ ਸ਼ੁਭ ਮਹੂਰਤ</string>
+    <string name="title_settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="title_city_search">ਸ਼ਹਿਰ ਚੁਣੋ</string>
+    <string name="title_understand">ਚੌਘੜੀਆ ਨੂੰ ਸਮਝੋ</string>
+    <string name="title_about">ਐਪ ਬਾਰੇ</string>
+    <string name="drawer_home">ਅੱਜ ਦਾ ਚੌਘੜੀਆ</string>
+    <string name="drawer_like">ਚੌਘੜੀਆ ਪਸੰਦ ਕਰੋ</string>
+    <string name="drawer_share">ਚੌਘੜੀਆ ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="drawer_rate">ਚੌਘੜੀਆ ਨੂੰ ਰੇਟਿੰਗ ਦਿਓ</string>
+    <string name="drawer_feedback">ਸੁਝਾਅ ਭੇਜੋ</string>
+    <string name="drawer_more_apps">ਹੋਰ ਐਪਾਂ</string>
+    <string name="drawer_version">ਵਰਜਨ %1$s</string>
+    <string name="menu_settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="menu_today">ਅੱਜ ’ਤੇ ਜਾਓ</string>
+    <string name="menu_choose_date">ਤਾਰੀਖ ਚੁਣੋ</string>
+    <string name="menu_change_city">ਸ਼ਹਿਰ ਬਦਲੋ</string>
+    <string name="menu_understand">ਚੌਘੜੀਆ ਨੂੰ ਸਮਝੋ</string>
+    <string name="menu_share">ਐਪ ਸਾਂਝੀ ਕਰੋ</string>
+    <string name="menu_exit">ਬਾਹਰ ਜਾਓ</string>
+    <string name="cd_open_menu">ਨੈਵੀਗੇਸ਼ਨ ਮੀਨੂ ਖੋਲ੍ਹੋ</string>
+    <string name="cd_back">ਪਿੱਛੇ</string>
+    <string name="cd_more">ਹੋਰ ਵਿਕਲਪ</string>
+    <string name="cd_choose_date">ਤਾਰੀਖ ਚੁਣੋ</string>
+    <string name="cd_previous_day">ਪਿਛਲਾ ਦਿਨ</string>
+    <string name="cd_next_day">ਅਗਲਾ ਦਿਨ</string>
+    <string name="cd_clear">ਸਾਫ਼ ਕਰੋ</string>
+    <string name="cd_selected">ਚੁਣਿਆ ਗਿਆ</string>
+    <string name="cd_delete_city">%1$s ਮਿਟਾਓ</string>
+    <string name="cd_scroll_list">ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰੋ</string>
+    <string name="cd_app_logo">ਚੌਘੜੀਆ ਲੋਗੋ</string>
+    <string name="like_title">ਚੌਘੜੀਆ ਪਸੰਦ ਆ ਰਿਹਾ ਹੈ?</string>
+    <string name="like_message">ਐਪ ਵਰਤਣ ਲਈ ਧੰਨਵਾਦ! ਇੱਕ ਰੇਟਿੰਗ ਜਾਂ ਸਾਂਝ ਨਾਲ ਹੋਰ ਲੋਕ ਇਸਨੂੰ ਲੱਭ ਸਕਦੇ ਹਨ।</string>
+    <string name="like_rate">ਹੁਣੇ ਰੇਟਿੰਗ ਦਿਓ</string>
+    <string name="like_share">ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="like_later">ਹੁਣ ਨਹੀਂ</string>
+    <string name="share_message">%1$s – ਤੁਹਾਡੇ ਸ਼ਹਿਰ ਲਈ ਰੋਜ਼ਾਨਾ ਚੌਘੜੀਆ, ਰਾਹੂ ਕਾਲ ਅਤੇ ਵੇਲਾ ਦੇ ਸਮੇਂ। ਡਾਊਨਲੋਡ ਕਰੋ: %2$s</string>
+    <string name="share_chooser_title">ਇਸ ਰਾਹੀਂ ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="feedback_subject">%1$s ਸੁਝਾਅ (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nਡਿਵਾਈਸ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">ਇਹ ਕੰਮ ਪੂਰਾ ਕਰਨ ਲਈ ਕੋਈ ਐਪ ਨਹੀਂ ਮਿਲੀ</string>
+    <string name="day_choghadiya">ਦਿਨ ਦਾ ਚੌਘੜੀਆ</string>
+    <string name="night_choghadiya">ਰਾਤ ਦਾ ਚੌਘੜੀਆ</string>
+    <string name="sunrise_at">ਸੂਰਜ ਚੜ੍ਹਨਾ %1$s</string>
+    <string name="sunset_at">ਸੂਰਜ ਡੁੱਬਣਾ %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">ਹੁਣ</string>
+    <string name="rahu_kaal">ਰਾਹੂ ਕਾਲ</string>
+    <string name="vela_vaar">ਵਾਰ ਵੇਲਾ</string>
+    <string name="vela_kaal">ਕਾਲ ਵੇਲਾ</string>
+    <string name="vela_kaal_ratri">ਕਾਲ ਰਾਤਰੀ</string>
+    <string name="polar_message">ਇਸ ਤਾਰੀਖ ਨੂੰ %1$s ਵਿੱਚ ਸੂਰਜ ਨਾ ਚੜ੍ਹਦਾ ਹੈ ਨਾ ਡੁੱਬਦਾ ਹੈ, ਇਸ ਲਈ ਚੌਘੜੀਆ ਦੀ ਗਣਨਾ ਨਹੀਂ ਹੋ ਸਕਦੀ।</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">ਨੋਟ</string>
+    <string name="note_timezone">ਸਾਰੇ ਸਮੇਂ %1$s (%2$s) ਦੇ ਸਥਾਨਕ ਸਮੇਂ ਅਨੁਸਾਰ ਹਨ ਅਤੇ ਜਿੱਥੇ ਲਾਗੂ ਹੋਵੇ, ਡੇਲਾਈਟ ਸੇਵਿੰਗ ਅਨੁਸਾਰ ਠੀਕ ਕੀਤੇ ਗਏ ਹਨ।</string>
+    <string name="note_sunrise">ਚੌਘੜੀਆ ਦਾ ਦਿਨ ਸੂਰਜ ਚੜ੍ਹਨ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਅੱਧੀ ਰਾਤ ਤੋਂ ਬਾਅਦ ਵੀ ਅਗਲੇ ਸੂਰਜ ਚੜ੍ਹਨ ਤੱਕ ਚੱਲਦਾ ਹੈ।</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">ਸਭ ਤੋਂ ਵਧੀਆ</string>
+    <string name="quality_good">ਚੰਗਾ</string>
+    <string name="quality_gain">ਲਾਭਦਾਇਕ</string>
+    <string name="quality_neutral">ਸਧਾਰਨ</string>
+    <string name="quality_bad">ਮਾੜਾ</string>
+    <string name="quality_loss">ਨੁਕਸਾਨਦੇਹ</string>
+    <string name="quality_evil">ਅਨਿਸ਼ਟ</string>
+    <string name="chog_amrit">ਅੰਮ੍ਰਿਤ</string>
+    <string name="chog_shubh">ਸ਼ੁਭ</string>
+    <string name="chog_labh">ਲਾਭ</string>
+    <string name="chog_char">ਚਰ</string>
+    <string name="chog_udveg">ਉਦਵੇਗ</string>
+    <string name="chog_kaal">ਕਾਲ</string>
+    <string name="chog_rog">ਰੋਗ</string>
+    <string name="planet_sun">ਸੂਰਜ</string>
+    <string name="planet_moon">ਚੰਦਰਮਾ</string>
+    <string name="planet_mars">ਮੰਗਲ</string>
+    <string name="planet_mercury">ਬੁੱਧ</string>
+    <string name="planet_jupiter">ਗੁਰੂ (ਬ੍ਰਹਸਪਤੀ)</string>
+    <string name="planet_venus">ਸ਼ੁੱਕਰ</string>
+    <string name="planet_saturn">ਸ਼ਨੀ</string>
+    <string name="meaning_amrit">ਸਭ ਤੋਂ ਉੱਤਮ ਸਮਾਂ, ਹਰ ਤਰ੍ਹਾਂ ਦੇ ਸ਼ੁਭ ਕੰਮ ਲਈ ਢੁਕਵਾਂ।</string>
+    <string name="meaning_shubh">ਸਮਾਗਮ, ਵਿਆਹ ਅਤੇ ਧਾਰਮਿਕ ਰਸਮਾਂ ਲਈ ਚੰਗਾ।</string>
+    <string name="meaning_labh">ਕਾਰੋਬਾਰ, ਪੜ੍ਹਾਈ ਜਾਂ ਨਵਾਂ ਹੁਨਰ ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਚੰਗਾ।</string>
+    <string name="meaning_char">ਸਫ਼ਰ ਅਤੇ ਆਵਾਜਾਈ ਵਾਲੇ ਕੰਮਾਂ ਲਈ ਢੁਕਵਾਂ।</string>
+    <string name="meaning_udveg">ਆਮ ਤੌਰ ’ਤੇ ਸ਼ੁਭ ਕੰਮ ਲਈ ਟਾਲਿਆ ਜਾਂਦਾ ਹੈ; ਸਰਕਾਰੀ ਕੰਮਾਂ ਲਈ ਢੁਕਵਾਂ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="meaning_kaal">ਸ਼ੁਭ ਕੰਮ ਲਈ ਟਾਲਿਆ ਜਾਂਦਾ ਹੈ; ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਧਨ ਇਕੱਠਾ ਕਰਨ ਵਾਲੇ ਕੰਮਾਂ ਨਾਲ ਜੁੜਿਆ ਹੈ।</string>
+    <string name="meaning_rog">ਸ਼ੁਭ ਕੰਮ ਲਈ ਟਾਲਿਆ ਜਾਂਦਾ ਹੈ; ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਝਗੜੇ ਨਿਪਟਾਉਣ ਅਤੇ ਮੁਕਾਬਲੇ ਨਾਲ ਜੁੜਿਆ ਹੈ।</string>
+    <string-array name="weekdays_short">
+        <item>ਐਤ</item>
+        <item>ਸੋਮ</item>
+        <item>ਮੰਗਲ</item>
+        <item>ਬੁੱਧ</item>
+        <item>ਵੀਰ</item>
+        <item>ਸ਼ੁੱਕਰ</item>
+        <item>ਸ਼ਨੀ</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ਐਤਵਾਰ</item>
+        <item>ਸੋਮਵਾਰ</item>
+        <item>ਮੰਗਲਵਾਰ</item>
+        <item>ਬੁੱਧਵਾਰ</item>
+        <item>ਵੀਰਵਾਰ</item>
+        <item>ਸ਼ੁੱਕਰਵਾਰ</item>
+        <item>ਸ਼ਨੀਵਾਰ</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ਐ</item>
+        <item>ਸੋ</item>
+        <item>ਮੰ</item>
+        <item>ਬੁ</item>
+        <item>ਵੀ</item>
+        <item>ਸ਼ੁ</item>
+        <item>ਸ਼</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>ਜਨਵਰੀ</item>
+        <item>ਫ਼ਰਵਰੀ</item>
+        <item>ਮਾਰਚ</item>
+        <item>ਅਪ੍ਰੈਲ</item>
+        <item>ਮਈ</item>
+        <item>ਜੂਨ</item>
+        <item>ਜੁਲਾਈ</item>
+        <item>ਅਗਸਤ</item>
+        <item>ਸਤੰਬਰ</item>
+        <item>ਅਕਤੂਬਰ</item>
+        <item>ਨਵੰਬਰ</item>
+        <item>ਦਸੰਬਰ</item>
+    </string-array>
+    <string name="settings_language">ਭਾਸ਼ਾ</string>
+    <string name="settings_language_device">ਡਿਵਾਈਸ ਦੀ ਭਾਸ਼ਾ</string>
+    <string name="settings_theme">ਥੀਮ</string>
+    <string name="theme_system">ਸਿਸਟਮ ਅਨੁਸਾਰ</string>
+    <string name="theme_light">ਕਲਾਸਿਕ</string>
+    <string name="theme_dark">ਡਾਰਕ</string>
+    <string name="theme_red">ਲਾਲ</string>
+    <string name="theme_green">ਹਰਾ</string>
+    <string name="theme_blue">ਨੀਲਾ</string>
+    <string name="settings_muhurat_icon">ਚੌਘੜੀਆ ਮਹੂਰਤ ਆਈਕਨ</string>
+    <string name="icon_traditional">ਰਵਾਇਤੀ</string>
+    <string name="icon_modern">ਆਧੁਨਿਕ</string>
+    <string name="settings_clock">ਘੜੀ ਦਾ ਫਾਰਮੈਟ</string>
+    <string name="clock_24">24 ਘੰਟੇ</string>
+    <string name="clock_12">12 ਘੰਟੇ</string>
+    <string name="settings_sunrise">ਸੂਰਜ ਚੜ੍ਹਨ ਦੀ ਪਰਿਭਾਸ਼ਾ</string>
+    <string name="sunrise_upper">ਖਗੋਲੀ</string>
+    <string name="sunrise_centre">ਹਿੰਦੂ</string>
+    <string name="settings_show_rahu">ਰਾਹੂ ਕਾਲ ਅਤੇ ਵੇਲਾ ਦਿਖਾਓ</string>
+    <string name="settings_show_rahu_on">ਹਾਂ</string>
+    <string name="settings_show_rahu_off">ਨਹੀਂ</string>
+    <string name="settings_city">ਸ਼ਹਿਰ</string>
+    <string name="settings_add_city">ਨਵਾਂ ਸ਼ਹਿਰ ਜੋੜੋ</string>
+    <string name="settings_add_city_sub">ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਸਮਾਂ ਖੇਤਰ ਦਰਜ ਕਰੋ</string>
+    <string name="settings_privacy_choices">ਪਰਦੇਦਾਰੀ ਵਿਕਲਪ</string>
+    <string name="settings_privacy_choices_sub">ਇਸ਼ਤਿਹਾਰ ਅਤੇ ਡਾਟਾ ਸਹਿਮਤੀ ਪ੍ਰਬੰਧਿਤ ਕਰੋ</string>
+    <string name="dialog_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="dialog_ok">ਠੀਕ ਹੈ</string>
+    <string name="search_hint">ਸ਼ਹਿਰ ਖੋਜੋ</string>
+    <string name="my_cities">ਮੇਰੇ ਸ਼ਹਿਰ</string>
+    <string name="all_cities">ਸਾਰੇ ਸ਼ਹਿਰ</string>
+    <string name="no_results">“%1$s” ਨਾਲ ਕੋਈ ਸ਼ਹਿਰ ਨਹੀਂ ਮਿਲਿਆ</string>
+    <string name="add_city_title">ਸ਼ਹਿਰ ਜੋੜੋ</string>
+    <string name="field_city_name">ਸ਼ਹਿਰ ਦਾ ਨਾਮ</string>
+    <string name="field_latitude">ਅਕਸ਼ਾਂਸ਼ (−90 ਤੋਂ 90)</string>
+    <string name="field_longitude">ਦੇਸ਼ਾਂਤਰ (−180 ਤੋਂ 180)</string>
+    <string name="field_timezone">ਸਮਾਂ ਖੇਤਰ (ਜਿਵੇਂ Asia/Kolkata)</string>
+    <string name="error_name">ਸ਼ਹਿਰ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ</string>
+    <string name="error_latitude">−90 ਅਤੇ 90 ਦੇ ਵਿਚਕਾਰ ਅਕਸ਼ਾਂਸ਼ ਦਰਜ ਕਰੋ</string>
+    <string name="error_longitude">−180 ਅਤੇ 180 ਦੇ ਵਿਚਕਾਰ ਦੇਸ਼ਾਂਤਰ ਦਰਜ ਕਰੋ</string>
+    <string name="error_timezone">ਸੁਝਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਵੈਧ ਸਮਾਂ ਖੇਤਰ ਚੁਣੋ</string>
+    <string name="action_add">ਜੋੜੋ</string>
+    <string name="picker_title">ਤਾਰੀਖ ਚੁਣੋ</string>
+    <string name="picker_today">ਅੱਜ</string>
+    <string name="u_what_title">ਚੌਘੜੀਆ ਕੀ ਹੈ?</string>
+    <string name="u_what_body">ਚੌਘੜੀਆ ਸਮੇਂ ਨੂੰ ਵੰਡਣ ਦੀ ਇੱਕ ਰਵਾਇਤੀ ਵੈਦਿਕ ਵਿਧੀ ਹੈ, ਜਿਸ ਨਾਲ ਕੋਈ ਵੀ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਸ਼ੁਭ ਮਹੂਰਤ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਸੂਰਜ ਚੜ੍ਹਨ ਤੋਂ ਡੁੱਬਣ ਤੱਕ ਦੇ ਦਿਨ ਨੂੰ ਅੱਠ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਅਤੇ ਡੁੱਬਣ ਤੋਂ ਅਗਲੇ ਚੜ੍ਹਨ ਤੱਕ ਦੀ ਰਾਤ ਨੂੰ ਵੀ ਅੱਠ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਹਰ ਹਿੱਸਾ ਲਗਭਗ ਚਾਰ ਘੜੀ (ਕਰੀਬ 90 ਮਿੰਟ) ਦਾ ਹੁੰਦਾ ਹੈ, ਇਸੇ ਲਈ ਇਸਦਾ ਨਾਮ ਪਿਆ: ਚੌ (ਚਾਰ) + ਘੜੀਆ (ਘੜੀ)। ਇਸਨੂੰ ਚਤੁਰਸ਼ਟਿਕਾ ਮਹੂਰਤ ਵੀ ਕਹਿੰਦੇ ਹਨ।</string>
+    <string name="u_calc_title">ਇਸਦੀ ਗਣਨਾ ਕਿਵੇਂ ਹੁੰਦੀ ਹੈ?</string>
+    <string name="u_calc_body">ਚੌਘੜੀਆ ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਦੇ ਅਸਲ ਸੂਰਜ ਚੜ੍ਹਨ ਅਤੇ ਡੁੱਬਣ ’ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਹਰ ਹਿੱਸੇ ਦੀ ਲੰਬਾਈ ਸ਼ਹਿਰ ਅਤੇ ਰੁੱਤ ਨਾਲ ਬਦਲਦੀ ਹੈ। ਇਹ ਐਪ ਚੁਣੇ ਗਏ ਸ਼ਹਿਰ ਦਾ ਸੂਰਜ ਚੜ੍ਹਨਾ ਅਤੇ ਡੁੱਬਣਾ ਕੱਢਦੀ ਹੈ, ਦਿਨ ਅਤੇ ਰਾਤ ਨੂੰ ਅੱਠ-ਅੱਠ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ ਅਤੇ ਵਾਰ ਅਨੁਸਾਰ ਹਰ ਹਿੱਸੇ ਨੂੰ ਉਸਦਾ ਚੌਘੜੀਆ ਦਿੰਦੀ ਹੈ।</string>
+    <string name="u_types_title">ਸੱਤ ਚੌਘੜੀਏ</string>
+    <string name="u_planet">ਸੁਆਮੀ ਗ੍ਰਹਿ: %1$s</string>
+    <string name="u_order_title">ਚੌਘੜੀਆਂ ਦਾ ਕ੍ਰਮ</string>
+    <string name="u_order_body">ਹਰ ਚੌਘੜੀਏ ਦਾ ਇੱਕ ਸੁਆਮੀ ਗ੍ਰਹਿ ਹੁੰਦਾ ਹੈ। ਦਿਨ ਦਾ ਪਹਿਲਾ ਅਤੇ ਆਖਰੀ ਚੌਘੜੀਆ ਵਾਰ ਦੇ ਸੁਆਮੀ ਦਾ ਹੁੰਦਾ ਹੈ – ਜਿਵੇਂ ਐਤਵਾਰ ਨੂੰ ਉਦਵੇਗ (ਸੂਰਜ) ਅਤੇ ਸੋਮਵਾਰ ਨੂੰ ਅੰਮ੍ਰਿਤ (ਚੰਦਰਮਾ)। ਬਾਕੀ ਹਿੱਸੇ ਗ੍ਰਹਿਆਂ ਦੇ ਇੱਕ ਨਿਸ਼ਚਿਤ ਚੱਕਰੀ ਕ੍ਰਮ ਵਿੱਚ ਆਉਂਦੇ ਹਨ, ਅਤੇ ਰਾਤ ਦਾ ਆਪਣਾ ਵੱਖਰਾ ਨਿਸ਼ਚਿਤ ਕ੍ਰਮ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="u_rahu_title">ਰਾਹੂ ਕਾਲ</string>
+    <string name="u_rahu_body">ਰਾਹੂ ਕਾਲ ਦਿਨ ਦਾ ਅੱਠਵਾਂ ਹਿੱਸਾ ਹੈ, ਜਿਸਨੂੰ ਨਵਾਂ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਅਸ਼ੁਭ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਸਦੀ ਥਾਂ ਵਾਰ ਅਨੁਸਾਰ ਬਦਲਦੀ ਹੈ (ਹੇਠਾਂ ਦਿੱਤੀ ਸਾਰਣੀ ਵੇਖੋ)। ਜਦੋਂ ਕੋਈ ਸ਼ੁਭ ਚੌਘੜੀਆ ਰਾਹੂ ਕਾਲ ਵਿੱਚ ਆਉਂਦਾ ਹੈ, ਤਾਂ ਬਹੁਤ ਸਾਰੇ ਲੋਕ, ਖ਼ਾਸ ਕਰਕੇ ਦੱਖਣੀ ਭਾਰਤ ਵਿੱਚ, ਉਸਨੂੰ ਟਾਲਣਾ ਪਸੰਦ ਕਰਦੇ ਹਨ।</string>
+    <string name="u_vela_title">ਵਾਰ ਵੇਲਾ, ਕਾਲ ਵੇਲਾ ਅਤੇ ਕਾਲ ਰਾਤਰੀ</string>
+    <string name="u_vela_body">ਵਾਰ ਵੇਲਾ ਅਤੇ ਕਾਲ ਵੇਲਾ ਦਿਨ ਦੇ ਹਿੱਸੇ ਹਨ ਅਤੇ ਕਾਲ ਰਾਤਰੀ ਰਾਤ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਸ਼ੁਭ (ਮੰਗਲ) ਕੰਮਾਂ ਲਈ ਪ੍ਰਤੀਕੂਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਨਾਲ ਮਿਲਣ ’ਤੇ ਚੰਗਾ ਚੌਘੜੀਆ ਵੀ ਅਕਸਰ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਸੈਟਿੰਗਾਂ ਵਿੱਚ “ਰਾਹੂ ਕਾਲ ਅਤੇ ਵੇਲਾ ਦਿਖਾਓ” ਚਾਲੂ ਹੋਣ ’ਤੇ ਐਪ ਇਨ੍ਹਾਂ ਨੂੰ ਸਮਿਆਂ ਦੀ ਸੂਚੀ ਵਿੱਚ ਨਿਸ਼ਾਨਬੱਧ ਕਰਦੀ ਹੈ।</string>
+    <string name="u_table_title">ਵਾਰ ਅਨੁਸਾਰ ਹਵਾਲਾ (ਦਿਨ ਜਾਂ ਰਾਤ ਦਾ ਹਿੱਸਾ, 1–8)</string>
+    <string name="u_table_weekday">ਵਾਰ</string>
+    <string name="u_choose_title">ਚੰਗਾ ਸਮਾਂ ਕਿਵੇਂ ਚੁਣੀਏ</string>
+    <string name="u_choose_body">ਮਹੱਤਵਪੂਰਨ ਸ਼ੁਰੂਆਤ ਲਈ ਅੰਮ੍ਰਿਤ, ਸ਼ੁਭ ਅਤੇ ਲਾਭ ਨੂੰ, ਅਤੇ ਸਫ਼ਰ ਲਈ ਚਰ ਨੂੰ ਤਰਜੀਹ ਦਿਓ। ਸ਼ੁਭ ਕੰਮਾਂ ਲਈ ਉਦਵੇਗ, ਕਾਲ ਅਤੇ ਰੋਗ ਤੋਂ ਬਚੋ, ਅਤੇ ਰਾਹੂ ਕਾਲ, ਵਾਰ ਵੇਲਾ, ਕਾਲ ਵੇਲਾ ਜਾਂ ਕਾਲ ਰਾਤਰੀ ਵਾਲੇ ਹਿੱਸੇ ਵੀ ਛੱਡ ਦਿਓ। ਵਿਆਹ ਵਰਗੇ ਵੱਡੇ ਸਮਾਗਮਾਂ ਲਈ ਕਿਸੇ ਯੋਗ ਜੋਤਸ਼ੀ ਦੀ ਸਲਾਹ ਲਓ, ਜੋ ਤਿਥੀ, ਨਛੱਤਰ ਅਤੇ ਹੋਰ ਗੱਲਾਂ ’ਤੇ ਵੀ ਵਿਚਾਰ ਕਰੇਗਾ।</string>
+    <string name="u_app_title">ਇਸ ਐਪ ਨੂੰ ਕਿਵੇਂ ਪੜ੍ਹੀਏ</string>
+    <string name="u_app_body">ਹਰੇ ਹਿੱਸੇ ਸ਼ੁਭ ਹਨ, ਸਲੇਟੀ ਸਧਾਰਨ ਅਤੇ ਲਾਲ ਅਸ਼ੁਭ। “ਹੁਣ” ਲਿਖੀ ਉਭਾਰੀ ਕਤਾਰ ਚੱਲ ਰਿਹਾ ਚੌਘੜੀਆ ਹੈ, ਅਤੇ ਉੱਪਰਲਾ ਬੈਨਰ ਉਸਦੇ ਖ਼ਤਮ ਹੋਣ ਤੱਕ ਉਲਟੀ ਗਿਣਤੀ ਦਿਖਾਉਂਦਾ ਹੈ। ਹੋਰ ਦਿਨ ਵੇਖਣ ਲਈ ਤੀਰ ਜਾਂ ਵਾਰ ਟੈਬ, ਕੋਈ ਵੀ ਤਾਰੀਖ ਚੁਣਨ ਲਈ ਕੈਲੰਡਰ ਆਈਕਨ ਅਤੇ ਟਿਕਾਣਾ ਬਦਲਣ ਲਈ ਸ਼ਹਿਰ ਪੱਟੀ ਵਰਤੋ।</string>
+    <string name="u_disclaimer_title">ਕਿਰਪਾ ਕਰਕੇ ਧਿਆਨ ਦਿਓ</string>
+    <string name="u_disclaimer_body">ਚੌਘੜੀਆ ਰਵਾਇਤੀ ਵਿਸ਼ਵਾਸ ਦਾ ਹਿੱਸਾ ਹੈ। ਸਮਿਆਂ ਦੀ ਗਣਨਾ ਖਗੋਲੀ ਢੰਗ ਨਾਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਆਮ ਤੌਰ ’ਤੇ ਲਗਭਗ ਇੱਕ ਮਿੰਟ ਤੱਕ ਸਹੀ ਹੁੰਦੀ ਹੈ, ਪਰ ਇਹ ਸਿਰਫ਼ ਆਮ ਮਾਰਗਦਰਸ਼ਨ ਲਈ ਹੈ।</string>
+    <string name="about_version">ਵਰਜਨ %1$s (%2$s)</string>
+    <string name="about_developer">%1$s ਵੱਲੋਂ ਵਿਕਸਿਤ</string>
+    <string name="about_app_title">ਇਸ ਐਪ ਬਾਰੇ</string>
+    <string name="about_app_body">ਚੌਘੜੀਆ ਕਿਸੇ ਵੀ ਸ਼ਹਿਰ ਦੇ ਸਥਾਨਕ ਸੂਰਜ ਚੜ੍ਹਨ ਅਤੇ ਡੁੱਬਣ ਦੇ ਅਧਾਰ ’ਤੇ ਦਿਨ ਅਤੇ ਰਾਤ ਦੇ ਸ਼ੁਭ ਅਤੇ ਅਸ਼ੁਭ ਸਮੇਂ ਦਿਖਾਉਂਦੀ ਹੈ। ਇਹ ਰਾਹੂ ਕਾਲ, ਵਾਰ ਵੇਲਾ, ਕਾਲ ਵੇਲਾ ਅਤੇ ਕਾਲ ਰਾਤਰੀ ਨੂੰ ਵੀ ਨਿਸ਼ਾਨਬੱਧ ਕਰਦੀ ਹੈ ਅਤੇ ਚੱਲ ਰਹੇ ਚੌਘੜੀਏ ਦੀ ਲਾਈਵ ਉਲਟੀ ਗਿਣਤੀ ਦਿਖਾਉਂਦੀ ਹੈ।</string>
+    <string name="about_features_title">ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ</string>
+    <string-array name="about_features">
+        <item>ਕਿਸੇ ਵੀ ਤਾਰੀਖ ਦਾ ਦਿਨ ਅਤੇ ਰਾਤ ਦਾ ਚੌਘੜੀਆ</item>
+        <item>ਲਾਈਵ ਉਲਟੀ ਗਿਣਤੀ ਨਾਲ ਚੱਲ ਰਿਹਾ ਚੌਘੜੀਆ</item>
+        <item>ਰਾਹੂ ਕਾਲ, ਵਾਰ ਵੇਲਾ, ਕਾਲ ਵੇਲਾ ਅਤੇ ਕਾਲ ਰਾਤਰੀ ਦੇ ਨਿਸ਼ਾਨ</item>
+        <item>ਭਾਰਤ ਅਤੇ ਦੁਨੀਆ ਦੇ ਸ਼ਹਿਰ, ਨਾਲ ਹੀ ਤੁਹਾਡੇ ਆਪਣੇ ਟਿਕਾਣੇ</item>
+        <item>ਅੰਗਰੇਜ਼ੀ ਅਤੇ 22 ਭਾਰਤੀ ਭਾਸ਼ਾਵਾਂ</item>
+        <item>12 ਜਾਂ 24 ਘੰਟੇ ਦੀ ਘੜੀ, ਲਾਈਟ ਅਤੇ ਡਾਰਕ ਥੀਮ</item>
+        <item>ਪੂਰੀ ਤਰ੍ਹਾਂ ਆਫ਼ਲਾਈਨ ਕੰਮ ਕਰਦੀ ਹੈ</item>
+    </string-array>
+    <string name="about_calc_title">ਸਮਿਆਂ ਦੀ ਗਣਨਾ ਕਿਵੇਂ ਹੁੰਦੀ ਹੈ</string>
+    <string name="about_calc_body">ਸੂਰਜ ਚੜ੍ਹਨ ਅਤੇ ਡੁੱਬਣ ਦੀ ਗਣਨਾ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ’ਤੇ ਹੀ ਮਿਆਰੀ ਖਗੋਲੀ ਸਮੀਕਰਨਾਂ (NOAA ਸੂਰਜੀ ਸਥਿਤੀ ਐਲਗੋਰਿਦਮ) ਨਾਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਜਿਸ ਵਿੱਚ ਸ਼ਹਿਰ ਦਾ ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਸਮਾਂ ਖੇਤਰ, ਡੇਲਾਈਟ ਸੇਵਿੰਗ ਸਮੇਤ, ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤੁਸੀਂ ਚੁਣ ਸਕਦੇ ਹੋ ਕਿ ਸੂਰਜ ਚੜ੍ਹਨਾ ਉਦੋਂ ਮੰਨਿਆ ਜਾਵੇ ਜਦੋਂ ਸੂਰਜ ਦਾ ਉੱਪਰਲਾ ਕਿਨਾਰਾ ਜਾਂ ਕੇਂਦਰ ਦਿਸਹੱਦੇ ’ਤੇ ਪਹੁੰਚੇ।</string>
+    <string name="about_privacy_title">ਪਰਦੇਦਾਰੀ</string>
+    <string name="about_privacy_body">ਚੌਘੜੀਆ ਲਈ ਕਿਸੇ ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ। ਐਪ ਨੂੰ ਮੁਫ਼ਤ ਰੱਖਣ ਲਈ ਇਸ ਵਿੱਚ Google AdMob ਦੇ ਇਸ਼ਤਿਹਾਰ ਦਿਖਾਏ ਜਾਂਦੇ ਹਨ ਅਤੇ ਵਰਤੋਂ, ਕ੍ਰੈਸ਼, ਇਸ਼ਤਿਹਾਰਾਂ ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਅਤੇ ਲੋਕ ਐਪ ਤੱਕ ਕਿਵੇਂ ਪਹੁੰਚਦੇ ਹਨ ਇਹ ਮਾਪਣ ਲਈ Google Firebase ਅਤੇ AppsFlyer ਵਰਤੇ ਜਾਂਦੇ ਹਨ। ਇਹ ਸੇਵਾਵਾਂ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਦੀ ਇਸ਼ਤਿਹਾਰ ID, ਤੁਹਾਡੇ IP ਪਤੇ ਤੋਂ ਅੰਦਾਜ਼ਨ ਟਿਕਾਣਾ ਅਤੇ ਵਰਤੋਂ ਡਾਟਾ ਪ੍ਰੋਸੈਸ ਕਰ ਸਕਦੀਆਂ ਹਨ। ਤੁਹਾਡੇ ਸ਼ਹਿਰ ਅਤੇ ਸੈਟਿੰਗਾਂ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ’ਤੇ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ। ਜਿੱਥੇ ਕਾਨੂੰਨ ਅਨੁਸਾਰ ਲੋੜ ਹੋਵੇ, ਤੁਸੀਂ ਸੈਟਿੰਗਾਂ → ਪਰਦੇਦਾਰੀ ਵਿਕਲਪ ਵਿੱਚ ਆਪਣੀਆਂ ਚੋਣਾਂ ਬਦਲ ਸਕਦੇ ਹੋ।</string>
+    <string name="about_disclaimer_title">ਬੇਦਾਅਵਾ</string>
+    <string name="about_disclaimer_body">ਚੌਘੜੀਆ ਦੇ ਸਮੇਂ ਰਵਾਇਤੀ ਵਿਸ਼ਵਾਸਾਂ ’ਤੇ ਅਧਾਰਿਤ ਹਨ ਅਤੇ ਸਿਰਫ਼ ਆਮ ਜਾਣਕਾਰੀ ਲਈ ਦਿੱਤੇ ਗਏ ਹਨ। ਮਹੱਤਵਪੂਰਨ ਫ਼ੈਸਲੇ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਸੂਝ ਵਰਤੋ ਜਾਂ ਕਿਸੇ ਮਾਹਿਰ ਦੀ ਸਲਾਹ ਲਓ।</string>
+    <string name="about_contact_title">ਸੰਪਰਕ ਅਤੇ ਸਹਾਇਤਾ</string>
+    <string name="about_email">ਸਾਨੂੰ ਈਮੇਲ ਕਰੋ</string>
+    <string name="about_rate">Google Play ’ਤੇ ਰੇਟਿੰਗ ਦਿਓ</string>
+    <string name="about_share">ਦੋਸਤਾਂ ਨਾਲ ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="about_more_apps">%1$s ਦੀਆਂ ਹੋਰ ਐਪਾਂ</string>
+    <string name="about_licenses_title">ਓਪਨ-ਸੋਰਸ ਸਾਫ਼ਟਵੇਅਰ</string>
+    <string name="about_licenses_body">Google ਦੇ Jetpack Compose, AndroidX ਅਤੇ Material Design ਆਈਕਨਾਂ ਨਾਲ ਬਣੀ, ਜੋ Apache License 2.0 ਅਧੀਨ ਲਾਇਸੰਸਸ਼ੁਦਾ ਹਨ।</string>
+    <string name="about_copyright">© %1$s %2$s. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</string>
+    <string name="places_section">ਭਾਰਤ ਦੇ ਸਥਾਨ</string>
+    <string name="places_more">%2$s ਵਿੱਚੋਂ %1$s ਸਥਾਨ ਦਿਖਾਏ ਜਾ ਰਹੇ ਹਨ। ਹੋਰ ਅੱਖਰ ਲਿਖੋ ਜਾਂ ਰਾਜ ਜਾਂ ਜ਼ਿਲ੍ਹਾ ਜੋੜੋ, ਜਿਵੇਂ “Rampur Bareilly”।</string>
+    <string name="places_loading">ਭਾਰਤ ਦੇ ਸਥਾਨ ਖੋਜੇ ਜਾ ਰਹੇ ਹਨ…</string>
+    <string name="add_city_nearest">ਨੇੜਲਾ ਸਥਾਨ: %1$s (%2$s ਕਿ.ਮੀ.)</string>
+    <string name="add_city_tz_auto">ਸਮਾਂ ਖੇਤਰ ਆਪਣੇ-ਆਪ ਪਛਾਣਿਆ ਗਿਆ: %1$s</string>
+    <string name="add_city_tz_mismatch">ਇਹ ਸਮਾਂ ਖੇਤਰ ਇਨ੍ਹਾਂ ਨਿਰਦੇਸ਼ਾਂਕਾਂ ਦੇ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮੇਂ ਤੋਂ %1$s ਘੰਟੇ ਵੱਖਰਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਸਮਾਂ ਖੇਤਰ ਜਾਂਚੋ।</string>
+    <string name="add_city_outside_india">ਇਹ ਨਿਰਦੇਸ਼ਾਂਕ ਭਾਰਤ ਤੋਂ ਬਾਹਰ ਹਨ, ਪਰ ਸਮਾਂ ਖੇਤਰ ਭਾਰਤੀ ਮਿਆਰੀ ਸਮਾਂ ਹੈ।</string>
+    <string name="error_zero_coordinates">ਅਕਸ਼ਾਂਸ਼ 0, ਦੇਸ਼ਾਂਤਰ 0 ਸਮੁੰਦਰ ਵਿੱਚ ਹੈ। ਸਹੀ ਨਿਰਦੇਸ਼ਾਂਕ ਦਰਜ ਕਰੋ।</string>
+    <string name="about_data_title">ਸਥਾਨ ਡਾਟਾ</string>
+    <string name="about_data_body">ਭਾਰਤ ਦੇ ਸਥਾਨਾਂ ਦੇ ਨਾਮ, ਜ਼ਿਲ੍ਹੇ, ਰਾਜ ਅਤੇ ਨਿਰਦੇਸ਼ਾਂਕ GeoNames (www.geonames.org) ਤੋਂ ਹਨ, ਜੋ Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) ਅਧੀਨ ਲਾਇਸੰਸਸ਼ੁਦਾ ਹਨ। ਡਾਟੇ ਨੂੰ ਆਫ਼ਲਾਈਨ ਵਰਤੋਂ ਲਈ ਛਾਂਟਿਆ ਅਤੇ ਬਦਲਿਆ ਗਿਆ ਹੈ। GeoNames ਇਸਨੂੰ ਬਿਨਾਂ ਕਿਸੇ ਵਾਰੰਟੀ ਦੇ “ਜਿਵੇਂ ਹੈ” ਦਿੰਦਾ ਹੈ।</string>
+    <string name="title_gps_location">GPS ਟਿਕਾਣਾ</string>
+    <string name="choose_from_title">ਇੱਥੋਂ ਚੁਣੋ</string>
+    <string name="choose_manually">ਹੱਥੀਂ (ਸਿਫ਼ਾਰਸ਼ੀ)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">ਸ਼ਹਿਰ</string>
+    <string name="gps_field_state">ਰਾਜ</string>
+    <string name="gps_field_country">ਦੇਸ਼</string>
+    <string name="gps_field_latitude">ਅਕਸ਼ਾਂਸ਼</string>
+    <string name="gps_field_longitude">ਦੇਸ਼ਾਂਤਰ</string>
+    <string name="gps_field_timezone">ਸਮਾਂ ਖੇਤਰ (Olson)</string>
+    <string name="gps_field_elevation">ਉਚਾਈ</string>
+    <string name="gps_field_offset">ਸਮਾਂ ਖੇਤਰ ਫ਼ਰਕ</string>
+    <string name="action_save">ਸੰਭਾਲੋ</string>
+    <string name="gps_fetching">GPS ਟਿਕਾਣਾ ਲਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="gps_permission_required">GPS ਰਾਹੀਂ ਤੁਹਾਡੇ ਨਿਰਦੇਸ਼ਾਂਕ ਲੱਭਣ ਲਈ ਟਿਕਾਣੇ ਦੀ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ।</string>
+    <string name="gps_location_disabled">ਡਿਵਾਈਸ ਦਾ ਟਿਕਾਣਾ (GPS) ਬੰਦ ਹੈ। ਇਸਨੂੰ ਚਾਲੂ ਕਰੋ ਜਾਂ ਹੇਠਾਂ ਵੇਰਵੇ ਦਰਜ ਕਰੋ।</string>
+    <string name="gps_unavailable">GPS ਟਿਕਾਣਾ ਨਹੀਂ ਲੱਭਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਾਂ ਹੇਠਾਂ ਵੇਰਵੇ ਦਰਜ ਕਰੋ।</string>
+    <string name="gps_enable_location">GPS ਚਾਲੂ ਕਰੋ</string>
+    <string name="gps_retry">GPS ਦੁਬਾਰਾ ਅਜ਼ਮਾਓ</string>
+    <string name="gps_grant_permission">GPS ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="gps_error_city">ਸ਼ਹਿਰ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ</string>
+    <string name="gps_error_coords">ਸਹੀ ਅਤੇ ਸਿਫ਼ਰ ਤੋਂ ਵੱਖ ਨਿਰਦੇਸ਼ਾਂਕ ਦਰਜ ਕਰੋ</string>
+    <string name="global_cities_section">ਵਿਸ਼ਵ ਖੋਜ</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="onb_continue">ਅੱਗੇ ਵਧੋ</string>
+    <string name="onb_finish">ਚੋਘੜੀਆ ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="onb_welcome_sample_title">ਰੋਜ਼ਾਨਾ ਮਹੂਰਤ ਅਤੇ ਸਮੇਂ</string>
+    <string name="onb_feat_timings_title">ਸਟੀਕ ਸੂਰਜੀ ਸਮਾਂ ਅਤੇ ਲਾਈਵ ਟਾਈਮਰ</string>
+    <string name="onb_feat_timings_desc">ਔਫਲਾਈਨ NOAA ਸੂਰਜ ਚੜ੍ਹਨ-ਡੁੱਬਣ, ਦਿਨ-ਰਾਤ ਚੋਘੜੀਆ, ਰਾਹੂ ਕਾਲ ਅਤੇ ਵੇਲਾ।</string>
+    <string name="onb_feat_lang_title">23 ਭਾਸ਼ਾਵਾਂ, ਤੁਰੰਤ ਬਦਲਾਅ</string>
+    <string name="onb_feat_lang_desc">ਅੰਗਰੇਜ਼ੀ ਅਤੇ 22 ਭਾਰਤੀ ਭਾਸ਼ਾਵਾਂ ਬਿਨਾਂ ਦੇਰੀ ਤੁਰੰਤ ਬਦਲੋ।</string>
+    <string name="onb_feat_city_title">ਭਾਰਤ ਦੇ ਔਫਲਾਈਨ ਸ਼ਹਿਰ ਅਤੇ GPS</string>
+    <string name="onb_feat_city_desc">5,00,000+ ਭਾਰਤੀ ਸ਼ਹਿਰ ਤੇ ਪਿੰਡ ਔਫਲਾਈਨ ਅਤੇ ਸਮਾਰਟ GPS ਖੋਜ।</string>
+    <string name="onb_lang_title">ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ</string>
+    <string name="onb_lang_subtitle">ਆਪਣੀ ਪਸੰਦੀਦਾ ਭਾਸ਼ਾ ਚੁਣੋ। ਬਦਲਾਅ ਤੁਰੰਤ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="onb_lang_search_hint">ਭਾਸ਼ਾ ਖੋਜੋ…</string>
+    <string name="onb_lang_no_results">“%1$s” ਨਾਲ ਕੋਈ ਭਾਸ਼ਾ ਨਹੀਂ ਮਿਲੀ</string>
+    <string name="onb_city_title">ਆਪਣਾ ਸ਼ਹਿਰ ਚੁਣੋ</string>
+    <string name="onb_city_subtitle">ਸ਼ਹਿਰ ਆਪਣੇ-ਆਪ ਲੱਭਣ ਲਈ ਲੋਕੇਸ਼ਨ ਇਜਾਜ਼ਤ ਦਿਓ, ਜਾਂ ਮੁੰਬਈ ਲਈ ਨਾਂਹ ਕਰੋ।</string>
+    <string name="onb_city_detecting">ਮੋਬਾਈਲ ਲੋਕੇਸ਼ਨ ਤੋਂ ਸ਼ਹਿਰ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="onb_city_detected_badge">ਮੋਬਾਈਲ ਲੋਕੇਸ਼ਨ ਤੋਂ ਲੱਭਿਆ ਗਿਆ</string>
+    <string name="onb_city_default_badge">ਡਿਫਾਲਟ ਸ਼ਹਿਰ ਚੁਣਿਆ ਗਿਆ</string>
+    <string name="onb_city_manual_badge">ਚੁਣਿਆ ਸ਼ਹਿਰ</string>
+    <string name="onb_city_denied_note">ਲੋਕੇਸ਼ਨ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੱਤੀ ਗਈ — ਮੁੰਬਈ, ਭਾਰਤ ਆਪਣੇ-ਆਪ ਚੁਣਿਆ ਗਿਆ ਹੈ।</string>
+    <string name="onb_city_gps_off_note">ਮੋਬਾਈਲ GPS ਬੰਦ ਜਾਂ ਉਪਲਬਧ ਨਹੀਂ — ਮੁੰਬਈ, ਭਾਰਤ ਡਿਫਾਲਟ ਵਜੋਂ ਚੁਣਿਆ ਗਿਆ ਹੈ।</string>
+    <string name="onb_city_allow_btn">ਲੋਕੇਸ਼ਨ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="onb_city_manual_toggle">ਸ਼ਹਿਰ ਖੁਦ ਚੁਣੋ</string>
+    <string name="onb_city_hide_manual">ਖੋਜ ਲੁਕਾਓ</string>
+</resources>

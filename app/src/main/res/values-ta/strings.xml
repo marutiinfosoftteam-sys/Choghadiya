@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tamil -->
+<resources>
+    <string name="app_name">சௌகடியா</string>
+    <string name="app_tagline">ஒவ்வொரு நாளுக்குமான நல்ல நேரங்கள்</string>
+    <string name="title_settings">அமைப்புகள்</string>
+    <string name="title_city_search">நகரத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="title_understand">சௌகடியாவைப் புரிந்துகொள்ளுங்கள்</string>
+    <string name="title_about">செயலியைப் பற்றி</string>
+    <string name="drawer_home">இன்றைய சௌகடியா</string>
+    <string name="drawer_like">சௌகடியாவை விரும்புங்கள்</string>
+    <string name="drawer_share">சௌகடியாவைப் பகிருங்கள்</string>
+    <string name="drawer_rate">சௌகடியாவை மதிப்பிடுங்கள்</string>
+    <string name="drawer_feedback">கருத்தை அனுப்புங்கள்</string>
+    <string name="drawer_more_apps">மேலும் செயலிகள்</string>
+    <string name="drawer_version">பதிப்பு %1$s</string>
+    <string name="menu_settings">அமைப்புகள்</string>
+    <string name="menu_today">இன்றைக்குச் செல்</string>
+    <string name="menu_choose_date">தேதியைத் தேர்ந்தெடு</string>
+    <string name="menu_change_city">நகரத்தை மாற்று</string>
+    <string name="menu_understand">சௌகடியாவைப் புரிந்துகொள்ளுங்கள்</string>
+    <string name="menu_share">செயலியைப் பகிர்</string>
+    <string name="menu_exit">வெளியேறு</string>
+    <string name="cd_open_menu">வழிசெலுத்தல் மெனுவைத் திற</string>
+    <string name="cd_back">பின்செல்</string>
+    <string name="cd_more">மேலும் விருப்பங்கள்</string>
+    <string name="cd_choose_date">தேதியைத் தேர்ந்தெடு</string>
+    <string name="cd_previous_day">முந்தைய நாள்</string>
+    <string name="cd_next_day">அடுத்த நாள்</string>
+    <string name="cd_clear">அழி</string>
+    <string name="cd_selected">தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="cd_delete_city">%1$s ஐ நீக்கு</string>
+    <string name="cd_scroll_list">மேலே அல்லது கீழே உருட்டு</string>
+    <string name="cd_app_logo">சௌகடியா சின்னம்</string>
+    <string name="like_title">சௌகடியா பிடித்திருக்கிறதா?</string>
+    <string name="like_message">செயலியைப் பயன்படுத்தியதற்கு நன்றி! ஒரு மதிப்பீடு அல்லது பகிர்வு மேலும் பலர் இதைக் கண்டறிய உதவும்.</string>
+    <string name="like_rate">இப்போது மதிப்பிடு</string>
+    <string name="like_share">பகிர்</string>
+    <string name="like_later">இப்போது வேண்டாம்</string>
+    <string name="share_message">%1$s – உங்கள் நகரத்திற்கான தினசரி சௌகடியா, ராகு காலம் மற்றும் வேளை நேரங்கள். பதிவிறக்கம்: %2$s</string>
+    <string name="share_chooser_title">இதன் வழியாகப் பகிர்</string>
+    <string name="feedback_subject">%1$s கருத்து (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nசாதனம்: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">இந்தச் செயலை முடிக்க எந்தச் செயலியும் இல்லை</string>
+    <string name="day_choghadiya">பகல் சௌகடியா</string>
+    <string name="night_choghadiya">இரவு சௌகடியா</string>
+    <string name="sunrise_at">சூரிய உதயம் %1$s</string>
+    <string name="sunset_at">சூரிய அஸ்தமனம் %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">இப்போது</string>
+    <string name="rahu_kaal">ராகு காலம்</string>
+    <string name="vela_vaar">வார வேளை</string>
+    <string name="vela_kaal">கால வேளை</string>
+    <string name="vela_kaal_ratri">கால ராத்திரி</string>
+    <string name="polar_message">இந்தத் தேதியில் %1$s இல் சூரியன் உதிப்பதோ மறைவதோ இல்லை, எனவே சௌகடியாவைக் கணக்கிட முடியாது.</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">குறிப்புகள்</string>
+    <string name="note_timezone">அனைத்து நேரங்களும் %1$s (%2$s) இன் உள்ளூர் நேரம்; பொருந்தும் இடங்களில் பகலொளி சேமிப்புக்கு ஏற்ப சரிசெய்யப்பட்டவை.</string>
+    <string name="note_sunrise">சௌகடியா நாள் சூரிய உதயத்தில் தொடங்கி, நள்ளிரவைத் தாண்டி அடுத்த சூரிய உதயம் வரை தொடர்கிறது.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">மிகச் சிறந்தது</string>
+    <string name="quality_good">நல்லது</string>
+    <string name="quality_gain">லாபம்</string>
+    <string name="quality_neutral">நடுநிலை</string>
+    <string name="quality_bad">கெட்டது</string>
+    <string name="quality_loss">நஷ்டம்</string>
+    <string name="quality_evil">தீயது</string>
+    <string name="chog_amrit">அம்ருத்</string>
+    <string name="chog_shubh">சுப்</string>
+    <string name="chog_labh">லாப்</string>
+    <string name="chog_char">சர்</string>
+    <string name="chog_udveg">உத்வேக்</string>
+    <string name="chog_kaal">கால்</string>
+    <string name="chog_rog">ரோக்</string>
+    <string name="planet_sun">சூரியன்</string>
+    <string name="planet_moon">சந்திரன்</string>
+    <string name="planet_mars">செவ்வாய்</string>
+    <string name="planet_mercury">புதன்</string>
+    <string name="planet_jupiter">குரு (வியாழன்)</string>
+    <string name="planet_venus">சுக்கிரன்</string>
+    <string name="planet_saturn">சனி</string>
+    <string name="meaning_amrit">மிகச் சிறந்த நேரம், எல்லா வகையான சுப காரியங்களுக்கும் ஏற்றது.</string>
+    <string name="meaning_shubh">விழாக்கள், திருமணம் மற்றும் சமயச் சடங்குகளுக்கு நல்லது.</string>
+    <string name="meaning_labh">வணிகம், கல்வி அல்லது புதிய திறன் கற்கத் தொடங்க நல்லது.</string>
+    <string name="meaning_char">பயணம் மற்றும் நகர்வு சார்ந்த வேலைகளுக்கு ஏற்றது.</string>
+    <string name="meaning_udveg">பொதுவாக சுப காரியங்களுக்குத் தவிர்க்கப்படுகிறது; அரசு தொடர்பான வேலைகளுக்கு ஏற்றதாகக் கருதப்படுகிறது.</string>
+    <string name="meaning_kaal">சுப காரியங்களுக்குத் தவிர்க்கப்படுகிறது; மரபுப்படி செல்வம் சேர்க்கும் வேலைகளுடன் தொடர்புடையது.</string>
+    <string name="meaning_rog">சுப காரியங்களுக்குத் தவிர்க்கப்படுகிறது; மரபுப்படி தகராறுகளைத் தீர்ப்பது மற்றும் போட்டியுடன் தொடர்புடையது.</string>
+    <string-array name="weekdays_short">
+        <item>ஞா</item>
+        <item>தி</item>
+        <item>செ</item>
+        <item>பு</item>
+        <item>வி</item>
+        <item>வெ</item>
+        <item>ச</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ஞாயிறு</item>
+        <item>திங்கள்</item>
+        <item>செவ்வாய்</item>
+        <item>புதன்</item>
+        <item>வியாழன்</item>
+        <item>வெள்ளி</item>
+        <item>சனி</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ஞா</item>
+        <item>தி</item>
+        <item>செ</item>
+        <item>பு</item>
+        <item>வி</item>
+        <item>வெ</item>
+        <item>ச</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>ஜனவரி</item>
+        <item>பிப்ரவரி</item>
+        <item>மார்ச்</item>
+        <item>ஏப்ரல்</item>
+        <item>மே</item>
+        <item>ஜூன்</item>
+        <item>ஜூலை</item>
+        <item>ஆகஸ்ட்</item>
+        <item>செப்டம்பர்</item>
+        <item>அக்டோபர்</item>
+        <item>நவம்பர்</item>
+        <item>டிசம்பர்</item>
+    </string-array>
+    <string name="settings_language">மொழி</string>
+    <string name="settings_language_device">சாதன மொழி</string>
+    <string name="settings_theme">தீம்</string>
+    <string name="theme_system">சிஸ்டத்தைப் பின்பற்று</string>
+    <string name="theme_light">கிளாசிக்</string>
+    <string name="theme_dark">இருண்ட</string>
+    <string name="theme_red">சிவப்பு</string>
+    <string name="theme_green">பச்சை</string>
+    <string name="theme_blue">நீலம்</string>
+    <string name="settings_muhurat_icon">சௌகடியா முகூர்த்த ஐகான்</string>
+    <string name="icon_traditional">பாரம்பரியம்</string>
+    <string name="icon_modern">நவீனம்</string>
+    <string name="settings_clock">கடிகார வடிவம்</string>
+    <string name="clock_24">24 மணிநேரம்</string>
+    <string name="clock_12">12 மணிநேரம்</string>
+    <string name="settings_sunrise">சூரிய உதய வரையறை</string>
+    <string name="sunrise_upper">வானியல்</string>
+    <string name="sunrise_centre">இந்து</string>
+    <string name="settings_show_rahu">ராகு காலம் மற்றும் வேளையைக் காட்டு</string>
+    <string name="settings_show_rahu_on">ஆம்</string>
+    <string name="settings_show_rahu_off">இல்லை</string>
+    <string name="settings_city">நகரம்</string>
+    <string name="settings_add_city">புதிய நகரத்தைச் சேர்</string>
+    <string name="settings_add_city_sub">அட்சரேகை, தீர்க்கரேகை மற்றும் நேர மண்டலத்தை உள்ளிடவும்</string>
+    <string name="settings_privacy_choices">தனியுரிமைத் தேர்வுகள்</string>
+    <string name="settings_privacy_choices_sub">விளம்பர மற்றும் தரவு ஒப்புதலை நிர்வகிக்கவும்</string>
+    <string name="dialog_cancel">ரத்துசெய்</string>
+    <string name="dialog_ok">சரி</string>
+    <string name="search_hint">நகரத்தைத் தேடு</string>
+    <string name="my_cities">எனது நகரங்கள்</string>
+    <string name="all_cities">அனைத்து நகரங்கள்</string>
+    <string name="no_results">“%1$s” உடன் பொருந்தும் நகரம் இல்லை</string>
+    <string name="add_city_title">நகரத்தைச் சேர்</string>
+    <string name="field_city_name">நகரத்தின் பெயர்</string>
+    <string name="field_latitude">அட்சரேகை (−90 முதல் 90)</string>
+    <string name="field_longitude">தீர்க்கரேகை (−180 முதல் 180)</string>
+    <string name="field_timezone">நேர மண்டலம் (எ.கா. Asia/Kolkata)</string>
+    <string name="error_name">நகரத்தின் பெயரை உள்ளிடவும்</string>
+    <string name="error_latitude">−90 முதல் 90 வரையிலான அட்சரேகையை உள்ளிடவும்</string>
+    <string name="error_longitude">−180 முதல் 180 வரையிலான தீர்க்கரேகையை உள்ளிடவும்</string>
+    <string name="error_timezone">பரிந்துரைகளிலிருந்து சரியான நேர மண்டலத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="action_add">சேர்</string>
+    <string name="picker_title">தேதியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="picker_today">இன்று</string>
+    <string name="u_what_title">சௌகடியா என்றால் என்ன?</string>
+    <string name="u_what_body">சௌகடியா என்பது எந்தவொரு காரியத்தையும் தொடங்குவதற்கான சுப முகூர்த்தத்தை அறிய நேரத்தைப் பிரிக்கும் ஒரு பாரம்பரிய வேத முறை. சூரிய உதயம் முதல் அஸ்தமனம் வரையிலான பகல் எட்டு சம பாகங்களாகவும், அஸ்தமனம் முதல் அடுத்த உதயம் வரையிலான இரவு மேலும் எட்டு பாகங்களாகவும் பிரிக்கப்படுகிறது. ஒவ்வொரு பாகமும் சுமார் நான்கு நாழிகை (ஏறத்தாழ 90 நிமிடம்) நீடிக்கும், அதனால் இப்பெயர்: சௌ (நான்கு) + கடியா (நாழிகை). இது சதுர்ஷ்டிகா முகூர்த்தம் என்றும் அழைக்கப்படுகிறது.</string>
+    <string name="u_calc_title">இது எவ்வாறு கணக்கிடப்படுகிறது?</string>
+    <string name="u_calc_body">சௌகடியா உங்கள் இருப்பிடத்தின் உண்மையான சூரிய உதயம் மற்றும் அஸ்தமனத்தைச் சார்ந்தது, எனவே ஒவ்வொரு பாகத்தின் நீளமும் நகரம் மற்றும் பருவத்திற்கு ஏற்ப மாறும். இந்தச் செயலி தேர்ந்தெடுக்கப்பட்ட நகரத்தின் சூரிய உதயம் மற்றும் அஸ்தமனத்தைக் கணக்கிட்டு, பகலையும் இரவையும் தலா எட்டு சம பாகங்களாகப் பிரித்து, வாரநாளுக்கு ஏற்ப ஒவ்வொரு பாகத்திற்கும் அதன் சௌகடியாவை வழங்குகிறது.</string>
+    <string name="u_types_title">ஏழு சௌகடியாக்கள்</string>
+    <string name="u_planet">அதிபதி கிரகம்: %1$s</string>
+    <string name="u_order_title">சௌகடியாக்களின் வரிசை</string>
+    <string name="u_order_body">ஒவ்வொரு சௌகடியாவிற்கும் ஒரு அதிபதி கிரகம் உண்டு. பகலின் முதல் மற்றும் கடைசி சௌகடியா வாரநாளின் அதிபதிக்கு உரியது – உதாரணமாக ஞாயிறன்று உத்வேக் (சூரியன்), திங்களன்று அம்ருத் (சந்திரன்). மற்ற பாகங்கள் கிரகங்களின் நிலையான சுழற்சி வரிசையில் வரும்; இரவுக்குத் தனியான நிலையான வரிசை உண்டு.</string>
+    <string name="u_rahu_title">ராகு காலம்</string>
+    <string name="u_rahu_body">ராகு காலம் என்பது பகலின் எட்டில் ஒரு பாகம்; புதிய காரியம் தொடங்க அசுபமாகக் கருதப்படுகிறது. அதன் இடம் வாரநாளுக்கு ஏற்ப மாறும் (கீழே உள்ள அட்டவணையைப் பார்க்கவும்). ஒரு சுப சௌகடியா ராகு காலத்தில் வந்தால், பலர், குறிப்பாக தென்னிந்தியாவில், அதைத் தவிர்க்க விரும்புகின்றனர்.</string>
+    <string name="u_vela_title">வார வேளை, கால வேளை மற்றும் கால ராத்திரி</string>
+    <string name="u_vela_body">வார வேளை மற்றும் கால வேளை பகலின் பாகங்கள்; கால ராத்திரி இரவின் ஒரு பாகம். இவை மரபுப்படி சுப (மங்கல) காரியங்களுக்கு ஏற்றதல்ல எனக் கருதப்படுகின்றன. இவற்றில் ஒன்றுடன் ஒன்றிணைந்தால் நல்ல சௌகடியாவும் பொதுவாகத் தவிர்க்கப்படுகிறது. அமைப்புகளில் “ராகு காலம் மற்றும் வேளையைக் காட்டு” இயக்கப்பட்டிருந்தால், செயலி இவற்றை நேரப் பட்டியலில் குறிக்கும்.</string>
+    <string name="u_table_title">வாரநாள் குறிப்பு (பகல் அல்லது இரவின் பாகம், 1–8)</string>
+    <string name="u_table_weekday">நாள்</string>
+    <string name="u_choose_title">நல்ல நேரத்தை எப்படித் தேர்வு செய்வது</string>
+    <string name="u_choose_body">முக்கியமான தொடக்கங்களுக்கு அம்ருத், சுப், லாப் ஆகியவற்றையும், பயணத்திற்கு சர்-ஐயும் முன்னுரிமை கொடுங்கள். சுப காரியங்களுக்கு உத்வேக், கால், ரோக் ஆகியவற்றைத் தவிர்த்து, ராகு காலம், வார வேளை, கால வேளை அல்லது கால ராத்திரி எனக் குறிக்கப்பட்ட பாகங்களையும் விட்டுவிடுங்கள். திருமணம் போன்ற பெரிய நிகழ்வுகளுக்கு, திதி, நட்சத்திரம் மற்றும் பிற அம்சங்களையும் கருத்தில் கொள்ளும் தகுதியான ஜோதிடரை அணுகுங்கள்.</string>
+    <string name="u_app_title">இந்தச் செயலியைப் படிப்பது எப்படி</string>
+    <string name="u_app_body">பச்சை பாகங்கள் சுபம், சாம்பல் நடுநிலை, சிவப்பு அசுபம். “இப்போது” எனக் குறிக்கப்பட்ட முன்னிலைப்படுத்திய வரிசை நடப்பு சௌகடியா; மேலே உள்ள பேனர் அது முடியும் வரை கவுண்ட்டவுனைக் காட்டும். பிற நாட்களைப் பார்க்க அம்புகள் அல்லது வாரநாள் தாவல்களையும், எந்தத் தேதியையும் தேர்வு செய்ய நாட்காட்டி ஐகானையும், இருப்பிடத்தை மாற்ற நகரப் பட்டையையும் பயன்படுத்துங்கள்.</string>
+    <string name="u_disclaimer_title">கவனிக்கவும்</string>
+    <string name="u_disclaimer_body">சௌகடியா பாரம்பரிய நம்பிக்கையின் ஒரு பகுதி. நேரங்கள் வானியல் முறையில் கணக்கிடப்பட்டு பொதுவாக சுமார் ஒரு நிமிடம் வரை துல்லியமானவை; ஆனால் இவை பொதுவான வழிகாட்டுதலுக்கு மட்டுமே.</string>
+    <string name="about_version">பதிப்பு %1$s (%2$s)</string>
+    <string name="about_developer">%1$s உருவாக்கியது</string>
+    <string name="about_app_title">இந்தச் செயலியைப் பற்றி</string>
+    <string name="about_app_body">சௌகடியா எந்தவொரு நகரத்தின் உள்ளூர் சூரிய உதயம் மற்றும் அஸ்தமனத்தின் அடிப்படையில் பகல் மற்றும் இரவின் சுப மற்றும் அசுப நேரங்களைக் காட்டுகிறது. ராகு காலம், வார வேளை, கால வேளை மற்றும் கால ராத்திரியையும் குறித்து, நடப்பு சௌகடியாவிற்கான நேரடி கவுண்ட்டவுனையும் காட்டுகிறது.</string>
+    <string name="about_features_title">அம்சங்கள்</string>
+    <string-array name="about_features">
+        <item>எந்தத் தேதிக்கும் பகல் மற்றும் இரவு சௌகடியா</item>
+        <item>நேரடி கவுண்ட்டவுனுடன் நடப்பு சௌகடியா</item>
+        <item>ராகு காலம், வார வேளை, கால வேளை, கால ராத்திரி குறிகள்</item>
+        <item>இந்திய மற்றும் உலக நகரங்கள், உங்கள் சொந்த இடங்களுடன்</item>
+        <item>ஆங்கிலம் மற்றும் 22 இந்திய மொழிகள்</item>
+        <item>12 அல்லது 24 மணிநேர கடிகாரம், வெளிர் மற்றும் இருண்ட தீம்</item>
+        <item>முழுமையாக ஆஃப்லைனில் இயங்கும்</item>
+    </string-array>
+    <string name="about_calc_title">நேரங்கள் எவ்வாறு கணக்கிடப்படுகின்றன</string>
+    <string name="about_calc_body">சூரிய உதயம் மற்றும் அஸ்தமனம் உங்கள் சாதனத்திலேயே நிலையான வானியல் சமன்பாடுகள் (NOAA சூரிய நிலை அல்காரிதம்) மூலம், நகரத்தின் அட்சரேகை, தீர்க்கரேகை மற்றும் நேர மண்டலத்தை, பகலொளி சேமிப்பு உட்பட, பயன்படுத்தி கணக்கிடப்படுகின்றன. சூரியனின் மேல் விளிம்பு அல்லது மையம் அடிவானத்தை அடையும் கணத்தைச் சூரிய உதயமாகக் கொள்ளலாமா என்பதை அமைப்புகளில் தேர்வு செய்யலாம்.</string>
+    <string name="about_privacy_title">தனியுரிமை</string>
+    <string name="about_privacy_body">சௌகடியாவிற்குக் கணக்கு தேவையில்லை. செயலியை இலவசமாக வைத்திருக்க இதில் Google AdMob விளம்பரங்கள் காட்டப்படுகின்றன; பயன்பாடு, செயலிழப்புகள், விளம்பரச் செயல்திறன் மற்றும் மக்கள் செயலியை எவ்வாறு கண்டடைகிறார்கள் என்பதை அளவிட Google Firebase மற்றும் AppsFlyer பயன்படுத்தப்படுகின்றன. இந்தச் சேவைகள் உங்கள் சாதனத்தின் விளம்பர ஐடி, உங்கள் IP முகவரியிலிருந்து தோராயமான இருப்பிடம் மற்றும் பயன்பாட்டுத் தரவைச் செயலாக்கலாம். உங்கள் நகரங்களும் அமைப்புகளும் உங்கள் சாதனத்திலேயே இருக்கும். சட்டப்படி தேவைப்படும் இடங்களில், அமைப்புகள் → தனியுரிமைத் தேர்வுகள் என்பதில் உங்கள் விருப்பங்களை மாற்றலாம்.</string>
+    <string name="about_disclaimer_title">பொறுப்புத் துறப்பு</string>
+    <string name="about_disclaimer_body">சௌகடியா நேரங்கள் பாரம்பரிய நம்பிக்கைகளை அடிப்படையாகக் கொண்டவை, பொதுவான தகவலுக்காக மட்டுமே வழங்கப்படுகின்றன. முக்கிய முடிவுகளை எடுப்பதற்கு முன் உங்கள் சொந்த விவேகத்தைப் பயன்படுத்துங்கள் அல்லது நிபுணரை அணுகுங்கள்.</string>
+    <string name="about_contact_title">தொடர்பு மற்றும் உதவி</string>
+    <string name="about_email">எங்களுக்கு மின்னஞ்சல் அனுப்புங்கள்</string>
+    <string name="about_rate">Google Play இல் மதிப்பிடுங்கள்</string>
+    <string name="about_share">நண்பர்களுடன் பகிருங்கள்</string>
+    <string name="about_more_apps">%1$s இன் மேலும் செயலிகள்</string>
+    <string name="about_licenses_title">திறந்த மூல மென்பொருள்</string>
+    <string name="about_licenses_body">Google இன் Jetpack Compose, AndroidX மற்றும் Material Design ஐகான்களால் உருவாக்கப்பட்டது; இவை Apache License 2.0 இன் கீழ் உரிமம் பெற்றவை.</string>
+    <string name="about_copyright">© %1$s %2$s. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</string>
+    <string name="places_section">இந்தியாவில் உள்ள இடங்கள்</string>
+    <string name="places_more">%2$s இடங்களில் %1$s காட்டப்படுகின்றன. மேலும் எழுத்துகளை உள்ளிடவும் அல்லது மாநிலம் அல்லது மாவட்டத்தைச் சேர்க்கவும், எ.கா. “Rampur Bareilly”.</string>
+    <string name="places_loading">இந்தியாவில் இடங்களைத் தேடுகிறது…</string>
+    <string name="add_city_nearest">அருகிலுள்ள இடம்: %1$s (%2$s கி.மீ)</string>
+    <string name="add_city_tz_auto">நேர மண்டலம் தானாகக் கண்டறியப்பட்டது: %1$s</string>
+    <string name="add_city_tz_mismatch">இந்த நேர மண்டலம் இந்த ஆயத்தொலைவுகளின் உள்ளூர் சூரிய நேரத்திலிருந்து %1$s மணிநேரம் வேறுபடுகிறது. தீர்க்கரேகையையும் நேர மண்டலத்தையும் சரிபார்க்கவும்.</string>
+    <string name="add_city_outside_india">இந்த ஆயத்தொலைவுகள் இந்தியாவுக்கு வெளியே உள்ளன, ஆனால் நேர மண்டலம் இந்திய நிலையான நேரம்.</string>
+    <string name="error_zero_coordinates">அட்சரேகை 0, தீர்க்கரேகை 0 கடலில் உள்ளது. சரியான ஆயத்தொலைவுகளை உள்ளிடவும்.</string>
+    <string name="about_data_title">இடத் தரவு</string>
+    <string name="about_data_body">இந்தியாவில் உள்ள இடங்களின் பெயர்கள், மாவட்டங்கள், மாநிலங்கள் மற்றும் ஆயத்தொலைவுகள் GeoNames (www.geonames.org) இலிருந்து பெறப்பட்டவை; இவை Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) இன் கீழ் உரிமம் பெற்றவை. தரவு ஆஃப்லைன் பயன்பாட்டிற்காக வடிகட்டி மாற்றப்பட்டுள்ளது. GeoNames இதை எந்த உத்தரவாதமும் இன்றி “உள்ளபடியே” வழங்குகிறது.</string>
+    <string name="title_gps_location">GPS இருப்பிடம்</string>
+    <string name="choose_from_title">இதிலிருந்து தேர்வு செய்க</string>
+    <string name="choose_manually">கைமுறையாக (பரிந்துரைக்கப்படுகிறது)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">நகரம்</string>
+    <string name="gps_field_state">மாநிலம்</string>
+    <string name="gps_field_country">நாடு</string>
+    <string name="gps_field_latitude">அட்சரேகை</string>
+    <string name="gps_field_longitude">தீர்க்கரேகை</string>
+    <string name="gps_field_timezone">நேர மண்டலம் (Olson)</string>
+    <string name="gps_field_elevation">உயரம்</string>
+    <string name="gps_field_offset">நேர மண்டல வேறுபாடு</string>
+    <string name="action_save">சேமி</string>
+    <string name="gps_fetching">GPS இருப்பிடம் பெறப்படுகிறது…</string>
+    <string name="gps_permission_required">GPS மூலம் உங்கள் ஆயத்தொலைவுகளைக் கண்டறிய இருப்பிட அனுமதி தேவை.</string>
+    <string name="gps_location_disabled">சாதன இருப்பிடம் (GPS) முடக்கப்பட்டுள்ளது. அதை இயக்கவும் அல்லது கீழே விவரங்களை உள்ளிடவும்.</string>
+    <string name="gps_unavailable">GPS இருப்பிடத்தைக் கண்டறிய முடியவில்லை. மீண்டும் முயற்சிக்கவும் அல்லது கீழே விவரங்களை உள்ளிடவும்.</string>
+    <string name="gps_enable_location">GPS ஐ இயக்கு</string>
+    <string name="gps_retry">GPS மீண்டும் முயற்சி</string>
+    <string name="gps_grant_permission">GPS அனுமதி அளி</string>
+    <string name="gps_error_city">நகரத்தின் பெயரை உள்ளிடவும்</string>
+    <string name="gps_error_coords">சரியான, பூஜ்ஜியமல்லாத ஆயத்தொலைவுகளை உள்ளிடவும்</string>
+    <string name="global_cities_section">உலகளாவிய தேடல்</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">தொடங்குங்கள்</string>
+    <string name="onb_continue">தொடரவும்</string>
+    <string name="onb_finish">சோகடியாவைத் தொடங்கு</string>
+    <string name="onb_welcome_sample_title">தினசரி முகூர்த்தம் &amp; நேரங்கள்</string>
+    <string name="onb_feat_timings_title">துல்லிய சூரிய நேரமும் நேரலைக் கடிகாரமும்</string>
+    <string name="onb_feat_timings_desc">ஆஃப்லைன் NOAA சூரிய உதயம்-அஸ்தமனத்துடன் பகல்/இரவு சோகடியா, ராகு காலம் மற்றும் வேளை.</string>
+    <string name="onb_feat_lang_title">23 மொழிகள், உடனடி மாற்றம்</string>
+    <string name="onb_feat_lang_desc">ஆங்கிலம் மற்றும் 22 இந்திய மொழிகளில் தாமதமின்றி உடனே மாறும்.</string>
+    <string name="onb_feat_city_title">இந்தியா முழுவதும் ஆஃப்லைன் நகரங்கள் &amp; GPS</string>
+    <string name="onb_feat_city_desc">5,00,000+ இந்திய நகரங்கள், கிராமங்கள் ஆஃப்லைனிலும் ஸ்மார்ட் GPS தேடலும்.</string>
+    <string name="onb_lang_title">உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="onb_lang_subtitle">விருப்பமான மொழியைத் தேர்ந்தெடுக்கவும். உடனடியாக ஆஃப்லைனில் மாறும்.</string>
+    <string name="onb_lang_search_hint">மொழியைத் தேடு…</string>
+    <string name="onb_lang_no_results">“%1$s” உடன் பொருந்தும் மொழி இல்லை</string>
+    <string name="onb_city_title">உங்கள் நகரத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="onb_city_subtitle">நகரத்தைத் தானாகக் கண்டறிய இருப்பிட அனுமதி அளிக்கவும், அல்லது மும்பையைத் தொடர மறுக்கவும்.</string>
+    <string name="onb_city_detecting">மொபைல் இருப்பிடத்திலிருந்து நகரம் கண்டறியப்படுகிறது…</string>
+    <string name="onb_city_detected_badge">மொபைல் இருப்பிடம் மூலம் கண்டறியப்பட்டது</string>
+    <string name="onb_city_default_badge">இயல்புநிலை நகரம் தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="onb_city_manual_badge">தேர்ந்தெடுத்த நகரம்</string>
+    <string name="onb_city_denied_note">இருப்பிட அனுமதி மறுக்கப்பட்டது — மும்பை, இந்தியா தானாகத் தேர்ந்தெடுக்கப்பட்டது.</string>
+    <string name="onb_city_gps_off_note">மொபைல் GPS முடக்கப்பட்டுள்ளது — மும்பை, இந்தியா இயல்புநிலையாகத் தேர்ந்தெடுக்கப்பட்டது.</string>
+    <string name="onb_city_allow_btn">இருப்பிடத்தை அனுமதி</string>
+    <string name="onb_city_manual_toggle">நகரத்தைத் தேடுங்கள்</string>
+    <string name="onb_city_hide_manual">தேடலை மறை</string>
+</resources>

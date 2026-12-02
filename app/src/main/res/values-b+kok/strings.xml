@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Konkani (Devanagari) -->
+<resources>
+    <string name="app_name">चौघडिया</string>
+    <string name="app_tagline">दर दिसाचे शुभ मुहूर्त</string>
+    <string name="title_settings">सेटिंग्स</string>
+    <string name="title_city_search">शार वेंचात</string>
+    <string name="title_understand">चौघडिया समजून घेयात</string>
+    <string name="title_about">ॲपा विशीं</string>
+    <string name="drawer_home">आयचें चौघडिया</string>
+    <string name="drawer_like">चौघडिया आवडलें</string>
+    <string name="drawer_share">चौघडिया शेयर करात</string>
+    <string name="drawer_rate">चौघडियाक रेटिंग दियात</string>
+    <string name="drawer_feedback">अभिप्राय धाडात</string>
+    <string name="drawer_more_apps">आनीक ॲप्स</string>
+    <string name="drawer_version">आवृत्ती %1$s</string>
+    <string name="menu_settings">सेटिंग्स</string>
+    <string name="menu_today">आयज वचात</string>
+    <string name="menu_choose_date">तारीख वेंचात</string>
+    <string name="menu_change_city">शार बदलात</string>
+    <string name="menu_understand">चौघडिया समजून घेयात</string>
+    <string name="menu_share">ॲप शेयर करात</string>
+    <string name="menu_exit">भायर सरात</string>
+    <string name="cd_open_menu">नेव्हिगेशन मेनू उगडात</string>
+    <string name="cd_back">फाटीं</string>
+    <string name="cd_more">आनीक पर्याय</string>
+    <string name="cd_choose_date">तारीख वेंचात</string>
+    <string name="cd_previous_day">आदलो दीस</string>
+    <string name="cd_next_day">फुडलो दीस</string>
+    <string name="cd_clear">साफ करात</string>
+    <string name="cd_selected">वेंचिल्लें</string>
+    <string name="cd_delete_city">%1$s काडून उडयात</string>
+    <string name="cd_scroll_list">वयर वा सकयल स्क्रोल करात</string>
+    <string name="cd_app_logo">चौघडिया लोगो</string>
+    <string name="like_title">चौघडिया आवडटा?</string>
+    <string name="like_message">ॲप वापरिल्ले खातीर देव बरें करूं! एक रेटिंग वा शेयर केल्यार चड लोकांक तें मेळटा.</string>
+    <string name="like_rate">आतां रेटिंग दियात</string>
+    <string name="like_share">शेयर करात</string>
+    <string name="like_later">आतां न्हय</string>
+    <string name="share_message">%1$s – तुमच्या शाराखातीर दिसपट्टें चौघडिया, राहू काळ आनी वेळा हांचे वेळ. डाउनलोड करात: %2$s</string>
+    <string name="share_chooser_title">हाचे वरवीं शेयर करात</string>
+    <string name="feedback_subject">%1$s अभिप्राय (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nडिव्हायस: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">हें काम पुराय करपाक खंयचेंच ॲप मेळूंक ना</string>
+    <string name="day_choghadiya">दिसाचें चौघडिया</string>
+    <string name="night_choghadiya">रातीचें चौघडिया</string>
+    <string name="sunrise_at">सुर्योदय %1$s</string>
+    <string name="sunset_at">सुर्यास्त %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">आतां</string>
+    <string name="rahu_kaal">राहू काळ</string>
+    <string name="vela_vaar">वार वेळा</string>
+    <string name="vela_kaal">काळ वेळा</string>
+    <string name="vela_kaal_ratri">काळ रात्र</string>
+    <string name="polar_message">ह्या तारखेक %1$s हांगा सुर्योदय वा सुर्यास्त जायना, देखून चौघडियाची गणना करूंक जायना.</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">टिपो</string>
+    <string name="note_timezone">सगळे वेळ %1$s (%2$s) हांगाच्या थळाव्या वेळा प्रमाण आसात आनी लागू जाता थंय डेलायट सेव्हिंग प्रमाण सारके केल्यात.</string>
+    <string name="note_sunrise">चौघडियाचो दीस सुर्योदयाक सुरू जाता आनी मध्यानरात हुपून फुडल्या सुर्योदयामेरेन चलता.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">सगळ्यांत बरें</string>
+    <string name="quality_good">बरें</string>
+    <string name="quality_gain">फायदेशीर</string>
+    <string name="quality_neutral">सामान्य</string>
+    <string name="quality_bad">वायट</string>
+    <string name="quality_loss">लुकसाणकारक</string>
+    <string name="quality_evil">अनिष्ट</string>
+    <string name="chog_amrit">अमृत</string>
+    <string name="chog_shubh">शुभ</string>
+    <string name="chog_labh">लाभ</string>
+    <string name="chog_char">चर</string>
+    <string name="chog_udveg">उद्वेग</string>
+    <string name="chog_kaal">काळ</string>
+    <string name="chog_rog">रोग</string>
+    <string name="planet_sun">सूर्य</string>
+    <string name="planet_moon">चंद्र</string>
+    <string name="planet_mars">मंगळ</string>
+    <string name="planet_mercury">बुध</string>
+    <string name="planet_jupiter">गुरू (बृहस्पती)</string>
+    <string name="planet_venus">शुक्र</string>
+    <string name="planet_saturn">शनी</string>
+    <string name="meaning_amrit">सगळ्यांत उत्तम वेळ, सगळ्या तरेच्या शुभ कार्यांक योग्य.</string>
+    <string name="meaning_shubh">उत्सव, लग्न आनी धार्मिक विधींखातीर बरें.</string>
+    <string name="meaning_labh">वेवसाय, शिक्षण वा नवें कौशल्य शिकपाची सुरवात करपाक बरें.</string>
+    <string name="meaning_char">प्रवास आनी हालचालीच्या कामांखातीर योग्य.</string>
+    <string name="meaning_udveg">सादारणपणान शुभ कार्यांत टाळटात; सरकारी कामांखातीर योग्य मानतात.</string>
+    <string name="meaning_kaal">शुभ कार्यांत टाळटात; परंपरेन धन सांठोवपाच्या कामांकडेन जोडला.</string>
+    <string name="meaning_rog">शुभ कार्यांत टाळटात; परंपरेन वाद सोडोवप आनी स्पर्धेकडेन जोडला.</string>
+    <string-array name="weekdays_short">
+        <item>आयत</item>
+        <item>सोम</item>
+        <item>मंगळ</item>
+        <item>बुध</item>
+        <item>बिरे</item>
+        <item>शुक्र</item>
+        <item>शेन</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>आयतार</item>
+        <item>सोमार</item>
+        <item>मंगळार</item>
+        <item>बुधवार</item>
+        <item>बिरेस्तार</item>
+        <item>शुक्रार</item>
+        <item>शेनवार</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>आ</item>
+        <item>सो</item>
+        <item>मं</item>
+        <item>बु</item>
+        <item>बि</item>
+        <item>शु</item>
+        <item>शे</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>जानेवारी</item>
+        <item>फेब्रुवारी</item>
+        <item>मार्च</item>
+        <item>एप्रील</item>
+        <item>मे</item>
+        <item>जून</item>
+        <item>जुलय</item>
+        <item>ऑगस्ट</item>
+        <item>सप्टेंबर</item>
+        <item>ऑक्टोबर</item>
+        <item>नोव्हेंबर</item>
+        <item>डिसेंबर</item>
+    </string-array>
+    <string name="settings_language">भास</string>
+    <string name="settings_language_device">डिव्हायसाची भास</string>
+    <string name="settings_theme">थीम</string>
+    <string name="theme_system">सिस्टीम प्रमाण</string>
+    <string name="theme_light">क्लासिक</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_red">तांबडो</string>
+    <string name="theme_green">पाचवो</string>
+    <string name="theme_blue">निळो</string>
+    <string name="settings_muhurat_icon">चौघडिया मुहूर्त आयकन</string>
+    <string name="icon_traditional">पारंपारीक</string>
+    <string name="icon_modern">आधुनीक</string>
+    <string name="settings_clock">घड्याळ स्वरूप</string>
+    <string name="clock_24">24 वरां</string>
+    <string name="clock_12">12 वरां</string>
+    <string name="settings_sunrise">सुर्योदयाची व्याख्या</string>
+    <string name="sunrise_upper">खगोलशास्त्रीय</string>
+    <string name="sunrise_centre">हिंदू</string>
+    <string name="settings_show_rahu">राहू काळ आनी वेळा दाखयात</string>
+    <string name="settings_show_rahu_on">हय</string>
+    <string name="settings_show_rahu_off">ना</string>
+    <string name="settings_city">शार</string>
+    <string name="settings_add_city">नवें शार जोडात</string>
+    <string name="settings_add_city_sub">अक्षांश, रेखांश आनी टायम झोन घालात</string>
+    <string name="settings_privacy_choices">गुप्ततायेचे पर्याय</string>
+    <string name="settings_privacy_choices_sub">जायरात आनी डेटा संमती सांबाळात</string>
+    <string name="dialog_cancel">रद्द करात</string>
+    <string name="dialog_ok">बरें</string>
+    <string name="search_hint">शार सोदात</string>
+    <string name="my_cities">म्हजीं शारां</string>
+    <string name="all_cities">सगळीं शारां</string>
+    <string name="no_results">“%1$s” कडेन जुळपी शार ना</string>
+    <string name="add_city_title">शार जोडात</string>
+    <string name="field_city_name">शाराचें नांव</string>
+    <string name="field_latitude">अक्षांश (−90 ते 90)</string>
+    <string name="field_longitude">रेखांश (−180 ते 180)</string>
+    <string name="field_timezone">टायम झोन (उदा. Asia/Kolkata)</string>
+    <string name="error_name">शाराचें नांव घालात</string>
+    <string name="error_latitude">−90 आनी 90 मदलो अक्षांश घालात</string>
+    <string name="error_longitude">−180 आनी 180 मदलो रेखांश घालात</string>
+    <string name="error_timezone">सुचोवण्यांतलो योग्य टायम झोन वेंचात</string>
+    <string name="action_add">जोडात</string>
+    <string name="picker_title">तारीख वेंचात</string>
+    <string name="picker_today">आयज</string>
+    <string name="u_what_title">चौघडिया म्हळ्यार कितें?</string>
+    <string name="u_what_body">चौघडिया ही वेळ वांटपाची एक पारंपरीक वैदीक पद्धत, जाचे वरवीं खंयचेंय काम सुरू करपाचो शुभ मुहूर्त कळटा. सुर्योदया सावन सुर्यास्ता मेरेनचो दीस आठ सारक्या वांट्यांनी आनी सुर्यास्ता सावन फुडल्या सुर्योदया मेरेनची रात आनीक आठ वांट्यांनी वांटतात. दर एक वांटो सुमार चार घडयेचो (सुमार 90 मिनटां) आसता, देखून हें नांव: चौ (चार) + घडिया (घडी). हाका चतुर्ष्टिका मुहूर्त अशेंय म्हणटात.</string>
+    <string name="u_calc_title">हाची गणना कशी जाता?</string>
+    <string name="u_calc_body">चौघडिया तुमच्या जाग्याच्या खऱ्या सुर्योदया आनी सुर्यास्ताचेर आदारून आसता, देखून दर वांट्याचो काळ शार आनी ऋतू प्रमाण बदलता. हें ॲप वेंचिल्ल्या शाराचो सुर्योदय आनी सुर्यास्त काडटा, दीस आनी रात आठ-आठ सारक्या वांट्यांनी वांटटा आनी वारा प्रमाण दर वांट्याक ताचें चौघडिया दिता.</string>
+    <string name="u_types_title">सात चौघडिया</string>
+    <string name="u_planet">स्वामी ग्रह: %1$s</string>
+    <string name="u_order_title">चौघडियांचो क्रम</string>
+    <string name="u_order_body">दर एका चौघडियाचो एक स्वामी ग्रह आसता. दिसाचें पयलें आनी निमाणें चौघडिया वाराच्या स्वामीचें आसता – देखीक आयतारा उद्वेग (सूर्य) आनी सोमारा अमृत (चंद्र). उरिल्ले वांटे ग्रहांच्या थारायिल्ल्या चक्रीय क्रमान येतात, आनी रातीचो स्वताचो वेगळो थारायिल्लो क्रम आसता.</string>
+    <string name="u_rahu_title">राहू काळ</string>
+    <string name="u_rahu_body">राहू काळ म्हळ्यार दिसाचो आठवो वांटो, जो नवें काम सुरू करपाक अशुभ मानतात. ताचो जागो वारा प्रमाण बदलता (सकयली तालिका पळयात). एखादें शुभ चौघडिया राहू काळांत आयल्यार जायते लोक, खास करून दक्षिण भारतांत, तें टाळटात.</string>
+    <string name="u_vela_title">वार वेळा, काळ वेळा आनी काळ रात्र</string>
+    <string name="u_vela_body">वार वेळा आनी काळ वेळा हे दिसाचे वांटे आनी काळ रात्र हो रातीचो एक वांटो, जे परंपरेन शुभ (मंगल) कार्यांक प्रतिकूल मानतात. हातूंतल्या खंयच्याय वांट्याकडेन जुळ्ळ्यार बरें चौघडियाय सादारणपणान सोडटात. सेटिंग्सांत “राहू काळ आनी वेळा दाखयात” चालू आसल्यार ॲप तांकां वेळांच्या वळेरींत खूण करता.</string>
+    <string name="u_table_title">वारा प्रमाण संदर्भ (दीस वा रातीचो वांटो, 1–8)</string>
+    <string name="u_table_weekday">वार</string>
+    <string name="u_choose_title">बरो वेळ कसो वेंचचो</string>
+    <string name="u_choose_body">म्हत्वाच्या सुरवातीखातीर अमृत, शुभ आनी लाभ हांकां, आनी प्रवासाखातीर चर हाका प्राधान्य दियात. शुभ कार्यांखातीर उद्वेग, काळ आनी रोग टाळात, आनी राहू काळ, वार वेळा, काळ वेळा वा काळ रात्र म्हूण खूण केल्ले वांटेय सोडात. लग्ना सारक्या व्हड कार्यक्रमांखातीर पात्र ज्योतिषाचो सल्लो घेयात, जो तिथी, नक्षत्र आनी हेर गजालींचोय विचार करतलो.</string>
+    <string name="u_app_title">हें ॲप कशें वाचप</string>
+    <string name="u_app_body">पाचवे वांटे शुभ, राखाडी सामान्य आनी तांबडे अशुभ. “आतां” बरयल्ली उजवाडायिल्ली ओळ चालू चौघडिया, आनी वयलो बॅनर तें सोंपसर उलटी गणना दाखयता. हेर दीस पळोवपाक बाण वा वारांचे टॅब, खंयचीय तारीख वेंचपाक कॅलेंडर आयकन आनी जागो बदलपाक शाराची पट्टी वापरात.</string>
+    <string name="u_disclaimer_title">उपकार करून लक्ष दियात</string>
+    <string name="u_disclaimer_body">चौघडिया हो पारंपरीक भावार्थाचो भाग. वेळांची गणना खगोलशास्त्रीय पद्धतीन जाता आनी सादारणपणान सुमार एका मिनटा मेरेन अचूक आसता, पूण ती फकत सामान्य मार्गदर्शना खातीर.</string>
+    <string name="about_version">आवृत्ती %1$s (%2$s)</string>
+    <string name="about_developer">%1$s हांणी तयार केल्लें</string>
+    <string name="about_app_title">ह्या ॲपा विशीं</string>
+    <string name="about_app_body">चौघडिया खंयच्याय शाराच्या थळाव्या सुर्योदया आनी सुर्यास्ताचेर आदारून दीस आनी रातीचे शुभ आनी अशुभ वेळ दाखयता. तें राहू काळ, वार वेळा, काळ वेळा आनी काळ रात्र हांचेरय खूण करता आनी चालू चौघडियाची थेट उलटी गणना दाखयता.</string>
+    <string name="about_features_title">वैशिश्ट्यां</string>
+    <string-array name="about_features">
+        <item>खंयच्याय तारखेचें दीस आनी रातीचें चौघडिया</item>
+        <item>थेट उलट्या गणनेवांगडा चालू चौघडिया</item>
+        <item>राहू काळ, वार वेळा, काळ वेळा आनी काळ रात्र हांच्यो खुणो</item>
+        <item>भारतांतलीं आनी संवसारांतलीं शारां, तशेंच तुमचे स्वताचे जागे</item>
+        <item>इंग्लीश आनी 22 भारतीय भासो</item>
+        <item>12 वा 24 वरांचें घड्याळ, लायट आनी डार्क थीम</item>
+        <item>पुरायपणान ऑफलायन चलता</item>
+    </string-array>
+    <string name="about_calc_title">वेळांची गणना कशी जाता</string>
+    <string name="about_calc_body">सुर्योदय आनी सुर्यास्त तुमच्या डिव्हायसाचेरूच प्रमाणित खगोलशास्त्रीय समिकरणां (NOAA सौर स्थान अल्गोरिदम) वरवीं, शाराचो अक्षांश, रेखांश आनी टायम झोन, डेलायट सेव्हिंग धरून, वापरून काडटात. सुर्याची वयली देग वा मदलो भाग क्षितिजाक पावता तो खीण सुर्योदय मानचो, हें सेटिंग्सांत वेंचूं येता.</string>
+    <string name="about_privacy_title">गुपीतपण</string>
+    <string name="about_privacy_body">चौघडियाक खातें जाय ना. ॲप फुकट दवरपाखातीर तातूंत Google AdMob च्यो जायराती दाखयतात आनी वापर, क्रॅश, जायरातींची कामगिरी आनी लोक ॲप कशें सोदून काडटात हें मेजपाक Google Firebase आनी AppsFlyer वापरतात. ह्यो सेवा तुमच्या डिव्हायसाचो जायरात ID, तुमच्या IP पत्त्यावयल्यान अदमासाची सुवात आनी वापराचो डेटा प्रक्रिया करूंक शकतात. तुमचीं शारां आनी सेटिंग्स तुमच्या डिव्हायसाचेरूच उरतात. कायद्यान गरजेचें आसा थंय, तुमी सेटिंग्स → गुप्ततायेचे पर्याय हांगा तुमचीं वेंचणी बदलूंक शकतात.</string>
+    <string name="about_disclaimer_title">अस्वीकरण</string>
+    <string name="about_disclaimer_body">चौघडियाचे वेळ पारंपरीक भावार्थांचेर आदारून आसात आनी फकत सामान्य म्हायती खातीर दिल्यात. म्हत्वाचे निर्णय घेवचे आदीं तुमचो स्वताचो विवेक वापरात वा तज्ञाचो सल्लो घेयात.</string>
+    <string name="about_contact_title">संपर्क आनी आदार</string>
+    <string name="about_email">आमकां ईमेल करात</string>
+    <string name="about_rate">Google Play चेर रेटिंग दियात</string>
+    <string name="about_share">इश्टां वांगडा शेयर करात</string>
+    <string name="about_more_apps">%1$s हांचीं आनीक ॲप्स</string>
+    <string name="about_licenses_title">ओपन-सोर्स सॉफ्टवेअर</string>
+    <string name="about_licenses_body">Google च्या Jetpack Compose, AndroidX आनी Material Design आयकनांनी तयार केल्लें, जीं Apache License 2.0 खाला परवानो आशिल्लीं.</string>
+    <string name="about_copyright">© %1$s %2$s. सगळे हक्क राखून दवरल्यात.</string>
+    <string name="places_section">भारतांतलीं थळां</string>
+    <string name="places_more">%2$s थळां मदलीं %1$s दाखयल्यांत. आनीक अक्षरां टायप करात वा राज्य वा जिल्लो जोडात, देखीक “Rampur Bareilly”.</string>
+    <string name="places_loading">भारतांतलीं थळां सोदतात…</string>
+    <string name="add_city_nearest">लागीचें थळ: %1$s (%2$s किमी)</string>
+    <string name="add_city_tz_auto">टायम झोन आपसूक सोदून काडलो: %1$s</string>
+    <string name="add_city_tz_mismatch">हो टायम झोन ह्या निर्देशांकांच्या थळाव्या सौर वेळा परस %1$s वरां वेगळो आसा. उपकार करून रेखांश आनी टायम झोन तपासात.</string>
+    <string name="add_city_outside_india">हे निर्देशांक भारता भायर आसात, पूण टायम झोन भारतीय प्रमाण वेळ आसा.</string>
+    <string name="error_zero_coordinates">अक्षांश 0, रेखांश 0 दर्यांत आसा. खरे निर्देशांक घालात.</string>
+    <string name="about_data_title">थळांची म्हायती</string>
+    <string name="about_data_body">भारतांतल्या थळांचीं नांवां, जिल्ले, राज्यां आनी निर्देशांक GeoNames (www.geonames.org) हांगासून घेतल्यांत, जे Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) खाला परवानो आशिल्ले. म्हायती ऑफलायन वापरा खातीर वेंचून बदल्ल्या. GeoNames ती खंयचीच हमी नासतना “जशी आसा तशी” दिता.</string>
+    <string name="title_gps_location">GPS जागो</string>
+    <string name="choose_from_title">हांतूंतल्यान वेंचात</string>
+    <string name="choose_manually">हाताान (शिफारस केल्लें)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">शार</string>
+    <string name="gps_field_state">राज्य</string>
+    <string name="gps_field_country">देश</string>
+    <string name="gps_field_latitude">अक्षांश</string>
+    <string name="gps_field_longitude">रेखांश</string>
+    <string name="gps_field_timezone">टायम झोन (Olson)</string>
+    <string name="gps_field_elevation">उंचाय</string>
+    <string name="gps_field_offset">टायम झोन फरक</string>
+    <string name="action_save">सांबाळात</string>
+    <string name="gps_fetching">GPS जागो हाडटा…</string>
+    <string name="gps_permission_required">GPS वरवीं तुमचे निर्देशांक सोदपाक जाग्याची परवानगी जाय.</string>
+    <string name="gps_location_disabled">डिव्हायसाचो जागो (GPS) बंद आसा. तो चालू करात वा सकयल तपशील घालात.</string>
+    <string name="gps_unavailable">GPS जागो मेळूंक ना. परत यत्न करात वा सकयल तपशील घालात.</string>
+    <string name="gps_enable_location">GPS चालू करात</string>
+    <string name="gps_retry">GPS परत यत्न</string>
+    <string name="gps_grant_permission">GPS ची परवानगी दियात</string>
+    <string name="gps_error_city">शाराचें नांव घालात</string>
+    <string name="gps_error_coords">योग्य आनी शून्य नाशिल्ले निर्देशांक घालात</string>
+    <string name="global_cities_section">संवसारभर सोद</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">सुरू करात</string>
+    <string name="onb_continue">फुडें वचात</string>
+    <string name="onb_finish">चोघडिया सुरू करात</string>
+    <string name="onb_welcome_sample_title">दैनिक मुहूर्त आनी वेळ</string>
+    <string name="onb_feat_timings_title">अचूक सौर वेळ आनी थेट टायमर</string>
+    <string name="onb_feat_timings_desc">ऑफलाइन NOAA सूर्योदय-सूर्यास्ता सयत दीस-रात चोघडिया, राहु काळ आनी वेला.</string>
+    <string name="onb_feat_lang_title">२३ भासो, रोखडीच बदला</string>
+    <string name="onb_feat_lang_desc">इंग्लीश आनी २२ भारतीय भाशांत रोखडोच ऑफलाइन बदल.</string>
+    <string name="onb_feat_city_title">सगळ्या भारताचीं ऑफलाइन शारां आनी GPS</string>
+    <string name="onb_feat_city_desc">५,००,०००+ भारतीय शारां आनी गांव ऑफलाइन तशेंच स्मार्ट GPS सोद.</string>
+    <string name="onb_lang_title">तुमची भास निवडात</string>
+    <string name="onb_lang_subtitle">आवडीची भास निवडात. बदल रोखडेच पुराय अॅपचेर लागू जातात.</string>
+    <string name="onb_lang_search_hint">भास सोदात…</string>
+    <string name="onb_lang_no_results">“%1$s” कडेन जुळपी भास ना</string>
+    <string name="onb_city_title">तुमचें शार निवडात</string>
+    <string name="onb_city_subtitle">तुमचें शार आपोआप सोदपाक थळ परवानगी दियात, वा मुंबय खातीर न्हयकारात.</string>
+    <string name="onb_city_detecting">मोबायल लोकेशन वयल्यान तुमचें शार सोदता…</string>
+    <string name="onb_city_detected_badge">मोबायल लोकेशनान सोदून काडलें</string>
+    <string name="onb_city_default_badge">मुळावें शार निवडलें</string>
+    <string name="onb_city_manual_badge">निवडिल्लें शार</string>
+    <string name="onb_city_denied_note">थळ परवानगी न्हयकारली — मुंबय, भारत आपोआप मुळावें शार म्हणून निवडलां.</string>
+    <string name="onb_city_gps_off_note">मोबायल GPS बंद वा उपलब्ध ना — मुंबय, भारत मुळावें म्हणून निवडलां.</string>
+    <string name="onb_city_allow_btn">थळ परवानगी दियात</string>
+    <string name="onb_city_manual_toggle">स्वता शार निवडात</string>
+    <string name="onb_city_hide_manual">सोद लिपयात</string>
+</resources>

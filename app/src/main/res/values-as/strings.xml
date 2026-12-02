@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Assamese -->
+<resources>
+    <string name="app_name">চৌঘড়িয়া</string>
+    <string name="app_tagline">প্ৰতিদিনৰ শুভ মুহূৰ্ত</string>
+    <string name="title_settings">ছেটিংছ</string>
+    <string name="title_city_search">চহৰ বাছক</string>
+    <string name="title_understand">চৌঘড়িয়া বুজক</string>
+    <string name="title_about">এপৰ বিষয়ে</string>
+    <string name="drawer_home">আজিৰ চৌঘড়িয়া</string>
+    <string name="drawer_like">চৌঘড়িয়া ভাল পাওক</string>
+    <string name="drawer_share">চৌঘড়িয়া শ্বেয়াৰ কৰক</string>
+    <string name="drawer_rate">চৌঘড়িয়াক ৰেটিং দিয়ক</string>
+    <string name="drawer_feedback">মতামত পঠিয়াওক</string>
+    <string name="drawer_more_apps">অধিক এপ</string>
+    <string name="drawer_version">সংস্কৰণ %1$s</string>
+    <string name="menu_settings">ছেটিংছ</string>
+    <string name="menu_today">আজিলৈ যাওক</string>
+    <string name="menu_choose_date">তাৰিখ বাছক</string>
+    <string name="menu_change_city">চহৰ সলনি কৰক</string>
+    <string name="menu_understand">চৌঘড়িয়া বুজক</string>
+    <string name="menu_share">এপ শ্বেয়াৰ কৰক</string>
+    <string name="menu_exit">ওলাই যাওক</string>
+    <string name="cd_open_menu">নেভিগেশ্বন মেনু খোলক</string>
+    <string name="cd_back">উভতি যাওক</string>
+    <string name="cd_more">অধিক বিকল্প</string>
+    <string name="cd_choose_date">তাৰিখ বাছক</string>
+    <string name="cd_previous_day">আগৰ দিন</string>
+    <string name="cd_next_day">পিছৰ দিন</string>
+    <string name="cd_clear">মচক</string>
+    <string name="cd_selected">বাছনি কৰা</string>
+    <string name="cd_delete_city">%1$s মচক</string>
+    <string name="cd_scroll_list">ওপৰলৈ বা তললৈ স্ক্ৰল কৰক</string>
+    <string name="cd_app_logo">চৌঘড়িয়া ল’গ’</string>
+    <string name="like_title">চৌঘড়িয়া ভাল লাগিছে নে?</string>
+    <string name="like_message">এপটো ব্যৱহাৰ কৰাৰ বাবে ধন্যবাদ! এটা ৰেটিং বা শ্বেয়াৰে অধিক মানুহক ইয়াক বিচাৰি পোৱাত সহায় কৰে।</string>
+    <string name="like_rate">এতিয়াই ৰেটিং দিয়ক</string>
+    <string name="like_share">শ্বেয়াৰ কৰক</string>
+    <string name="like_later">এতিয়া নহয়</string>
+    <string name="share_message">%1$s – আপোনাৰ চহৰৰ বাবে দৈনিক চৌঘড়িয়া, ৰাহু কাল আৰু বেলাৰ সময়। ডাউনল’ড কৰক: %2$s</string>
+    <string name="share_chooser_title">ইয়াৰ জৰিয়তে শ্বেয়াৰ কৰক</string>
+    <string name="feedback_subject">%1$s মতামত (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nডিভাইচ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">এই কাম সম্পূৰ্ণ কৰিবলৈ কোনো এপ পোৱা নগ’ল</string>
+    <string name="day_choghadiya">দিনৰ চৌঘড়িয়া</string>
+    <string name="night_choghadiya">ৰাতিৰ চৌঘড়িয়া</string>
+    <string name="sunrise_at">সূৰ্যোদয় %1$s</string>
+    <string name="sunset_at">সূৰ্যাস্ত %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">এতিয়া</string>
+    <string name="rahu_kaal">ৰাহু কাল</string>
+    <string name="vela_vaar">বাৰ বেলা</string>
+    <string name="vela_kaal">কাল বেলা</string>
+    <string name="vela_kaal_ratri">কাল ৰাত্ৰি</string>
+    <string name="polar_message">এই তাৰিখত %1$s ত সূৰ্যোদয় বা সূৰ্যাস্ত নহয়, সেয়েহে চৌঘড়িয়া গণনা কৰিব নোৱাৰি।</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">টোকা</string>
+    <string name="note_timezone">সকলো সময় %1$s (%2$s) ৰ স্থানীয় সময় অনুসৰি, প্ৰযোজ্য ক্ষেত্ৰত ডে’লাইট ছেভিং অনুসৰি মিলোৱা।</string>
+    <string name="note_sunrise">চৌঘড়িয়াৰ দিন সূৰ্যোদয়ত আৰম্ভ হয় আৰু মাজনিশা পাৰ হৈ পিছৰ সূৰ্যোদয়লৈকে চলে।</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">সৰ্বোত্তম</string>
+    <string name="quality_good">ভাল</string>
+    <string name="quality_gain">লাভজনক</string>
+    <string name="quality_neutral">সাধাৰণ</string>
+    <string name="quality_bad">বেয়া</string>
+    <string name="quality_loss">ক্ষতিকাৰক</string>
+    <string name="quality_evil">অনিষ্টকাৰী</string>
+    <string name="chog_amrit">অমৃত</string>
+    <string name="chog_shubh">শুভ</string>
+    <string name="chog_labh">লাভ</string>
+    <string name="chog_char">চৰ</string>
+    <string name="chog_udveg">উদ্বেগ</string>
+    <string name="chog_kaal">কাল</string>
+    <string name="chog_rog">ৰোগ</string>
+    <string name="planet_sun">সূৰ্য</string>
+    <string name="planet_moon">চন্দ্ৰ</string>
+    <string name="planet_mars">মংগল</string>
+    <string name="planet_mercury">বুধ</string>
+    <string name="planet_jupiter">বৃহস্পতি</string>
+    <string name="planet_venus">শুক্ৰ</string>
+    <string name="planet_saturn">শনি</string>
+    <string name="meaning_amrit">আটাইতকৈ উত্তম সময়, সকলো ধৰণৰ শুভ কামৰ বাবে উপযুক্ত।</string>
+    <string name="meaning_shubh">অনুষ্ঠান, বিবাহ আৰু ধৰ্মীয় আচাৰৰ বাবে ভাল।</string>
+    <string name="meaning_labh">ব্যৱসায়, শিক্ষা বা নতুন দক্ষতা শিকা আৰম্ভ কৰিবলৈ ভাল।</string>
+    <string name="meaning_char">যাত্ৰা আৰু অহা-যোৱা জড়িত কামৰ বাবে উপযুক্ত।</string>
+    <string name="meaning_udveg">সাধাৰণতে শুভ কামত এৰাই চলা হয়; চৰকাৰী কামৰ বাবে উপযুক্ত বুলি ধৰা হয়।</string>
+    <string name="meaning_kaal">শুভ কামত এৰাই চলা হয়; পৰম্পৰাগতভাৱে ধন সঞ্চয়ৰ কামৰ সৈতে জড়িত।</string>
+    <string name="meaning_rog">শুভ কামত এৰাই চলা হয়; পৰম্পৰাগতভাৱে বিবাদ মীমাংসা আৰু প্ৰতিযোগিতাৰ সৈতে জড়িত।</string>
+    <string-array name="weekdays_short">
+        <item>দেও</item>
+        <item>সোম</item>
+        <item>মংগল</item>
+        <item>বুধ</item>
+        <item>বৃহঃ</item>
+        <item>শুক্ৰ</item>
+        <item>শনি</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>দেওবাৰ</item>
+        <item>সোমবাৰ</item>
+        <item>মংগলবাৰ</item>
+        <item>বুধবাৰ</item>
+        <item>বৃহস্পতিবাৰ</item>
+        <item>শুক্ৰবাৰ</item>
+        <item>শনিবাৰ</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>দে</item>
+        <item>সো</item>
+        <item>ম</item>
+        <item>বু</item>
+        <item>বৃ</item>
+        <item>শু</item>
+        <item>শ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>জানুৱাৰী</item>
+        <item>ফেব্ৰুৱাৰী</item>
+        <item>মাৰ্চ</item>
+        <item>এপ্ৰিল</item>
+        <item>মে’</item>
+        <item>জুন</item>
+        <item>জুলাই</item>
+        <item>আগষ্ট</item>
+        <item>ছেপ্তেম্বৰ</item>
+        <item>অক্টোবৰ</item>
+        <item>নৱেম্বৰ</item>
+        <item>ডিচেম্বৰ</item>
+    </string-array>
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_language_device">ডিভাইচৰ ভাষা</string>
+    <string name="settings_theme">থীম</string>
+    <string name="theme_system">ছিষ্টেম অনুসৰি</string>
+    <string name="theme_light">ক্লাছিক</string>
+    <string name="theme_dark">ডাৰ্ক</string>
+    <string name="theme_red">ৰঙা</string>
+    <string name="theme_green">সেউজীয়া</string>
+    <string name="theme_blue">নীলা</string>
+    <string name="settings_muhurat_icon">চৌঘড়িয়া মুহূৰ্ত আইকন</string>
+    <string name="icon_traditional">পৰম্পৰাগত</string>
+    <string name="icon_modern">আধুনিক</string>
+    <string name="settings_clock">ঘড়ীৰ ফৰ্মেট</string>
+    <string name="clock_24">24 ঘণ্টা</string>
+    <string name="clock_12">12 ঘণ্টা</string>
+    <string name="settings_sunrise">সূৰ্যোদয়ৰ সংজ্ঞা</string>
+    <string name="sunrise_upper">জ্যোতিৰ্বৈজ্ঞানিক</string>
+    <string name="sunrise_centre">হিন্দু</string>
+    <string name="settings_show_rahu">ৰাহু কাল আৰু বেলা দেখুৱাওক</string>
+    <string name="settings_show_rahu_on">হয়</string>
+    <string name="settings_show_rahu_off">নহয়</string>
+    <string name="settings_city">চহৰ</string>
+    <string name="settings_add_city">নতুন চহৰ যোগ কৰক</string>
+    <string name="settings_add_city_sub">অক্ষাংশ, দ্ৰাঘিমাংশ আৰু সময় অঞ্চল দিয়ক</string>
+    <string name="settings_privacy_choices">গোপনীয়তাৰ বিকল্প</string>
+    <string name="settings_privacy_choices_sub">বিজ্ঞাপন আৰু ডেটা সন্মতি পৰিচালনা কৰক</string>
+    <string name="dialog_cancel">বাতিল কৰক</string>
+    <string name="dialog_ok">ঠিক আছে</string>
+    <string name="search_hint">চহৰ বিচাৰক</string>
+    <string name="my_cities">মোৰ চহৰসমূহ</string>
+    <string name="all_cities">সকলো চহৰ</string>
+    <string name="no_results">“%1$s” ৰ সৈতে মিল থকা কোনো চহৰ নাই</string>
+    <string name="add_city_title">চহৰ যোগ কৰক</string>
+    <string name="field_city_name">চহৰৰ নাম</string>
+    <string name="field_latitude">অক্ষাংশ (−90 ৰ পৰা 90)</string>
+    <string name="field_longitude">দ্ৰাঘিমাংশ (−180 ৰ পৰা 180)</string>
+    <string name="field_timezone">সময় অঞ্চল (যেনে Asia/Kolkata)</string>
+    <string name="error_name">চহৰৰ নাম দিয়ক</string>
+    <string name="error_latitude">−90 আৰু 90 ৰ মাজৰ অক্ষাংশ দিয়ক</string>
+    <string name="error_longitude">−180 আৰু 180 ৰ মাজৰ দ্ৰাঘিমাংশ দিয়ক</string>
+    <string name="error_timezone">পৰামৰ্শৰ পৰা এটা বৈধ সময় অঞ্চল বাছক</string>
+    <string name="action_add">যোগ কৰক</string>
+    <string name="picker_title">তাৰিখ বাছক</string>
+    <string name="picker_today">আজি</string>
+    <string name="u_what_title">চৌঘড়িয়া কি?</string>
+    <string name="u_what_body">চৌঘড়িয়া হৈছে সময় ভাগ কৰাৰ এক পৰম্পৰাগত বৈদিক পদ্ধতি, যাৰ দ্বাৰা যিকোনো কাম আৰম্ভ কৰাৰ শুভ মুহূৰ্ত জনা যায়। সূৰ্যোদয়ৰ পৰা সূৰ্যাস্তলৈকে দিনটোক আঠটা সমান ভাগত আৰু সূৰ্যাস্তৰ পৰা পিছৰ সূৰ্যোদয়লৈকে ৰাতিটোক আৰু আঠটা ভাগত ভগোৱা হয়। প্ৰতিটো ভাগ প্ৰায় চাৰি ঘটি (প্ৰায় 90 মিনিট), সেয়েহে ইয়াৰ নাম: চৌ (চাৰি) + ঘড়িয়া (ঘটি)। ইয়াক চতুৰ্ষ্টিকা মুহূৰ্ত বুলিও কোৱা হয়।</string>
+    <string name="u_calc_title">ইয়াক কেনেকৈ গণনা কৰা হয়?</string>
+    <string name="u_calc_body">চৌঘড়িয়া আপোনাৰ স্থানৰ প্ৰকৃত সূৰ্যোদয় আৰু সূৰ্যাস্তৰ ওপৰত নিৰ্ভৰ কৰে, সেয়েহে প্ৰতিটো ভাগৰ দৈৰ্ঘ্য চহৰ আৰু ঋতুৰ লগত সলনি হয়। এই এপে বাছনি কৰা চহৰৰ সূৰ্যোদয় আৰু সূৰ্যাস্ত গণনা কৰে, দিন আৰু ৰাতিক আঠটাকৈ সমান ভাগত ভগায় আৰু বাৰ অনুসৰি প্ৰতিটো ভাগক তাৰ চৌঘড়িয়া দিয়ে।</string>
+    <string name="u_types_title">সাতটা চৌঘড়িয়া</string>
+    <string name="u_planet">অধিপতি গ্ৰহ: %1$s</string>
+    <string name="u_order_title">চৌঘড়িয়াৰ ক্ৰম</string>
+    <string name="u_order_body">প্ৰতিটো চৌঘড়িয়াৰ এটা অধিপতি গ্ৰহ আছে। দিনৰ প্ৰথম আৰু শেষ চৌঘড়িয়া বাৰৰ অধিপতিৰ – যেনে দেওবাৰে উদ্বেগ (সূৰ্য) আৰু সোমবাৰে অমৃত (চন্দ্ৰ)। বাকী ভাগসমূহ গ্ৰহবোৰৰ এক নিৰ্দিষ্ট চক্ৰীয় ক্ৰমত আহে, আৰু ৰাতিৰ নিজা বেলেগ নিৰ্দিষ্ট ক্ৰম আছে।</string>
+    <string name="u_rahu_title">ৰাহু কাল</string>
+    <string name="u_rahu_body">ৰাহু কাল হৈছে দিনৰ আঠ ভাগৰ এক ভাগ, যাক নতুন কাম আৰম্ভ কৰিবলৈ অশুভ বুলি ধৰা হয়। ইয়াৰ স্থান বাৰ অনুসৰি সলনি হয় (তলৰ তালিকা চাওক)। কোনো শুভ চৌঘড়িয়া ৰাহু কালত পৰিলে বহুতে, বিশেষকৈ দক্ষিণ ভাৰতত, তাক এৰাই চলিবলৈ ভাল পায়।</string>
+    <string name="u_vela_title">বাৰ বেলা, কাল বেলা আৰু কাল ৰাত্ৰি</string>
+    <string name="u_vela_body">বাৰ বেলা আৰু কাল বেলা দিনৰ অংশ আৰু কাল ৰাত্ৰি ৰাতিৰ এটা অংশ, যিবোৰক পৰম্পৰাগতভাৱে শুভ (মাংগলিক) কামৰ বাবে প্ৰতিকূল বুলি ধৰা হয়। ইয়াৰে কোনোটোৰ সৈতে মিলিলে ভাল চৌঘড়িয়াও সাধাৰণতে এৰি দিয়া হয়। ছেটিংছত “ৰাহু কাল আৰু বেলা দেখুৱাওক” অন থাকিলে এপে এইবোৰ সময়ৰ তালিকাত চিহ্নিত কৰে।</string>
+    <string name="u_table_title">বাৰ অনুসৰি সূচী (দিন বা ৰাতিৰ ভাগ, 1–8)</string>
+    <string name="u_table_weekday">বাৰ</string>
+    <string name="u_choose_title">ভাল সময় কেনেকৈ বাছিব</string>
+    <string name="u_choose_body">গুৰুত্বপূৰ্ণ আৰম্ভণিৰ বাবে অমৃত, শুভ আৰু লাভক, আৰু যাত্ৰাৰ বাবে চৰক অগ্ৰাধিকাৰ দিয়ক। শুভ কামৰ বাবে উদ্বেগ, কাল আৰু ৰোগ এৰাই চলক, আৰু ৰাহু কাল, বাৰ বেলা, কাল বেলা বা কাল ৰাত্ৰি চিহ্নিত ভাগো এৰি দিয়ক। বিবাহৰ দৰে ডাঙৰ অনুষ্ঠানৰ বাবে এজন যোগ্য জ্যোতিষীৰ পৰামৰ্শ লওক, যিয়ে তিথি, নক্ষত্ৰ আৰু অন্যান্য বিষয়ো বিবেচনা কৰিব।</string>
+    <string name="u_app_title">এই এপ কেনেকৈ পঢ়িব</string>
+    <string name="u_app_body">সেউজীয়া ভাগ শুভ, ধূসৰ সাধাৰণ আৰু ৰঙা অশুভ। “এতিয়া” লিখা উজ্জ্বল শাৰীটো চলি থকা চৌঘড়িয়া, আৰু ওপৰৰ বেনাৰে ই শেষ হোৱালৈকে কাউণ্টডাউন দেখুৱায়। আন দিন চাবলৈ কাঁড় চিহ্ন বা বাৰৰ টেব, যিকোনো তাৰিখ বাছিবলৈ কেলেণ্ডাৰ আইকন আৰু স্থান সলনি কৰিবলৈ চহৰৰ পটি ব্যৱহাৰ কৰক।</string>
+    <string name="u_disclaimer_title">অনুগ্ৰহ কৰি মন কৰক</string>
+    <string name="u_disclaimer_body">চৌঘড়িয়া পৰম্পৰাগত বিশ্বাসৰ অংশ। সময়বোৰ জ্যোতিৰ্বিজ্ঞানৰ ভিত্তিত গণনা কৰা হয় আৰু সাধাৰণতে প্ৰায় এক মিনিটলৈকে সঠিক, কিন্তু এইবোৰ কেৱল সাধাৰণ দিশনিৰ্দেশনাৰ বাবে।</string>
+    <string name="about_version">সংস্কৰণ %1$s (%2$s)</string>
+    <string name="about_developer">%1$s ৰ দ্বাৰা নিৰ্মিত</string>
+    <string name="about_app_title">এই এপৰ বিষয়ে</string>
+    <string name="about_app_body">চৌঘড়িয়াই যিকোনো চহৰৰ স্থানীয় সূৰ্যোদয় আৰু সূৰ্যাস্তৰ ভিত্তিত দিন আৰু ৰাতিৰ শুভ আৰু অশুভ সময় দেখুৱায়। ই ৰাহু কাল, বাৰ বেলা, কাল বেলা আৰু কাল ৰাত্ৰিও চিহ্নিত কৰে আৰু চলি থকা চৌঘড়িয়াৰ লাইভ কাউণ্টডাউন দেখুৱায়।</string>
+    <string name="about_features_title">বৈশিষ্ট্য</string>
+    <string-array name="about_features">
+        <item>যিকোনো তাৰিখৰ দিন আৰু ৰাতিৰ চৌঘড়িয়া</item>
+        <item>লাইভ কাউণ্টডাউনৰ সৈতে চলি থকা চৌঘড়িয়া</item>
+        <item>ৰাহু কাল, বাৰ বেলা, কাল বেলা আৰু কাল ৰাত্ৰিৰ চিহ্ন</item>
+        <item>ভাৰত আৰু বিশ্বৰ চহৰ, লগতে আপোনাৰ নিজা স্থান</item>
+        <item>ইংৰাজী আৰু 22টা ভাৰতীয় ভাষা</item>
+        <item>12 বা 24 ঘণ্টাৰ ঘড়ী, লাইট আৰু ডাৰ্ক থীম</item>
+        <item>সম্পূৰ্ণ অফলাইনত কাম কৰে</item>
+    </string-array>
+    <string name="about_calc_title">সময় কেনেকৈ গণনা কৰা হয়</string>
+    <string name="about_calc_body">সূৰ্যোদয় আৰু সূৰ্যাস্ত আপোনাৰ ডিভাইচতে মানক জ্যোতিৰ্বৈজ্ঞানিক সমীকৰণ (NOAA সৌৰ অৱস্থান এলগৰিদম) ৰে, চহৰৰ অক্ষাংশ, দ্ৰাঘিমাংশ আৰু সময় অঞ্চল, ডে’লাইট ছেভিং সহ, ব্যৱহাৰ কৰি গণনা কৰা হয়। সূৰ্যৰ ওপৰৰ দাঁতি নে কেন্দ্ৰ দিগন্তত পোৱাৰ মুহূৰ্তক সূৰ্যোদয় ধৰা হ’ব, সেয়া ছেটিংছত বাছিব পাৰে।</string>
+    <string name="about_privacy_title">গোপনীয়তা</string>
+    <string name="about_privacy_body">চৌঘড়িয়াৰ বাবে কোনো একাউণ্ট নালাগে। এপটো বিনামূলীয়া ৰাখিবলৈ ইয়াত Google AdMob-ৰ বিজ্ঞাপন দেখুওৱা হয় আৰু ব্যৱহাৰ, ক্ৰেশ্ব, বিজ্ঞাপনৰ কাৰ্যক্ষমতা আৰু মানুহে এপটো কেনেকৈ বিচাৰি পায় সেয়া জুখিবলৈ Google Firebase আৰু AppsFlyer ব্যৱহাৰ কৰা হয়। এই সেৱাসমূহে আপোনাৰ ডিভাইচৰ বিজ্ঞাপন আইডি, আপোনাৰ IP ঠিকনাৰ পৰা আনুমানিক অৱস্থান আৰু ব্যৱহাৰৰ ডেটা প্ৰক্ৰিয়া কৰিব পাৰে। আপোনাৰ চহৰ আৰু ছেটিংছ আপোনাৰ ডিভাইচতে থাকে। আইন অনুসৰি প্ৰয়োজন হলে আপুনি ছেটিংছ → গোপনীয়তাৰ বিকল্পত আপোনাৰ পছন্দ সলনি কৰিব পাৰে।</string>
+    <string name="about_disclaimer_title">দায়বদ্ধতা অস্বীকাৰ</string>
+    <string name="about_disclaimer_body">চৌঘড়িয়াৰ সময় পৰম্পৰাগত বিশ্বাসৰ ওপৰত আধাৰিত আৰু কেৱল সাধাৰণ তথ্যৰ বাবে দিয়া হৈছে। গুৰুত্বপূৰ্ণ সিদ্ধান্ত লোৱাৰ আগতে নিজৰ বিবেচনা ব্যৱহাৰ কৰক বা এজন বিশেষজ্ঞৰ পৰামৰ্শ লওক।</string>
+    <string name="about_contact_title">যোগাযোগ আৰু সহায়</string>
+    <string name="about_email">আমাক ইমেইল কৰক</string>
+    <string name="about_rate">Google Play ত ৰেটিং দিয়ক</string>
+    <string name="about_share">বন্ধুৰ সৈতে শ্বেয়াৰ কৰক</string>
+    <string name="about_more_apps">%1$s ৰ অধিক এপ</string>
+    <string name="about_licenses_title">মুক্ত উৎসৰ ছফ্টৱেৰ</string>
+    <string name="about_licenses_body">Google ৰ Jetpack Compose, AndroidX আৰু Material Design আইকনেৰে নিৰ্মিত, যিবোৰ Apache License 2.0 ৰ অধীনত অনুজ্ঞাপ্ৰাপ্ত।</string>
+    <string name="about_copyright">© %1$s %2$s. সৰ্বস্বত্ব সংৰক্ষিত।</string>
+    <string name="places_section">ভাৰতৰ ঠাইসমূহ</string>
+    <string name="places_more">%2$s টাৰ ভিতৰত %1$s টা ঠাই দেখুওৱা হৈছে। অধিক আখৰ লিখক বা ৰাজ্য বা জিলা যোগ কৰক, যেনে “Rampur Bareilly”।</string>
+    <string name="places_loading">ভাৰতৰ ঠাই বিচৰা হৈছে…</string>
+    <string name="add_city_nearest">ওচৰৰ ঠাই: %1$s (%2$s কিমি)</string>
+    <string name="add_city_tz_auto">সময় অঞ্চল স্বয়ংক্ৰিয়ভাৱে চিনাক্ত কৰা হ’ল: %1$s</string>
+    <string name="add_city_tz_mismatch">এই সময় অঞ্চলটো এই স্থানাংকৰ স্থানীয় সৌৰ সময়তকৈ %1$s ঘণ্টা বেলেগ। অনুগ্ৰহ কৰি দ্ৰাঘিমাংশ আৰু সময় অঞ্চল পৰীক্ষা কৰক।</string>
+    <string name="add_city_outside_india">এই স্থানাংকবোৰ ভাৰতৰ বাহিৰত, কিন্তু সময় অঞ্চল ভাৰতীয় মান সময়।</string>
+    <string name="error_zero_coordinates">অক্ষাংশ 0, দ্ৰাঘিমাংশ 0 সাগৰত। সঠিক স্থানাংক দিয়ক।</string>
+    <string name="about_data_title">ঠাইৰ তথ্য</string>
+    <string name="about_data_body">ভাৰতৰ ঠাইসমূহৰ নাম, জিলা, ৰাজ্য আৰু স্থানাংক GeoNames (www.geonames.org)ৰ পৰা লোৱা হৈছে, যিবোৰ Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0)ৰ অধীনত অনুজ্ঞাপ্ৰাপ্ত। তথ্যখিনি অফলাইন ব্যৱহাৰৰ বাবে বাছনি কৰি ৰূপান্তৰ কৰা হৈছে। GeoNames-এ ইয়াক কোনো ৱাৰেণ্টি নোহোৱাকৈ “যেনেকৈ আছে তেনেকৈ” দিয়ে।</string>
+    <string name="title_gps_location">GPS অৱস্থান</string>
+    <string name="choose_from_title">ইয়াৰ পৰা বাছক</string>
+    <string name="choose_manually">নিজে (পৰামৰ্শ দিয়া)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">চহৰ</string>
+    <string name="gps_field_state">ৰাজ্য</string>
+    <string name="gps_field_country">দেশ</string>
+    <string name="gps_field_latitude">অক্ষাংশ</string>
+    <string name="gps_field_longitude">দ্ৰাঘিমাংশ</string>
+    <string name="gps_field_timezone">সময় অঞ্চল (Olson)</string>
+    <string name="gps_field_elevation">উচ্চতা</string>
+    <string name="gps_field_offset">সময় অঞ্চলৰ পাৰ্থক্য</string>
+    <string name="action_save">ছেভ কৰক</string>
+    <string name="gps_fetching">GPS অৱস্থান অনা হৈছে…</string>
+    <string name="gps_permission_required">GPS ৰে আপোনাৰ স্থানাংক বিচাৰিবলৈ অৱস্থানৰ অনুমতি লাগে।</string>
+    <string name="gps_location_disabled">ডিভাইচৰ অৱস্থান (GPS) বন্ধ। ইয়াক অন কৰক বা তলত বিৱৰণ দিয়ক।</string>
+    <string name="gps_unavailable">GPS অৱস্থান পোৱা নগ’ল। পুনৰ চেষ্টা কৰক বা তলত বিৱৰণ দিয়ক।</string>
+    <string name="gps_enable_location">GPS অন কৰক</string>
+    <string name="gps_retry">GPS পুনৰ চেষ্টা</string>
+    <string name="gps_grant_permission">GPS ৰ অনুমতি দিয়ক</string>
+    <string name="gps_error_city">চহৰৰ নাম দিয়ক</string>
+    <string name="gps_error_coords">সঠিক আৰু শূন্য নোহোৱা স্থানাংক দিয়ক</string>
+    <string name="global_cities_section">বিশ্বজোৰা সন্ধান</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">আৰম্ভ কৰক</string>
+    <string name="onb_continue">আগবাঢ়ক</string>
+    <string name="onb_finish">চোঘড়িয়া ব্যৱহাৰ কৰক</string>
+    <string name="onb_welcome_sample_title">দৈনিক মুহূৰ্ত আৰু সময়</string>
+    <string name="onb_feat_timings_title">সঠিক সৌৰ সময় আৰু লাইভ টাইমাৰ</string>
+    <string name="onb_feat_timings_desc">অফলাইন NOAA সূৰ্যোদয়-সূৰ্যাস্তৰ সৈতে দিন-ৰাতি চোঘড়িয়া, ৰাহু কাল আৰু বেলাই।</string>
+    <string name="onb_feat_lang_title">২৩টা ভাষা, তাৎক্ষণিক সলনি</string>
+    <string name="onb_feat_lang_desc">ইংৰাজী আৰু ২২টা ভাৰতীয় ভাষাত লগে লগে সলনি হয়।</string>
+    <string name="onb_feat_city_title">ভাৰতৰ অফলাইন চহৰ আৰু GPS</string>
+    <string name="onb_feat_city_desc">৫,০০,০০০+ ভাৰতীয় চহৰ-গাঁও অফলাইন আৰু স্মাৰ্ট GPS চিনাক্তকৰণ।</string>
+    <string name="onb_lang_title">আপোনাৰ ভাষা বাছনি কৰক</string>
+    <string name="onb_lang_subtitle">আপোনাৰ পচন্দৰ ভাষা বাছক। সমগ্ৰ এপত তৎক্ষণাত প্ৰয়োগ হয়।</string>
+    <string name="onb_lang_search_hint">ভাষা বিচাৰক…</string>
+    <string name="onb_lang_no_results">“%1$s” ৰ সৈতে মিল থকা ভাষা নাই</string>
+    <string name="onb_city_title">আপোনাৰ চহৰ বাছনি কৰক</string>
+    <string name="onb_city_subtitle">স্বয়ংক্ৰিয়ভাৱে চহৰ চিনাক্ত কৰিবলৈ অৱস্থানৰ অনুমতি দিয়ক, নহ\'লে মুম্বাই বাছিবলৈ নাকচ কৰক।</string>
+    <string name="onb_city_detecting">মবাইল অৱস্থানৰ পৰা আপোনাৰ চহৰ চিনাক্ত কৰা হৈছে…</string>
+    <string name="onb_city_detected_badge">মবাইল অৱস্থানৰ দ্বাৰা চিনাক্ত</string>
+    <string name="onb_city_default_badge">ডিফল্ট চহৰ নিৰ্বাচিত</string>
+    <string name="onb_city_manual_badge">নিৰ্বাচিত চহৰ</string>
+    <string name="onb_city_denied_note">অৱস্থান অনুমতি নাকচ কৰা হ\'ল — মুম্বাই, ভাৰত স্বয়ংক্ৰিয়ভাৱে নিৰ্বাচন কৰা হ\'ল।</string>
+    <string name="onb_city_gps_off_note">মবাইল GPS বন্ধ বা অনুপলব্ধ — মুম্বাই, ভাৰত ডিফল্ট হিচাপে নিৰ্বাচিত।</string>
+    <string name="onb_city_allow_btn">অৱস্থান অনুমতি দিয়ক</string>
+    <string name="onb_city_manual_toggle">নিজে চহৰ বাছনি কৰক</string>
+    <string name="onb_city_hide_manual">সন্ধান লুকুৱাওক</string>
+</resources>

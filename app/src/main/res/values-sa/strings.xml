@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sanskrit -->
+<resources>
+    <string name="app_name">चौघडिया</string>
+    <string name="app_tagline">प्रतिदिनं शुभमुहूर्ताः</string>
+    <string name="title_settings">विन्यासाः</string>
+    <string name="title_city_search">नगरं चिनोतु</string>
+    <string name="title_understand">चौघडियाबोधः</string>
+    <string name="title_about">अनुप्रयोगविषये</string>
+    <string name="drawer_home">अद्यतनं चौघडिया</string>
+    <string name="drawer_like">चौघडिया रोचते</string>
+    <string name="drawer_share">चौघडिया विभजतु</string>
+    <string name="drawer_rate">चौघडियायै मूल्याङ्कनं ददातु</string>
+    <string name="drawer_feedback">प्रतिक्रियां प्रेषयतु</string>
+    <string name="drawer_more_apps">अन्ये अनुप्रयोगाः</string>
+    <string name="drawer_version">संस्करणम् %1$s</string>
+    <string name="menu_settings">विन्यासाः</string>
+    <string name="menu_today">अद्य गच्छतु</string>
+    <string name="menu_choose_date">दिनाङ्कं चिनोतु</string>
+    <string name="menu_change_city">नगरं परिवर्तयतु</string>
+    <string name="menu_understand">चौघडियाबोधः</string>
+    <string name="menu_share">अनुप्रयोगं विभजतु</string>
+    <string name="menu_exit">निर्गच्छतु</string>
+    <string name="cd_open_menu">मार्गसूचीं उद्घाटयतु</string>
+    <string name="cd_back">पृष्ठतः</string>
+    <string name="cd_more">अधिकविकल्पाः</string>
+    <string name="cd_choose_date">दिनाङ्कं चिनोतु</string>
+    <string name="cd_previous_day">पूर्वदिनम्</string>
+    <string name="cd_next_day">अग्रिमदिनम्</string>
+    <string name="cd_clear">मार्जयतु</string>
+    <string name="cd_selected">चितम्</string>
+    <string name="cd_delete_city">%1$s अपाकरोतु</string>
+    <string name="cd_scroll_list">उपरि अधः वा सरतु</string>
+    <string name="cd_app_logo">चौघडियाचिह्नम्</string>
+    <string name="like_title">चौघडिया रोचते वा?</string>
+    <string name="like_message">अनुप्रयोगस्य उपयोगाय धन्यवादाः! एकं मूल्याङ्कनं विभजनं वा अधिकजनान् एतत् अन्वेष्टुं साहाय्यं करोति।</string>
+    <string name="like_rate">इदानीं मूल्याङ्कनं ददातु</string>
+    <string name="like_share">विभजतु</string>
+    <string name="like_later">इदानीं न</string>
+    <string name="share_message">%1$s – भवतः नगरस्य दैनिकचौघडिया, राहुकालः वेलासमयाः च। अवतारयतु: %2$s</string>
+    <string name="share_chooser_title">अनेन विभजतु</string>
+    <string name="feedback_subject">%1$s प्रतिक्रिया (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nयन्त्रम्: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">एतत् कार्यं पूरयितुं कोऽपि अनुप्रयोगः न लब्धः</string>
+    <string name="day_choghadiya">दिवाचौघडिया</string>
+    <string name="night_choghadiya">रात्रिचौघडिया</string>
+    <string name="sunrise_at">सूर्योदयः %1$s</string>
+    <string name="sunset_at">सूर्यास्तः %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">इदानीम्</string>
+    <string name="rahu_kaal">राहुकालः</string>
+    <string name="vela_vaar">वारवेला</string>
+    <string name="vela_kaal">कालवेला</string>
+    <string name="vela_kaal_ratri">कालरात्रिः</string>
+    <string name="polar_message">अस्मिन् दिनाङ्के %1$s इत्यत्र सूर्योदयः सूर्यास्तः वा न भवति, अतः चौघडियागणना न शक्या।</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">टिप्पण्यः</string>
+    <string name="note_timezone">सर्वे समयाः %1$s (%2$s) इत्यस्य स्थानीयसमयानुसारं सन्ति, यत्र प्रयोज्यं तत्र दिवाप्रकाशसंरक्षणानुसारं समायोजिताः।</string>
+    <string name="note_sunrise">चौघडियादिनं सूर्योदये आरभ्य अर्धरात्रिम् अतीत्य अग्रिमसूर्योदयपर्यन्तं प्रवर्तते।</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">सर्वश्रेष्ठम्</string>
+    <string name="quality_good">उत्तमम्</string>
+    <string name="quality_gain">लाभप्रदम्</string>
+    <string name="quality_neutral">सामान्यम्</string>
+    <string name="quality_bad">अधमम्</string>
+    <string name="quality_loss">हानिकरम्</string>
+    <string name="quality_evil">अनिष्टम्</string>
+    <string name="chog_amrit">अमृतम्</string>
+    <string name="chog_shubh">शुभम्</string>
+    <string name="chog_labh">लाभः</string>
+    <string name="chog_char">चरम्</string>
+    <string name="chog_udveg">उद्वेगः</string>
+    <string name="chog_kaal">कालः</string>
+    <string name="chog_rog">रोगः</string>
+    <string name="planet_sun">सूर्यः</string>
+    <string name="planet_moon">चन्द्रः</string>
+    <string name="planet_mars">मङ्गलः</string>
+    <string name="planet_mercury">बुधः</string>
+    <string name="planet_jupiter">गुरुः (बृहस्पतिः)</string>
+    <string name="planet_venus">शुक्रः</string>
+    <string name="planet_saturn">शनिः</string>
+    <string name="meaning_amrit">सर्वोत्तमः कालः, सर्वविधशुभकार्येभ्यः उचितः।</string>
+    <string name="meaning_shubh">उत्सवाय, विवाहाय, धार्मिकानुष्ठानाय च उत्तमः।</string>
+    <string name="meaning_labh">वाणिज्यस्य, अध्ययनस्य, नवकौशलशिक्षणस्य वा आरम्भाय उत्तमः।</string>
+    <string name="meaning_char">यात्रायै गमनागमनयुक्तकार्येभ्यः च उचितः।</string>
+    <string name="meaning_udveg">प्रायः शुभकार्ये परिहीयते; राजकार्येभ्यः उचितः इति मन्यते।</string>
+    <string name="meaning_kaal">शुभकार्ये परिहीयते; परम्परया धनसञ्चयकार्यैः सम्बद्धः।</string>
+    <string name="meaning_rog">शुभकार्ये परिहीयते; परम्परया विवादनिवारणेन स्पर्धया च सम्बद्धः।</string>
+    <string-array name="weekdays_short">
+        <item>रवि</item>
+        <item>सोम</item>
+        <item>मङ्गल</item>
+        <item>बुध</item>
+        <item>गुरु</item>
+        <item>शुक्र</item>
+        <item>शनि</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>रविवासरः</item>
+        <item>सोमवासरः</item>
+        <item>मङ्गलवासरः</item>
+        <item>बुधवासरः</item>
+        <item>गुरुवासरः</item>
+        <item>शुक्रवासरः</item>
+        <item>शनिवासरः</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>र</item>
+        <item>सो</item>
+        <item>मं</item>
+        <item>बु</item>
+        <item>गु</item>
+        <item>शु</item>
+        <item>श</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>जनवरी</item>
+        <item>फरवरी</item>
+        <item>मार्च</item>
+        <item>अप्रैल</item>
+        <item>मई</item>
+        <item>जून</item>
+        <item>जुलाई</item>
+        <item>अगस्त</item>
+        <item>सितम्बर</item>
+        <item>अक्तूबर</item>
+        <item>नवम्बर</item>
+        <item>दिसम्बर</item>
+    </string-array>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_device">यन्त्रभाषा</string>
+    <string name="settings_theme">वर्णविन्यासः</string>
+    <string name="theme_system">यन्त्रानुसारम्</string>
+    <string name="theme_light">पारम्परिकः</string>
+    <string name="theme_dark">तमः</string>
+    <string name="theme_red">रक्तम्</string>
+    <string name="theme_green">हरितम्</string>
+    <string name="theme_blue">नीलम्</string>
+    <string name="settings_muhurat_icon">चौघडियामुहूर्तचिह्नम्</string>
+    <string name="icon_traditional">पारम्परिकम्</string>
+    <string name="icon_modern">आधुनिकम्</string>
+    <string name="settings_clock">घटिकाप्रारूपम्</string>
+    <string name="clock_24">24 होराः</string>
+    <string name="clock_12">12 होराः</string>
+    <string name="settings_sunrise">सूर्योदयपरिभाषा</string>
+    <string name="sunrise_upper">खगोलीयम्</string>
+    <string name="sunrise_centre">हिन्दू</string>
+    <string name="settings_show_rahu">राहुकालं वेलां च दर्शयतु</string>
+    <string name="settings_show_rahu_on">आम्</string>
+    <string name="settings_show_rahu_off">न</string>
+    <string name="settings_city">नगरम्</string>
+    <string name="settings_add_city">नूतनं नगरं योजयतु</string>
+    <string name="settings_add_city_sub">अक्षांशं देशान्तरं समयक्षेत्रं च लिखतु</string>
+    <string name="settings_privacy_choices">गोपनीयताविकल्पाः</string>
+    <string name="settings_privacy_choices_sub">विज्ञापन-दत्तांश-सम्मतिं प्रबन्धयतु</string>
+    <string name="dialog_cancel">निरस्यतु</string>
+    <string name="dialog_ok">अस्तु</string>
+    <string name="search_hint">नगरम् अन्विष्यतु</string>
+    <string name="my_cities">मम नगराणि</string>
+    <string name="all_cities">सर्वाणि नगराणि</string>
+    <string name="no_results">“%1$s” इत्यनेन तुल्यं नगरं नास्ति</string>
+    <string name="add_city_title">नगरं योजयतु</string>
+    <string name="field_city_name">नगरनाम</string>
+    <string name="field_latitude">अक्षांशः (−90 तः 90)</string>
+    <string name="field_longitude">देशान्तरम् (−180 तः 180)</string>
+    <string name="field_timezone">समयक्षेत्रम् (यथा Asia/Kolkata)</string>
+    <string name="error_name">नगरनाम लिखतु</string>
+    <string name="error_latitude">−90 तः 90 पर्यन्तम् अक्षांशं लिखतु</string>
+    <string name="error_longitude">−180 तः 180 पर्यन्तं देशान्तरं लिखतु</string>
+    <string name="error_timezone">सूचनाभ्यः मान्यं समयक्षेत्रं चिनोतु</string>
+    <string name="action_add">योजयतु</string>
+    <string name="picker_title">दिनाङ्कं चिनोतु</string>
+    <string name="picker_today">अद्य</string>
+    <string name="u_what_title">चौघडिया किम्?</string>
+    <string name="u_what_body">चौघडिया कालविभाजनस्य पारम्परिकी वैदिकी पद्धतिः, यया कस्यापि कार्यस्य आरम्भाय शुभमुहूर्तः ज्ञायते। सूर्योदयात् सूर्यास्तपर्यन्तं दिनम् अष्टसु समभागेषु, सूर्यास्तात् अग्रिमसूर्योदयपर्यन्तं रात्रिः अपि अष्टसु भागेषु विभज्यते। प्रत्येकः भागः प्रायः चतस्रः घटिकाः (प्रायः 90 निमेषाः) भवति, अतः नाम: चौ (चत्वारि) + घडिया (घटिका)। एषः चतुर्ष्टिकामुहूर्तः इत्यपि उच्यते।</string>
+    <string name="u_calc_title">कथं गण्यते?</string>
+    <string name="u_calc_body">चौघडिया भवतः स्थानस्य वास्तविकसूर्योदयास्तयोः आश्रिता, अतः प्रत्येकभागस्य दैर्घ्यं नगरेण ऋतुना च परिवर्तते। अयम् अनुप्रयोगः चितनगरस्य सूर्योदयास्तौ गणयित्वा दिनं रात्रिं च अष्टसु अष्टसु समभागेषु विभज्य वासरानुसारं प्रत्येकभागाय तस्य चौघडियां ददाति।</string>
+    <string name="u_types_title">सप्त चौघडियाः</string>
+    <string name="u_planet">अधिपतिग्रहः: %1$s</string>
+    <string name="u_order_title">चौघडियाक्रमः</string>
+    <string name="u_order_body">प्रत्येकस्याः चौघडियायाः एकः अधिपतिग्रहः अस्ति। दिनस्य प्रथमा अन्तिमा च चौघडिया वासराधिपतेः भवति – यथा रविवासरे उद्वेगः (सूर्यः), सोमवासरे अमृतम् (चन्द्रः)। अवशिष्टाः भागाः ग्रहाणां निश्चिते चक्रीयक्रमे आगच्छन्ति, रात्रेः च स्वकीयः पृथक् निश्चितक्रमः अस्ति।</string>
+    <string name="u_rahu_title">राहुकालः</string>
+    <string name="u_rahu_body">राहुकालः दिनस्य अष्टमांशः, यः नूतनकार्यारम्भाय अशुभः मन्यते। तस्य स्थानं वासरानुसारं परिवर्तते (अधः सारणीं पश्यतु)। यदि शुभचौघडिया राहुकाले पतति, तर्हि बहवः, विशेषतः दक्षिणभारते, तां परिहरन्ति।</string>
+    <string name="u_vela_title">वारवेला, कालवेला, कालरात्रिः च</string>
+    <string name="u_vela_body">वारवेला कालवेला च दिनस्य भागौ, कालरात्रिः रात्रेः एकः भागः; एते परम्परया शुभ (माङ्गलिक) कार्येभ्यः प्रतिकूलाः मन्यन्ते। एतेषु केनचित् सह मिलिता उत्तमा चौघडिया अपि प्रायः त्यज्यते। विन्यासेषु “राहुकालं वेलां च दर्शयतु” सक्रियं चेत् अनुप्रयोगः एतान् समयसूच्यां चिह्नयति।</string>
+    <string name="u_table_title">वासरानुसारं सन्दर्भः (दिनस्य रात्रेः वा भागः, 1–8)</string>
+    <string name="u_table_weekday">वासरः</string>
+    <string name="u_choose_title">उत्तमकालः कथं चेतव्यः</string>
+    <string name="u_choose_body">महत्त्वपूर्णारम्भाय अमृतं शुभं लाभं च, यात्रायै चरं च प्राधान्येन स्वीकरोतु। शुभकार्येभ्यः उद्वेगं कालं रोगं च परिहरतु, राहुकालः वारवेला कालवेला कालरात्रिः वा इति चिह्नितान् भागान् अपि त्यजतु। विवाहादिमहोत्सवेभ्यः योग्यं ज्योतिषिणं पृच्छतु, यः तिथिं नक्षत्रम् अन्यविषयान् च अपि विचारयिष्यति।</string>
+    <string name="u_app_title">अनुप्रयोगः कथं पठनीयः</string>
+    <string name="u_app_body">हरिताः भागाः शुभाः, धूसराः सामान्याः, रक्ताः अशुभाः। “इदानीम्” इति चिह्निता प्रकाशिता पङ्क्तिः प्रवर्तमाना चौघडिया, उपरितनं पताकाफलकं तस्याः समाप्तिपर्यन्तं विपरीतगणनां दर्शयति। अन्यदिनानि द्रष्टुं बाणान् वासरपत्रिकाः वा, कमपि दिनाङ्कं चेतुं पञ्चाङ्गचिह्नं, स्थानपरिवर्तनाय नगरपट्टिकां च उपयुनक्तु।</string>
+    <string name="u_disclaimer_title">कृपया ध्यातव्यम्</string>
+    <string name="u_disclaimer_body">चौघडिया पारम्परिकविश्वासस्य अंशः। समयाः खगोलशास्त्रानुसारं गण्यन्ते प्रायः एकनिमेषपर्यन्तं शुद्धाः च, परन्तु एते केवलं सामान्यमार्गदर्शनाय।</string>
+    <string name="about_version">संस्करणम् %1$s (%2$s)</string>
+    <string name="about_developer">%1$s द्वारा निर्मितम्</string>
+    <string name="about_app_title">अस्य अनुप्रयोगस्य विषये</string>
+    <string name="about_app_body">चौघडिया कस्यापि नगरस्य स्थानीयसूर्योदयास्तयोः आधारेण दिनस्य रात्रेः च शुभाशुभकालान् दर्शयति। एषः राहुकालं वारवेलां कालवेलां कालरात्रिं च चिह्नयति, प्रवर्तमानचौघडियायाः सजीवविपरीतगणनां च दर्शयति।</string>
+    <string name="about_features_title">विशेषताः</string>
+    <string-array name="about_features">
+        <item>कस्यापि दिनाङ्कस्य दिवारात्रिचौघडिया</item>
+        <item>सजीवविपरीतगणनया सह प्रवर्तमाना चौघडिया</item>
+        <item>राहुकाल-वारवेला-कालवेला-कालरात्रिचिह्नानि</item>
+        <item>भारतस्य विश्वस्य च नगराणि, भवतः स्वस्थानानि च</item>
+        <item>आङ्ग्लभाषा 22 भारतीयभाषाः च</item>
+        <item>12 अथवा 24 होरात्मिका घटिका, प्रकाशः तमः च वर्णविन्यासौ</item>
+        <item>पूर्णतया अन्तर्जालं विना कार्यं करोति</item>
+    </string-array>
+    <string name="about_calc_title">समयाः कथं गण्यन्ते</string>
+    <string name="about_calc_body">सूर्योदयास्तौ भवतः यन्त्रे एव मानकखगोलसमीकरणैः (NOAA सौरस्थितिविधिः) नगरस्य अक्षांशं देशान्तरं समयक्षेत्रं च, दिवाप्रकाशसंरक्षणसहितम्, उपयुज्य गण्येते। सूर्यस्य उपरितनप्रान्तः केन्द्रं वा क्षितिजं प्राप्नोति इति क्षणः सूर्योदयः मन्तव्यः इति विन्यासेषु चेतुं शक्यते।</string>
+    <string name="about_privacy_title">गोपनीयता</string>
+    <string name="about_privacy_body">चौघडियायै खातं न आवश्यकम्। अनुप्रयोगं निःशुल्कं रक्षितुम् अत्र Google AdMob इत्यस्य विज्ञापनानि प्रदर्श्यन्ते, उपयोगः, दोषाः, विज्ञापनप्रदर्शनं, जनाः अनुप्रयोगं कथं प्राप्नुवन्ति इति च मातुं Google Firebase तथा AppsFlyer उपयुज्येते। एताः सेवाः भवतः यन्त्रस्य विज्ञापन-ID, भवतः IP-सङ्केतात् अनुमानितं स्थानम्, उपयोगदत्तांशं च संसाधयितुं शक्नुवन्ति। भवतः नगराणि विन्यासाः च भवतः यन्त्रे एव तिष्ठन्ति। यत्र विधिना आवश्यकम्, तत्र विन्यासाः → गोपनीयताविकल्पाः इत्यत्र स्वचयनानि परिवर्तयितुं शक्नोति।</string>
+    <string name="about_disclaimer_title">अस्वीकरणम्</string>
+    <string name="about_disclaimer_body">चौघडियासमयाः पारम्परिकविश्वासेषु आधारिताः केवलं सामान्यसूचनायै प्रदत्ताः च। महत्त्वपूर्णनिर्णयात् पूर्वं स्वविवेकम् उपयुनक्तु विशेषज्ञं वा पृच्छतु।</string>
+    <string name="about_contact_title">सम्पर्कः साहाय्यं च</string>
+    <string name="about_email">अस्मभ्यम् ईमेल् प्रेषयतु</string>
+    <string name="about_rate">Google Play इत्यत्र मूल्याङ्कनं ददातु</string>
+    <string name="about_share">मित्रैः सह विभजतु</string>
+    <string name="about_more_apps">%1$s इत्यस्य अन्ये अनुप्रयोगाः</string>
+    <string name="about_licenses_title">मुक्तस्रोततन्त्रांशः</string>
+    <string name="about_licenses_body">Google इत्यस्य Jetpack Compose, AndroidX, Material Design चिह्नैः निर्मितम्, यानि Apache License 2.0 अन्तर्गतम् अनुज्ञापितानि।</string>
+    <string name="about_copyright">© %1$s %2$s. सर्वाधिकाराः सुरक्षिताः।</string>
+    <string name="places_section">भारतस्य स्थानानि</string>
+    <string name="places_more">%2$s मध्ये %1$s स्थानानि दर्श्यन्ते। अधिकवर्णान् लिखतु, अथवा राज्यं मण्डलं वा योजयतु, यथा “Rampur Bareilly”।</string>
+    <string name="places_loading">भारतस्य स्थानानि अन्विष्यन्ते…</string>
+    <string name="add_city_nearest">समीपतमं स्थानम्: %1$s (%2$s कि.मी.)</string>
+    <string name="add_city_tz_auto">समयक्षेत्रं स्वयमेव ज्ञातम्: %1$s</string>
+    <string name="add_city_tz_mismatch">इदं समयक्षेत्रम् एतेषां निर्देशाङ्कानां स्थानीयसौरसमयात् %1$s होराभिः भिन्नम्। कृपया देशान्तरं समयक्षेत्रं च परीक्षताम्।</string>
+    <string name="add_city_outside_india">एते निर्देशाङ्काः भारतात् बहिः सन्ति, परन्तु समयक्षेत्रं भारतीयमानकसमयः अस्ति।</string>
+    <string name="error_zero_coordinates">अक्षांशः 0, देशान्तरम् 0 समुद्रे अस्ति। शुद्धनिर्देशाङ्कान् लिखतु।</string>
+    <string name="about_data_title">स्थानदत्तांशः</string>
+    <string name="about_data_body">भारतस्य स्थानानां नामानि, मण्डलानि, राज्यानि, निर्देशाङ्काः च GeoNames (www.geonames.org) इत्यस्मात् गृहीताः, ये Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) अन्तर्गतम् अनुज्ञापिताः। दत्तांशः अन्तर्जालं विना उपयोगाय चित्वा परिवर्तितः। GeoNames एतं किमपि प्रत्याभूतिं विना “यथास्थितम्” ददाति।</string>
+    <string name="title_gps_location">GPS स्थानम्</string>
+    <string name="choose_from_title">अस्मात् चिनोतु</string>
+    <string name="choose_manually">स्वयम् (अनुशंसितम्)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">नगरम्</string>
+    <string name="gps_field_state">राज्यम्</string>
+    <string name="gps_field_country">देशः</string>
+    <string name="gps_field_latitude">अक्षांशः</string>
+    <string name="gps_field_longitude">देशान्तरम्</string>
+    <string name="gps_field_timezone">समयक्षेत्रम् (Olson)</string>
+    <string name="gps_field_elevation">उच्चता</string>
+    <string name="gps_field_offset">समयक्षेत्रान्तरम्</string>
+    <string name="action_save">रक्षतु</string>
+    <string name="gps_fetching">GPS स्थानं प्राप्यते…</string>
+    <string name="gps_permission_required">GPS द्वारा भवतः निर्देशाङ्कान् ज्ञातुं स्थानानुमतिः आवश्यकी।</string>
+    <string name="gps_location_disabled">यन्त्रस्थानम् (GPS) निष्क्रियम् अस्ति। तत् सक्रियं करोतु अधः विवरणं वा लिखतु।</string>
+    <string name="gps_unavailable">GPS स्थानं न ज्ञातम्। पुनः प्रयततु अधः विवरणं वा लिखतु।</string>
+    <string name="gps_enable_location">GPS सक्रियं करोतु</string>
+    <string name="gps_retry">GPS पुनः प्रयततु</string>
+    <string name="gps_grant_permission">GPS अनुमन्यताम्</string>
+    <string name="gps_error_city">नगरनाम लिखतु</string>
+    <string name="gps_error_coords">शुद्धान् शून्येतरान् निर्देशाङ्कान् लिखतु</string>
+    <string name="global_cities_section">वैश्विकान्वेषणम्</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">आरभताम्</string>
+    <string name="onb_continue">अग्रसरतु</string>
+    <string name="onb_finish">चोघडियाम् आरभताम्</string>
+    <string name="onb_welcome_sample_title">दैनिकं मुहूर्तं समयश्च</string>
+    <string name="onb_feat_timings_title">शुद्धः सौरसमयः प्रत्यक्षकालगणकश्च</string>
+    <string name="onb_feat_timings_desc">अन्तर्जालं विना NOAA सूर्योदय-सूर्यास्तसहितं दिनरात्रि-चोघडिया राहुकालश्च।</string>
+    <string name="onb_feat_lang_title">२३ भाषाः, तत्क्षणपरिवर्तनम्</string>
+    <string name="onb_feat_lang_desc">आङ्ग्लभाषा २२ भारतीयभाषाश्च तत्क्षणम् अन्तर्जालं विना परिवर्तन्ते।</string>
+    <string name="onb_feat_city_title">अखिलभारतनगराणि GPS च</string>
+    <string name="onb_feat_city_desc">५,००,०००+ भारतनगराणि ग्रामाः च अन्तर्जालं विना तथा GPS अन्वेषणम्।</string>
+    <string name="onb_lang_title">स्वभाषां चिनुत</string>
+    <string name="onb_lang_subtitle">इष्टां भाषां चिनुत। परिवर्तनं तत्क्षणं सर्वत्र अनुप्रयुज्यते।</string>
+    <string name="onb_lang_search_hint">भाषाम् अन्विष्यताम्…</string>
+    <string name="onb_lang_no_results">“%1$s” इत्यनेन समाना भाषा नास्ति</string>
+    <string name="onb_city_title">स्वनगरं चिनुत</string>
+    <string name="onb_city_subtitle">स्वनगरज्ञानार्थं स्थानानुमतिं ददातु, अथवा मुम्बईनगरार्थं निराकरोतु।</string>
+    <string name="onb_city_detecting">यन्त्रस्थानात् नगरम् अन्विष्यते…</string>
+    <string name="onb_city_detected_badge">चलदूरवाणिस्थानात् ज्ञातम्</string>
+    <string name="onb_city_default_badge">पूर्वनिश्चितं नगरं चितम्</string>
+    <string name="onb_city_manual_badge">चितं नगरम्</string>
+    <string name="onb_city_denied_note">स्थानानुमतिः निराकृता — मुम्बई, भारतं स्वतः पूर्वनिश्चितं नगरं चितम्।</string>
+    <string name="onb_city_gps_off_note">GPS निष्क्रियम् अनुपलब्धं वा — मुम्बई, भारतं पूर्वनिश्चितं चितम्।</string>
+    <string name="onb_city_allow_btn">स्थानानुमतिं ददातु</string>
+    <string name="onb_city_manual_toggle">स्वयं नगरं चिनुत</string>
+    <string name="onb_city_hide_manual">हस्तचयनं गोपयतु</string>
+</resources>

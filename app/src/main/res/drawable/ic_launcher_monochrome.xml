@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Choghadiya logo: brass diya with a glowing flame in a gold dial with 8 markers (the 8 Choghadiya). Generated from branding/logo.svg. -->
+    <path
+        android:pathData="M23,54 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.4" />
+    <path
+        android:pathData="M54,20.3 L56.7,23 L54,25.7 L51.3,23 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M75.92,30.18 L77.82,32.08 L75.92,33.98 L74.02,32.08 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M85,51.3 L87.7,54 L85,56.7 L82.3,54 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M75.92,74.02 L77.82,75.92 L75.92,77.82 L74.02,75.92 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M54,82.3 L56.7,85 L54,87.7 L51.3,85 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M32.08,74.02 L33.98,75.92 L32.08,77.82 L30.18,75.92 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M23,51.3 L25.7,54 L23,56.7 L20.3,54 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M32.08,30.18 L33.98,32.08 L32.08,33.98 L30.18,32.08 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M54,28 C60,36.5 63.5,42 63.5,48 C63.5,53.6 59.3,57.5 54,57.5 C48.7,57.5 44.5,53.6 44.5,48 C44.5,42 48,36.5 54,28 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M35,59 L73,59 C74.2,59 74.8,59.9 74.4,60.9 L74,62 L34,62 L33.6,60.9 C33.2,59.9 33.8,59 35,59 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M36.5,61.6 L71.5,61.6 C70.4,70.8 63.2,76 54,76 C44.8,76 37.6,70.8 36.5,61.6 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M48.5,76.8 L59.5,76.8 L62,80.4 L46,80.4 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>

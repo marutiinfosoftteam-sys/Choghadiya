@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Odia -->
+<resources>
+    <string name="app_name">ଚୌଘଡ଼ିଆ</string>
+    <string name="app_tagline">ପ୍ରତିଦିନର ଶୁଭ ମୁହୂର୍ତ୍ତ</string>
+    <string name="title_settings">ସେଟିଂସ</string>
+    <string name="title_city_search">ସହର ବାଛନ୍ତୁ</string>
+    <string name="title_understand">ଚୌଘଡ଼ିଆ ବୁଝନ୍ତୁ</string>
+    <string name="title_about">ଆପ ବିଷୟରେ</string>
+    <string name="drawer_home">ଆଜିର ଚୌଘଡ଼ିଆ</string>
+    <string name="drawer_like">ଚୌଘଡ଼ିଆ ପସନ୍ଦ କରନ୍ତୁ</string>
+    <string name="drawer_share">ଚୌଘଡ଼ିଆ ସେୟାର କରନ୍ତୁ</string>
+    <string name="drawer_rate">ଚୌଘଡ଼ିଆକୁ ରେଟିଂ ଦିଅନ୍ତୁ</string>
+    <string name="drawer_feedback">ମତାମତ ପଠାନ୍ତୁ</string>
+    <string name="drawer_more_apps">ଅଧିକ ଆପ</string>
+    <string name="drawer_version">ସଂସ୍କରଣ %1$s</string>
+    <string name="menu_settings">ସେଟିଂସ</string>
+    <string name="menu_today">ଆଜିକୁ ଯାଆନ୍ତୁ</string>
+    <string name="menu_choose_date">ତାରିଖ ବାଛନ୍ତୁ</string>
+    <string name="menu_change_city">ସହର ବଦଳାନ୍ତୁ</string>
+    <string name="menu_understand">ଚୌଘଡ଼ିଆ ବୁଝନ୍ତୁ</string>
+    <string name="menu_share">ଆପ ସେୟାର କରନ୍ତୁ</string>
+    <string name="menu_exit">ବାହାରନ୍ତୁ</string>
+    <string name="cd_open_menu">ନେଭିଗେସନ ମେନୁ ଖୋଲନ୍ତୁ</string>
+    <string name="cd_back">ପଛକୁ</string>
+    <string name="cd_more">ଅଧିକ ବିକଳ୍ପ</string>
+    <string name="cd_choose_date">ତାରିଖ ବାଛନ୍ତୁ</string>
+    <string name="cd_previous_day">ପୂର୍ବ ଦିନ</string>
+    <string name="cd_next_day">ପରବର୍ତ୍ତୀ ଦିନ</string>
+    <string name="cd_clear">ସଫା କରନ୍ତୁ</string>
+    <string name="cd_selected">ବଛାଯାଇଛି</string>
+    <string name="cd_delete_city">%1$s ବିଲୋପ କରନ୍ତୁ</string>
+    <string name="cd_scroll_list">ଉପରକୁ କିମ୍ବା ତଳକୁ ସ୍କ୍ରୋଲ କରନ୍ତୁ</string>
+    <string name="cd_app_logo">ଚୌଘଡ଼ିଆ ଲୋଗୋ</string>
+    <string name="like_title">ଚୌଘଡ଼ିଆ ଭଲ ଲାଗୁଛି କି?</string>
+    <string name="like_message">ଆପ ବ୍ୟବହାର କରିଥିବାରୁ ଧନ୍ୟବାଦ! ଗୋଟିଏ ରେଟିଂ କିମ୍ବା ସେୟାର ଅଧିକ ଲୋକଙ୍କୁ ଏହାକୁ ଖୋଜିବାରେ ସାହାଯ୍ୟ କରେ।</string>
+    <string name="like_rate">ବର୍ତ୍ତମାନ ରେଟିଂ ଦିଅନ୍ତୁ</string>
+    <string name="like_share">ସେୟାର କରନ୍ତୁ</string>
+    <string name="like_later">ଏବେ ନୁହେଁ</string>
+    <string name="share_message">%1$s – ଆପଣଙ୍କ ସହର ପାଇଁ ଦୈନିକ ଚୌଘଡ଼ିଆ, ରାହୁ କାଳ ଓ ବେଳାର ସମୟ। ଡାଉନଲୋଡ କରନ୍ତୁ: %2$s</string>
+    <string name="share_chooser_title">ଏହା ମାଧ୍ୟମରେ ସେୟାର କରନ୍ତୁ</string>
+    <string name="feedback_subject">%1$s ମତାମତ (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nଡିଭାଇସ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">ଏହି କାର୍ଯ୍ୟ ସମ୍ପୂର୍ଣ୍ଣ କରିବାକୁ କୌଣସି ଆପ ମିଳିଲା ନାହିଁ</string>
+    <string name="day_choghadiya">ଦିନର ଚୌଘଡ଼ିଆ</string>
+    <string name="night_choghadiya">ରାତିର ଚୌଘଡ଼ିଆ</string>
+    <string name="sunrise_at">ସୂର୍ଯ୍ୟୋଦୟ %1$s</string>
+    <string name="sunset_at">ସୂର୍ଯ୍ୟାସ୍ତ %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">ଏବେ</string>
+    <string name="rahu_kaal">ରାହୁ କାଳ</string>
+    <string name="vela_vaar">ବାର ବେଳା</string>
+    <string name="vela_kaal">କାଳ ବେଳା</string>
+    <string name="vela_kaal_ratri">କାଳ ରାତ୍ରି</string>
+    <string name="polar_message">ଏହି ତାରିଖରେ %1$s ରେ ସୂର୍ଯ୍ୟୋଦୟ କିମ୍ବା ସୂର୍ଯ୍ୟାସ୍ତ ହୁଏ ନାହିଁ, ତେଣୁ ଚୌଘଡ଼ିଆ ଗଣନା କରାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">ଟିପ୍ପଣୀ</string>
+    <string name="note_timezone">ସମସ୍ତ ସମୟ %1$s (%2$s) ର ସ୍ଥାନୀୟ ସମୟ ଅନୁଯାୟୀ, ପ୍ରଯୁଜ୍ୟ ସ୍ଥଳେ ଡେଲାଇଟ ସେଭିଂ ଅନୁସାରେ ସଜାଡ଼ାଯାଇଛି।</string>
+    <string name="note_sunrise">ଚୌଘଡ଼ିଆ ଦିନ ସୂର୍ଯ୍ୟୋଦୟରେ ଆରମ୍ଭ ହୋଇ ମଧ୍ୟରାତ୍ରି ପରେ ମଧ୍ୟ ପରବର୍ତ୍ତୀ ସୂର୍ଯ୍ୟୋଦୟ ପର୍ଯ୍ୟନ୍ତ ଚାଲେ।</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">ସର୍ବୋତ୍ତମ</string>
+    <string name="quality_good">ଭଲ</string>
+    <string name="quality_gain">ଲାଭଦାୟକ</string>
+    <string name="quality_neutral">ସାଧାରଣ</string>
+    <string name="quality_bad">ମନ୍ଦ</string>
+    <string name="quality_loss">କ୍ଷତିକାରକ</string>
+    <string name="quality_evil">ଅନିଷ୍ଟକାରୀ</string>
+    <string name="chog_amrit">ଅମୃତ</string>
+    <string name="chog_shubh">ଶୁଭ</string>
+    <string name="chog_labh">ଲାଭ</string>
+    <string name="chog_char">ଚର</string>
+    <string name="chog_udveg">ଉଦ୍‌ବେଗ</string>
+    <string name="chog_kaal">କାଳ</string>
+    <string name="chog_rog">ରୋଗ</string>
+    <string name="planet_sun">ସୂର୍ଯ୍ୟ</string>
+    <string name="planet_moon">ଚନ୍ଦ୍ର</string>
+    <string name="planet_mars">ମଙ୍ଗଳ</string>
+    <string name="planet_mercury">ବୁଧ</string>
+    <string name="planet_jupiter">ଗୁରୁ (ବୃହସ୍ପତି)</string>
+    <string name="planet_venus">ଶୁକ୍ର</string>
+    <string name="planet_saturn">ଶନି</string>
+    <string name="meaning_amrit">ସବୁଠାରୁ ଉତ୍ତମ ସମୟ, ସବୁ ପ୍ରକାର ଶୁଭ କାର୍ଯ୍ୟ ପାଇଁ ଉପଯୁକ୍ତ।</string>
+    <string name="meaning_shubh">ଉତ୍ସବ, ବିବାହ ଓ ଧାର୍ମିକ ଅନୁଷ୍ଠାନ ପାଇଁ ଭଲ।</string>
+    <string name="meaning_labh">ବ୍ୟବସାୟ, ଶିକ୍ଷା କିମ୍ବା ନୂଆ ଦକ୍ଷତା ଶିଖିବା ଆରମ୍ଭ କରିବା ପାଇଁ ଭଲ।</string>
+    <string name="meaning_char">ଯାତ୍ରା ଓ ଗମନାଗମନ ଜଡ଼ିତ କାର୍ଯ୍ୟ ପାଇଁ ଉପଯୁକ୍ତ।</string>
+    <string name="meaning_udveg">ସାଧାରଣତଃ ଶୁଭ କାର୍ଯ୍ୟରେ ଏଡ଼ାଯାଏ; ସରକାରୀ କାର୍ଯ୍ୟ ପାଇଁ ଉପଯୁକ୍ତ ବୋଲି ଧରାଯାଏ।</string>
+    <string name="meaning_kaal">ଶୁଭ କାର୍ଯ୍ୟରେ ଏଡ଼ାଯାଏ; ପାରମ୍ପରିକ ଭାବେ ଧନ ସଞ୍ଚୟ କାର୍ଯ୍ୟ ସହ ଜଡ଼ିତ।</string>
+    <string name="meaning_rog">ଶୁଭ କାର୍ଯ୍ୟରେ ଏଡ଼ାଯାଏ; ପାରମ୍ପରିକ ଭାବେ ବିବାଦ ସମାଧାନ ଓ ପ୍ରତିଯୋଗିତା ସହ ଜଡ଼ିତ।</string>
+    <string-array name="weekdays_short">
+        <item>ରବି</item>
+        <item>ସୋମ</item>
+        <item>ମଙ୍ଗଳ</item>
+        <item>ବୁଧ</item>
+        <item>ଗୁରୁ</item>
+        <item>ଶୁକ୍ର</item>
+        <item>ଶନି</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ରବିବାର</item>
+        <item>ସୋମବାର</item>
+        <item>ମଙ୍ଗଳବାର</item>
+        <item>ବୁଧବାର</item>
+        <item>ଗୁରୁବାର</item>
+        <item>ଶୁକ୍ରବାର</item>
+        <item>ଶନିବାର</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ର</item>
+        <item>ସୋ</item>
+        <item>ମ</item>
+        <item>ବୁ</item>
+        <item>ଗୁ</item>
+        <item>ଶୁ</item>
+        <item>ଶ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>ଜାନୁଆରୀ</item>
+        <item>ଫେବୃଆରୀ</item>
+        <item>ମାର୍ଚ୍ଚ</item>
+        <item>ଅପ୍ରେଲ</item>
+        <item>ମଇ</item>
+        <item>ଜୁନ</item>
+        <item>ଜୁଲାଇ</item>
+        <item>ଅଗଷ୍ଟ</item>
+        <item>ସେପ୍ଟେମ୍ବର</item>
+        <item>ଅକ୍ଟୋବର</item>
+        <item>ନଭେମ୍ବର</item>
+        <item>ଡିସେମ୍ବର</item>
+    </string-array>
+    <string name="settings_language">ଭାଷା</string>
+    <string name="settings_language_device">ଡିଭାଇସର ଭାଷା</string>
+    <string name="settings_theme">ଥିମ</string>
+    <string name="theme_system">ସିଷ୍ଟମ ଅନୁସାରେ</string>
+    <string name="theme_light">କ୍ଲାସିକ</string>
+    <string name="theme_dark">ଡାର୍କ</string>
+    <string name="theme_red">ଲାଲ</string>
+    <string name="theme_green">ସବୁଜ</string>
+    <string name="theme_blue">ନୀଳ</string>
+    <string name="settings_muhurat_icon">ଚୌଘଡ଼ିଆ ମୁହୂର୍ତ୍ତ ଆଇକନ</string>
+    <string name="icon_traditional">ପାରମ୍ପରିକ</string>
+    <string name="icon_modern">ଆଧୁନିକ</string>
+    <string name="settings_clock">ଘଣ୍ଟା ଫର୍ମାଟ</string>
+    <string name="clock_24">24 ଘଣ୍ଟା</string>
+    <string name="clock_12">12 ଘଣ୍ଟା</string>
+    <string name="settings_sunrise">ସୂର୍ଯ୍ୟୋଦୟର ସଂଜ୍ଞା</string>
+    <string name="sunrise_upper">ଜ୍ୟୋତିର୍ବୈଜ୍ଞାନିକ</string>
+    <string name="sunrise_centre">ହିନ୍ଦୁ</string>
+    <string name="settings_show_rahu">ରାହୁ କାଳ ଓ ବେଳା ଦେଖାନ୍ତୁ</string>
+    <string name="settings_show_rahu_on">ହଁ</string>
+    <string name="settings_show_rahu_off">ନା</string>
+    <string name="settings_city">ସହର</string>
+    <string name="settings_add_city">ନୂଆ ସହର ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="settings_add_city_sub">ଅକ୍ଷାଂଶ, ଦ୍ରାଘିମା ଓ ସମୟ ମଣ୍ଡଳ ଦିଅନ୍ତୁ</string>
+    <string name="settings_privacy_choices">ଗୋପନୀୟତା ବିକଳ୍ପ</string>
+    <string name="settings_privacy_choices_sub">ବିଜ୍ଞାପନ ଓ ଡାଟା ସମ୍ମତି ପରିଚାଳନା କରନ୍ତୁ</string>
+    <string name="dialog_cancel">ବାତିଲ</string>
+    <string name="dialog_ok">ଠିକ ଅଛି</string>
+    <string name="search_hint">ସହର ଖୋଜନ୍ତୁ</string>
+    <string name="my_cities">ମୋ ସହରଗୁଡ଼ିକ</string>
+    <string name="all_cities">ସମସ୍ତ ସହର</string>
+    <string name="no_results">“%1$s” ସହ ମେଳ ଖାଉଥିବା କୌଣସି ସହର ନାହିଁ</string>
+    <string name="add_city_title">ସହର ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="field_city_name">ସହରର ନାମ</string>
+    <string name="field_latitude">ଅକ୍ଷାଂଶ (−90 ରୁ 90)</string>
+    <string name="field_longitude">ଦ୍ରାଘିମା (−180 ରୁ 180)</string>
+    <string name="field_timezone">ସମୟ ମଣ୍ଡଳ (ଯଥା Asia/Kolkata)</string>
+    <string name="error_name">ସହରର ନାମ ଦିଅନ୍ତୁ</string>
+    <string name="error_latitude">−90 ଓ 90 ମଧ୍ୟରେ ଅକ୍ଷାଂଶ ଦିଅନ୍ତୁ</string>
+    <string name="error_longitude">−180 ଓ 180 ମଧ୍ୟରେ ଦ୍ରାଘିମା ଦିଅନ୍ତୁ</string>
+    <string name="error_timezone">ପରାମର୍ଶରୁ ଏକ ବୈଧ ସମୟ ମଣ୍ଡଳ ବାଛନ୍ତୁ</string>
+    <string name="action_add">ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="picker_title">ତାରିଖ ବାଛନ୍ତୁ</string>
+    <string name="picker_today">ଆଜି</string>
+    <string name="u_what_title">ଚୌଘଡ଼ିଆ କ’ଣ?</string>
+    <string name="u_what_body">ଚୌଘଡ଼ିଆ ସମୟକୁ ଭାଗ କରିବାର ଏକ ପାରମ୍ପରିକ ବୈଦିକ ପଦ୍ଧତି, ଯାହା ଦ୍ୱାରା ଯେକୌଣସି କାର୍ଯ୍ୟ ଆରମ୍ଭ କରିବାର ଶୁଭ ମୁହୂର୍ତ୍ତ ଜଣାପଡ଼େ। ସୂର୍ଯ୍ୟୋଦୟରୁ ସୂର୍ଯ୍ୟାସ୍ତ ପର୍ଯ୍ୟନ୍ତ ଦିନକୁ ଆଠଟି ସମାନ ଭାଗରେ ଏବଂ ସୂର୍ଯ୍ୟାସ୍ତରୁ ପରବର୍ତ୍ତୀ ସୂର୍ଯ୍ୟୋଦୟ ପର୍ଯ୍ୟନ୍ତ ରାତିକୁ ଆଉ ଆଠଟି ଭାଗରେ ବିଭକ୍ତ କରାଯାଏ। ପ୍ରତ୍ୟେକ ଭାଗ ପ୍ରାୟ ଚାରି ଘଡ଼ି (ପ୍ରାୟ 90 ମିନିଟ), ତେଣୁ ଏହାର ନାମ: ଚୌ (ଚାରି) + ଘଡ଼ିଆ (ଘଡ଼ି)। ଏହାକୁ ଚତୁର୍ଷ୍ଟିକା ମୁହୂର୍ତ୍ତ ମଧ୍ୟ କୁହାଯାଏ।</string>
+    <string name="u_calc_title">ଏହା କିପରି ଗଣନା କରାଯାଏ?</string>
+    <string name="u_calc_body">ଚୌଘଡ଼ିଆ ଆପଣଙ୍କ ସ୍ଥାନର ପ୍ରକୃତ ସୂର୍ଯ୍ୟୋଦୟ ଓ ସୂର୍ଯ୍ୟାସ୍ତ ଉପରେ ନିର୍ଭର କରେ, ତେଣୁ ପ୍ରତ୍ୟେକ ଭାଗର ଅବଧି ସହର ଓ ଋତୁ ସହ ବଦଳେ। ଏହି ଆପ ବଛାଯାଇଥିବା ସହରର ସୂର୍ଯ୍ୟୋଦୟ ଓ ସୂର୍ଯ୍ୟାସ୍ତ ଗଣନା କରେ, ଦିନ ଓ ରାତିକୁ ଆଠ-ଆଠଟି ସମାନ ଭାଗରେ ବାଣ୍ଟେ ଏବଂ ବାର ଅନୁସାରେ ପ୍ରତ୍ୟେକ ଭାଗକୁ ତାହାର ଚୌଘଡ଼ିଆ ଦିଏ।</string>
+    <string name="u_types_title">ସାତଟି ଚୌଘଡ଼ିଆ</string>
+    <string name="u_planet">ଅଧିପତି ଗ୍ରହ: %1$s</string>
+    <string name="u_order_title">ଚୌଘଡ଼ିଆର କ୍ରମ</string>
+    <string name="u_order_body">ପ୍ରତ୍ୟେକ ଚୌଘଡ଼ିଆର ଏକ ଅଧିପତି ଗ୍ରହ ଅଛି। ଦିନର ପ୍ରଥମ ଓ ଶେଷ ଚୌଘଡ଼ିଆ ବାରର ଅଧିପତିଙ୍କର – ଯେପରି ରବିବାରରେ ଉଦ୍‌ବେଗ (ସୂର୍ଯ୍ୟ) ଓ ସୋମବାରରେ ଅମୃତ (ଚନ୍ଦ୍ର)। ବାକି ଭାଗଗୁଡ଼ିକ ଗ୍ରହମାନଙ୍କର ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ଚକ୍ରୀୟ କ୍ରମରେ ଆସେ, ଏବଂ ରାତିର ନିଜସ୍ୱ ଅଲଗା ନିର୍ଦ୍ଦିଷ୍ଟ କ୍ରମ ଅଛି।</string>
+    <string name="u_rahu_title">ରାହୁ କାଳ</string>
+    <string name="u_rahu_body">ରାହୁ କାଳ ଦିନର ଅଷ୍ଟମାଂଶ, ଯାହାକୁ ନୂଆ କାର୍ଯ୍ୟ ଆରମ୍ଭ ପାଇଁ ଅଶୁଭ ଧରାଯାଏ। ଏହାର ସ୍ଥାନ ବାର ଅନୁସାରେ ବଦଳେ (ତଳ ସାରଣୀ ଦେଖନ୍ତୁ)। କୌଣସି ଶୁଭ ଚୌଘଡ଼ିଆ ରାହୁ କାଳରେ ପଡ଼ିଲେ ଅନେକ ଲୋକ, ବିଶେଷକରି ଦକ୍ଷିଣ ଭାରତରେ, ତାହାକୁ ଏଡ଼ାଇବାକୁ ପସନ୍ଦ କରନ୍ତି।</string>
+    <string name="u_vela_title">ବାର ବେଳା, କାଳ ବେଳା ଓ କାଳ ରାତ୍ରି</string>
+    <string name="u_vela_body">ବାର ବେଳା ଓ କାଳ ବେଳା ଦିନର ଭାଗ ଏବଂ କାଳ ରାତ୍ରି ରାତିର ଏକ ଭାଗ, ଯାହାକୁ ପାରମ୍ପରିକ ଭାବେ ଶୁଭ (ମାଙ୍ଗଳିକ) କାର୍ଯ୍ୟ ପାଇଁ ପ୍ରତିକୂଳ ମନେ କରାଯାଏ। ଏଥିମଧ୍ୟରୁ କୌଣସିଟି ସହ ମିଶିଲେ ଭଲ ଚୌଘଡ଼ିଆ ମଧ୍ୟ ସାଧାରଣତଃ ଛାଡ଼ି ଦିଆଯାଏ। ସେଟିଂସରେ “ରାହୁ କାଳ ଓ ବେଳା ଦେଖାନ୍ତୁ” ଚାଲୁ ଥିଲେ ଆପ ଏଗୁଡ଼ିକୁ ସମୟ ତାଲିକାରେ ଚିହ୍ନିତ କରେ।</string>
+    <string name="u_table_title">ବାର ଅନୁସାରେ ସନ୍ଦର୍ଭ (ଦିନ କିମ୍ବା ରାତିର ଭାଗ, 1–8)</string>
+    <string name="u_table_weekday">ବାର</string>
+    <string name="u_choose_title">ଭଲ ସମୟ କିପରି ବାଛିବେ</string>
+    <string name="u_choose_body">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆରମ୍ଭ ପାଇଁ ଅମୃତ, ଶୁଭ ଓ ଲାଭକୁ, ଏବଂ ଯାତ୍ରା ପାଇଁ ଚରକୁ ପ୍ରାଧାନ୍ୟ ଦିଅନ୍ତୁ। ଶୁଭ କାର୍ଯ୍ୟ ପାଇଁ ଉଦ୍‌ବେଗ, କାଳ ଓ ରୋଗ ଏଡ଼ାନ୍ତୁ, ଏବଂ ରାହୁ କାଳ, ବାର ବେଳା, କାଳ ବେଳା କିମ୍ବା କାଳ ରାତ୍ରି ଚିହ୍ନିତ ଭାଗ ମଧ୍ୟ ଛାଡ଼ନ୍ତୁ। ବିବାହ ଭଳି ବଡ଼ ଅନୁଷ୍ଠାନ ପାଇଁ ଜଣେ ଯୋଗ୍ୟ ଜ୍ୟୋତିଷଙ୍କ ପରାମର୍ଶ ନିଅନ୍ତୁ, ଯିଏ ତିଥି, ନକ୍ଷତ୍ର ଓ ଅନ୍ୟ ବିଷୟ ମଧ୍ୟ ବିଚାର କରିବେ।</string>
+    <string name="u_app_title">ଏହି ଆପ କିପରି ପଢ଼ିବେ</string>
+    <string name="u_app_body">ସବୁଜ ଭାଗ ଶୁଭ, ଧୂସର ସାଧାରଣ ଏବଂ ଲାଲ ଅଶୁଭ। “ଏବେ” ଲେଖାଥିବା ଉଜ୍ଜ୍ୱଳ ଧାଡ଼ି ଚାଲୁଥିବା ଚୌଘଡ଼ିଆ, ଏବଂ ଉପର ବ୍ୟାନର ଏହା ଶେଷ ହେବା ପର୍ଯ୍ୟନ୍ତ ଓଲଟା ଗଣନା ଦେଖାଏ। ଅନ୍ୟ ଦିନ ଦେଖିବାକୁ ତୀର କିମ୍ବା ବାର ଟ୍ୟାବ, ଯେକୌଣସି ତାରିଖ ପାଇଁ କ୍ୟାଲେଣ୍ଡର ଆଇକନ, ଏବଂ ସ୍ଥାନ ବଦଳାଇବାକୁ ସହର ପଟି ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="u_disclaimer_title">ଦୟାକରି ଧ୍ୟାନ ଦିଅନ୍ତୁ</string>
+    <string name="u_disclaimer_body">ଚୌଘଡ଼ିଆ ପାରମ୍ପରିକ ବିଶ୍ୱାସର ଅଂଶ। ସମୟଗୁଡ଼ିକ ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ ଆଧାରରେ ଗଣନା କରାଯାଏ ଏବଂ ସାଧାରଣତଃ ପ୍ରାୟ ଏକ ମିନିଟ ପର୍ଯ୍ୟନ୍ତ ସଠିକ, କିନ୍ତୁ ଏଗୁଡ଼ିକ କେବଳ ସାଧାରଣ ମାର୍ଗଦର୍ଶନ ପାଇଁ।</string>
+    <string name="about_version">ସଂସ୍କରଣ %1$s (%2$s)</string>
+    <string name="about_developer">%1$s ଦ୍ୱାରା ବିକଶିତ</string>
+    <string name="about_app_title">ଏହି ଆପ ବିଷୟରେ</string>
+    <string name="about_app_body">ଚୌଘଡ଼ିଆ ଯେକୌଣସି ସହରର ସ୍ଥାନୀୟ ସୂର୍ଯ୍ୟୋଦୟ ଓ ସୂର୍ଯ୍ୟାସ୍ତ ଆଧାରରେ ଦିନ ଓ ରାତିର ଶୁଭ ଓ ଅଶୁଭ ସମୟ ଦେଖାଏ। ଏହା ରାହୁ କାଳ, ବାର ବେଳା, କାଳ ବେଳା ଓ କାଳ ରାତ୍ରି ମଧ୍ୟ ଚିହ୍ନିତ କରେ ଏବଂ ଚାଲୁଥିବା ଚୌଘଡ଼ିଆର ଲାଇଭ ଓଲଟା ଗଣନା ଦେଖାଏ।</string>
+    <string name="about_features_title">ବିଶେଷତା</string>
+    <string-array name="about_features">
+        <item>ଯେକୌଣସି ତାରିଖର ଦିନ ଓ ରାତିର ଚୌଘଡ଼ିଆ</item>
+        <item>ଲାଇଭ ଓଲଟା ଗଣନା ସହ ଚାଲୁଥିବା ଚୌଘଡ଼ିଆ</item>
+        <item>ରାହୁ କାଳ, ବାର ବେଳା, କାଳ ବେଳା ଓ କାଳ ରାତ୍ରିର ଚିହ୍ନ</item>
+        <item>ଭାରତ ଓ ବିଶ୍ୱର ସହର, ସହିତ ଆପଣଙ୍କ ନିଜ ସ୍ଥାନ</item>
+        <item>ଇଂରାଜୀ ଓ 22ଟି ଭାରତୀୟ ଭାଷା</item>
+        <item>12 କିମ୍ବା 24 ଘଣ୍ଟା ଘଡ଼ି, ଲାଇଟ ଓ ଡାର୍କ ଥିମ</item>
+        <item>ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନରେ କାମ କରେ</item>
+    </string-array>
+    <string name="about_calc_title">ସମୟ କିପରି ଗଣନା କରାଯାଏ</string>
+    <string name="about_calc_body">ସୂର୍ଯ୍ୟୋଦୟ ଓ ସୂର୍ଯ୍ୟାସ୍ତ ଆପଣଙ୍କ ଡିଭାଇସରେ ହିଁ ମାନକ ଜ୍ୟୋତିର୍ବୈଜ୍ଞାନିକ ସମୀକରଣ (NOAA ସୌର ସ୍ଥିତି ଆଲଗୋରିଦମ) ଦ୍ୱାରା, ସହରର ଅକ୍ଷାଂଶ, ଦ୍ରାଘିମା ଓ ସମୟ ମଣ୍ଡଳ, ଡେଲାଇଟ ସେଭିଂ ସମେତ, ବ୍ୟବହାର କରି ଗଣନା କରାଯାଏ। ସୂର୍ଯ୍ୟର ଉପର ଧାର ନା କେନ୍ଦ୍ର ଦିଗ୍‌ବଳୟରେ ପହଞ୍ଚିବା ମୁହୂର୍ତ୍ତକୁ ସୂର୍ଯ୍ୟୋଦୟ ଧରାଯିବ, ତାହା ସେଟିଂସରେ ବାଛିପାରିବେ।</string>
+    <string name="about_privacy_title">ଗୋପନୀୟତା</string>
+    <string name="about_privacy_body">ଚୌଘଡ଼ିଆ ପାଇଁ କୌଣସି ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପକୁ ମାଗଣା ରଖିବା ପାଇଁ ଏଥିରେ Google AdMob ର ବିଜ୍ଞାପନ ଦେଖାଯାଏ ଏବଂ ବ୍ୟବହାର, କ୍ରାସ, ବିଜ୍ଞାପନ ପ୍ରଦର୍ଶନ ଓ ଲୋକମାନେ ଆପକୁ କିପରି ପାଆନ୍ତି ତାହା ମାପିବା ପାଇଁ Google Firebase ଓ AppsFlyer ବ୍ୟବହୃତ ହୁଏ। ଏହି ସେବାଗୁଡ଼ିକ ଆପଣଙ୍କ ଡିଭାଇସର ବିଜ୍ଞାପନ ID, ଆପଣଙ୍କ IP ଠିକଣାରୁ ଆନୁମାନିକ ଅବସ୍ଥାନ ଓ ବ୍ୟବହାର ଡାଟା ପ୍ରକ୍ରିୟାକରଣ କରିପାରନ୍ତି। ଆପଣଙ୍କ ସହର ଓ ସେଟିଂସ ଆପଣଙ୍କ ଡିଭାଇସରେ ହିଁ ରହେ। ଆଇନ ଅନୁଯାୟୀ ଆବଶ୍ୟକ ହେଲେ ଆପଣ ସେଟିଂସ → ଗୋପନୀୟତା ବିକଳ୍ପରେ ଆପଣଙ୍କ ପସନ୍ଦ ବଦଳାଇ ପାରିବେ।</string>
+    <string name="about_disclaimer_title">ଦାୟିତ୍ୱ ଅସ୍ୱୀକାର</string>
+    <string name="about_disclaimer_body">ଚୌଘଡ଼ିଆ ସମୟ ପାରମ୍ପରିକ ବିଶ୍ୱାସ ଉପରେ ଆଧାରିତ ଏବଂ କେବଳ ସାଧାରଣ ସୂଚନା ପାଇଁ ଦିଆଯାଇଛି। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ନିଷ୍ପତ୍ତି ନେବା ପୂର୍ବରୁ ନିଜ ବିଚାର ବ୍ୟବହାର କରନ୍ତୁ କିମ୍ବା ଜଣେ ବିଶେଷଜ୍ଞଙ୍କ ପରାମର୍ଶ ନିଅନ୍ତୁ।</string>
+    <string name="about_contact_title">ଯୋଗାଯୋଗ ଓ ସହାୟତା</string>
+    <string name="about_email">ଆମକୁ ଇମେଲ କରନ୍ତୁ</string>
+    <string name="about_rate">Google Play ରେ ରେଟିଂ ଦିଅନ୍ତୁ</string>
+    <string name="about_share">ବନ୍ଧୁମାନଙ୍କ ସହ ସେୟାର କରନ୍ତୁ</string>
+    <string name="about_more_apps">%1$s ର ଅଧିକ ଆପ</string>
+    <string name="about_licenses_title">ଓପନ-ସୋର୍ସ ସଫ୍ଟୱେର</string>
+    <string name="about_licenses_body">Google ର Jetpack Compose, AndroidX ଓ Material Design ଆଇକନ ଦ୍ୱାରା ନିର୍ମିତ, ଯାହା Apache License 2.0 ଅଧୀନରେ ଲାଇସେନ୍ସପ୍ରାପ୍ତ।</string>
+    <string name="about_copyright">© %1$s %2$s. ସର୍ବସ୍ୱତ୍ୱ ସଂରକ୍ଷିତ।</string>
+    <string name="places_section">ଭାରତର ସ୍ଥାନ</string>
+    <string name="places_more">%2$s ମଧ୍ୟରୁ %1$s ସ୍ଥାନ ଦେଖାଯାଉଛି। ଅଧିକ ଅକ୍ଷର ଲେଖନ୍ତୁ କିମ୍ବା ରାଜ୍ୟ ବା ଜିଲ୍ଲା ଯୋଡ଼ନ୍ତୁ, ଯେପରି “Rampur Bareilly”।</string>
+    <string name="places_loading">ଭାରତର ସ୍ଥାନ ଖୋଜାଯାଉଛି…</string>
+    <string name="add_city_nearest">ନିକଟତମ ସ୍ଥାନ: %1$s (%2$s କି.ମି.)</string>
+    <string name="add_city_tz_auto">ସମୟ ମଣ୍ଡଳ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚିହ୍ନଟ ହେଲା: %1$s</string>
+    <string name="add_city_tz_mismatch">ଏହି ସମୟ ମଣ୍ଡଳ ଏହି ସ୍ଥାନାଙ୍କର ସ୍ଥାନୀୟ ସୌର ସମୟଠାରୁ %1$s ଘଣ୍ଟା ଭିନ୍ନ। ଦୟାକରି ଦ୍ରାଘିମା ଓ ସମୟ ମଣ୍ଡଳ ଯାଞ୍ଚ କରନ୍ତୁ।</string>
+    <string name="add_city_outside_india">ଏହି ସ୍ଥାନାଙ୍କ ଭାରତ ବାହାରେ, କିନ୍ତୁ ସମୟ ମଣ୍ଡଳ ଭାରତୀୟ ମାନକ ସମୟ।</string>
+    <string name="error_zero_coordinates">ଅକ୍ଷାଂଶ 0, ଦ୍ରାଘିମା 0 ସମୁଦ୍ରରେ। ସଠିକ ସ୍ଥାନାଙ୍କ ଦିଅନ୍ତୁ।</string>
+    <string name="about_data_title">ସ୍ଥାନ ତଥ୍ୟ</string>
+    <string name="about_data_body">ଭାରତର ସ୍ଥାନଗୁଡ଼ିକର ନାମ, ଜିଲ୍ଲା, ରାଜ୍ୟ ଓ ସ୍ଥାନାଙ୍କ GeoNames (www.geonames.org) ରୁ ନିଆଯାଇଛି, ଯାହା Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) ଅଧୀନରେ ଲାଇସେନ୍ସପ୍ରାପ୍ତ। ତଥ୍ୟକୁ ଅଫଲାଇନ ବ୍ୟବହାର ପାଇଁ ବାଛି ରୂପାନ୍ତର କରାଯାଇଛି। GeoNames ଏହାକୁ କୌଣସି ୱାରେଣ୍ଟି ବିନା “ଯେମିତି ଅଛି” ପ୍ରଦାନ କରେ।</string>
+    <string name="title_gps_location">GPS ଅବସ୍ଥାନ</string>
+    <string name="choose_from_title">ଏଥିରୁ ବାଛନ୍ତୁ</string>
+    <string name="choose_manually">ନିଜେ (ସୁପାରିଶିତ)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">ସହର</string>
+    <string name="gps_field_state">ରାଜ୍ୟ</string>
+    <string name="gps_field_country">ଦେଶ</string>
+    <string name="gps_field_latitude">ଅକ୍ଷାଂଶ</string>
+    <string name="gps_field_longitude">ଦ୍ରାଘିମା</string>
+    <string name="gps_field_timezone">ସମୟ ମଣ୍ଡଳ (Olson)</string>
+    <string name="gps_field_elevation">ଉଚ୍ଚତା</string>
+    <string name="gps_field_offset">ସମୟ ମଣ୍ଡଳ ପାର୍ଥକ୍ୟ</string>
+    <string name="action_save">ସେଭ କରନ୍ତୁ</string>
+    <string name="gps_fetching">GPS ଅବସ୍ଥାନ ଅଣାଯାଉଛି…</string>
+    <string name="gps_permission_required">GPS ଦ୍ୱାରା ଆପଣଙ୍କ ସ୍ଥାନାଙ୍କ ଜାଣିବାକୁ ଅବସ୍ଥାନ ଅନୁମତି ଆବଶ୍ୟକ।</string>
+    <string name="gps_location_disabled">ଡିଭାଇସ ଅବସ୍ଥାନ (GPS) ବନ୍ଦ ଅଛି। ଏହାକୁ ଚାଲୁ କରନ୍ତୁ କିମ୍ବା ତଳେ ବିବରଣୀ ଦିଅନ୍ତୁ।</string>
+    <string name="gps_unavailable">GPS ଅବସ୍ଥାନ ମିଳିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ କିମ୍ବା ତଳେ ବିବରଣୀ ଦିଅନ୍ତୁ।</string>
+    <string name="gps_enable_location">GPS ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="gps_retry">GPS ପୁଣି ଚେଷ୍ଟା</string>
+    <string name="gps_grant_permission">GPS ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="gps_error_city">ସହରର ନାମ ଦିଅନ୍ତୁ</string>
+    <string name="gps_error_coords">ବୈଧ ଓ ଶୂନ୍ୟ ନଥିବା ସ୍ଥାନାଙ୍କ ଦିଅନ୍ତୁ</string>
+    <string name="global_cities_section">ବିଶ୍ୱ ସନ୍ଧାନ</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="onb_continue">ଆଗକୁ ବଢ଼ନ୍ତୁ</string>
+    <string name="onb_finish">ଚୋଘଡ଼ିଆ ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="onb_welcome_sample_title">ଦୈନିକ ମୁହୂର୍ତ୍ତ ଓ ସମୟ</string>
+    <string name="onb_feat_timings_title">ସଠିକ୍ ସୌର ସମୟ ଓ ଲାଇଭ୍ ଟାଇମର୍</string>
+    <string name="onb_feat_timings_desc">ଅଫଲାଇନ୍ NOAA ସୂର୍ଯ୍ୟୋଦୟ-ସୂର୍ଯ୍ୟାସ୍ତ ସହ ଦିନ/ରାତି ଚୋଘଡ଼ିଆ, ରାହୁ କାଳ ଓ ବେଳା।</string>
+    <string name="onb_feat_lang_title">୨୩ଟି ଭାଷା, ତୁରନ୍ତ ପରିବର୍ତ୍ତନ</string>
+    <string name="onb_feat_lang_desc">ଇଂରାଜୀ ଓ ୨୨ଟି ଭାରତୀୟ ଭାଷାରେ ତୁରନ୍ତ ଅଫଲାଇନ୍ ସ୍ୱିଚ୍।</string>
+    <string name="onb_feat_city_title">ଭାରତର ଅଫଲାଇନ୍ ସହର ଓ GPS</string>
+    <string name="onb_feat_city_desc">୫,୦୦,୦୦୦+ ଭାରତୀୟ ସହର ଓ ଗାଁ ଅଫଲାଇନ୍ ଏବଂ ସ୍ମାର୍ଟ GPS ସନ୍ଧାନ।</string>
+    <string name="onb_lang_title">ଆପଣଙ୍କ ଭାଷା ବାଛନ୍ତୁ</string>
+    <string name="onb_lang_subtitle">ଆପଣଙ୍କ ପସନ୍ଦର ଭାଷା ବାଛନ୍ତୁ। ପରିବର୍ତ୍ତନ ତୁରନ୍ତ ଲାଗୁ ହୁଏ।</string>
+    <string name="onb_lang_search_hint">ଭାଷା ଖୋଜନ୍ତୁ…</string>
+    <string name="onb_lang_no_results">“%1$s” ସହ ମେଳ ଖାଉଥିବା ଭାଷା ନାହିଁ</string>
+    <string name="onb_city_title">ଆପଣଙ୍କ ସହର ବାଛନ୍ତୁ</string>
+    <string name="onb_city_subtitle">ଆପେଆପେ ସହର ଚିହ୍ନଟ ପାଇଁ ଲୋକେସନ୍ ଅନୁମତି ଦିଅନ୍ତୁ, କିମ୍ବା ମୁମ୍ବାଇ ପାଇଁ ମନା କରନ୍ତୁ।</string>
+    <string name="onb_city_detecting">ମୋବାଇଲ୍ ଲୋକେସନରୁ ସହର ଖୋଜାଯାଉଛି…</string>
+    <string name="onb_city_detected_badge">ମୋବାଇଲ୍ ଲୋକେସନରୁ ଚିହ୍ନଟ</string>
+    <string name="onb_city_default_badge">ଡିଫଲ୍ଟ ସହର ବଛାଗଲା</string>
+    <string name="onb_city_manual_badge">ବଛାଯାଇଥିବା ସହର</string>
+    <string name="onb_city_denied_note">ଲୋକେସନ୍ ଅନୁମତି ଦିଆଗଲା ନାହିଁ — ମୁମ୍ବାଇ, ଭାରତ ଆପେଆପେ ବଛାଯାଇଛି।</string>
+    <string name="onb_city_gps_off_note">ମୋବାଇଲ୍ GPS ବନ୍ଦ ଅଛି — ଆଗକୁ ବଢ଼ିବାକୁ ମୁମ୍ବାଇ, ଭାରତ ବଛାଯାଇଛି।</string>
+    <string name="onb_city_allow_btn">ଲୋକେସନ୍ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="onb_city_manual_toggle">ନିଜେ ସହର ବାଛନ୍ତୁ</string>
+    <string name="onb_city_hide_manual">ଖୋଜା ଲୁଚାନ୍ତୁ</string>
+</resources>

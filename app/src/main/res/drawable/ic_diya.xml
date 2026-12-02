@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small lit diya (flame + lamp) taken from the app logo; used on Choghadiya badges. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="24dp"
+    android:viewportWidth="40"
+    android:viewportHeight="48">
+    <group android:translateX="-34" android:translateY="-31.5">
+        <path android:pathData="M54,33 C59.5,40 62,45 62,50.5 C62,55.5 58.4,59 54,59 C49.6,59 46,55.5 46,50.5 C46,45 48.5,40 54,33 Z" android:fillColor="#FFFFF3D6" />
+        <path android:pathData="M54,42 C56.8,46 58,48.6 58,51.6 C58,54.4 56.2,56.4 54,56.4 C51.8,56.4 50,54.4 50,51.6 C50,48.6 51.2,46 54,42 Z" android:fillColor="#FFFF8A1F" />
+        <path android:pathData="M38,60.5 L70,60.5 C69,69 62.5,74 54,74 C45.5,74 39,69 38,60.5 Z" android:fillColor="#FFFFD666" />
+        <path android:pathData="M36.5,58.6 L71.5,58.6 C72.6,58.6 73.2,59.4 72.9,60.3 L72.6,61.4 L35.4,61.4 L35.1,60.3 C34.8,59.4 35.4,58.6 36.5,58.6 Z" android:fillColor="#FFFFF3D4" />
+        <path android:pathData="M48,75.2 L60,75.2 L62,78.8 L46,78.8 Z" android:fillColor="#FFFFD666" />
+    </group>
+</vector>

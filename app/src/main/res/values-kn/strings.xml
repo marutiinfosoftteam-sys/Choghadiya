@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kannada -->
+<resources>
+    <string name="app_name">ಚೌಘಡಿಯಾ</string>
+    <string name="app_tagline">ಪ್ರತಿದಿನದ ಶುಭ ಮುಹೂರ್ತಗಳು</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="title_city_search">ನಗರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="title_understand">ಚೌಘಡಿಯಾವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ</string>
+    <string name="title_about">ಆ್ಯಪ್ ಕುರಿತು</string>
+    <string name="drawer_home">ಇಂದಿನ ಚೌಘಡಿಯಾ</string>
+    <string name="drawer_like">ಚೌಘಡಿಯಾ ಇಷ್ಟಪಡಿ</string>
+    <string name="drawer_share">ಚೌಘಡಿಯಾ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="drawer_rate">ಚೌಘಡಿಯಾಗೆ ರೇಟಿಂಗ್ ನೀಡಿ</string>
+    <string name="drawer_feedback">ಪ್ರತಿಕ್ರಿಯೆ ಕಳುಹಿಸಿ</string>
+    <string name="drawer_more_apps">ಇನ್ನಷ್ಟು ಆ್ಯಪ್‌ಗಳು</string>
+    <string name="drawer_version">ಆವೃತ್ತಿ %1$s</string>
+    <string name="menu_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="menu_today">ಇಂದಿಗೆ ಹೋಗಿ</string>
+    <string name="menu_choose_date">ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="menu_change_city">ನಗರ ಬದಲಿಸಿ</string>
+    <string name="menu_understand">ಚೌಘಡಿಯಾವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ</string>
+    <string name="menu_share">ಆ್ಯಪ್ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="menu_exit">ನಿರ್ಗಮಿಸಿ</string>
+    <string name="cd_open_menu">ನ್ಯಾವಿಗೇಶನ್ ಮೆನು ತೆರೆಯಿರಿ</string>
+    <string name="cd_back">ಹಿಂದೆ</string>
+    <string name="cd_more">ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು</string>
+    <string name="cd_choose_date">ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="cd_previous_day">ಹಿಂದಿನ ದಿನ</string>
+    <string name="cd_next_day">ಮುಂದಿನ ದಿನ</string>
+    <string name="cd_clear">ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="cd_selected">ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</string>
+    <string name="cd_delete_city">%1$s ಅಳಿಸಿ</string>
+    <string name="cd_scroll_list">ಮೇಲೆ ಅಥವಾ ಕೆಳಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ</string>
+    <string name="cd_app_logo">ಚೌಘಡಿಯಾ ಲೋಗೋ</string>
+    <string name="like_title">ಚೌಘಡಿಯಾ ಇಷ್ಟವಾಯಿತೇ?</string>
+    <string name="like_message">ಆ್ಯಪ್ ಬಳಸಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು! ಒಂದು ರೇಟಿಂಗ್ ಅಥವಾ ಹಂಚಿಕೆ ಹೆಚ್ಚು ಜನರು ಇದನ್ನು ಕಂಡುಕೊಳ್ಳಲು ನೆರವಾಗುತ್ತದೆ.</string>
+    <string name="like_rate">ಈಗ ರೇಟ್ ಮಾಡಿ</string>
+    <string name="like_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="like_later">ಈಗ ಬೇಡ</string>
+    <string name="share_message">%1$s – ನಿಮ್ಮ ನಗರಕ್ಕೆ ದೈನಂದಿನ ಚೌಘಡಿಯಾ, ರಾಹು ಕಾಲ ಮತ್ತು ವೇಳೆಯ ಸಮಯಗಳು. ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ: %2$s</string>
+    <string name="share_chooser_title">ಇದರ ಮೂಲಕ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="feedback_subject">%1$s ಪ್ರತಿಕ್ರಿಯೆ (v%2$s)</string>
+    <string name="feedback_body">\n\n—\nಸಾಧನ: %1$s\nAndroid: %2$s</string>
+    <string name="error_no_app_to_handle">ಈ ಕ್ರಿಯೆ ಪೂರ್ಣಗೊಳಿಸಲು ಯಾವುದೇ ಆ್ಯಪ್ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="day_choghadiya">ಹಗಲಿನ ಚೌಘಡಿಯಾ</string>
+    <string name="night_choghadiya">ರಾತ್ರಿಯ ಚೌಘಡಿಯಾ</string>
+    <string name="sunrise_at">ಸೂರ್ಯೋದಯ %1$s</string>
+    <string name="sunset_at">ಸೂರ್ಯಾಸ್ತ %1$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="chip_now">ಈಗ</string>
+    <string name="rahu_kaal">ರಾಹು ಕಾಲ</string>
+    <string name="vela_vaar">ವಾರ ವೇಳೆ</string>
+    <string name="vela_kaal">ಕಾಲ ವೇಳೆ</string>
+    <string name="vela_kaal_ratri">ಕಾಲ ರಾತ್ರಿ</string>
+    <string name="polar_message">ಈ ದಿನಾಂಕದಂದು %1$s ನಲ್ಲಿ ಸೂರ್ಯೋದಯ ಅಥವಾ ಸೂರ್ಯಾಸ್ತ ಆಗುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಚೌಘಡಿಯಾವನ್ನು ಲೆಕ್ಕಹಾಕಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="date_banner">%1$s, %3$s %2$s</string>
+    <string name="date_full">%1$s, %3$s %2$s %4$s</string>
+    <string name="notes_title">ಟಿಪ್ಪಣಿಗಳು</string>
+    <string name="note_timezone">ಎಲ್ಲಾ ಸಮಯಗಳು %1$s (%2$s) ನ ಸ್ಥಳೀಯ ಸಮಯದಲ್ಲಿವೆ; ಅನ್ವಯವಾಗುವಲ್ಲಿ ಡೇಲೈಟ್ ಸೇವಿಂಗ್‌ಗೆ ಹೊಂದಿಸಲಾಗಿದೆ.</string>
+    <string name="note_sunrise">ಚೌಘಡಿಯಾ ದಿನ ಸೂರ್ಯೋದಯದಿಂದ ಆರಂಭವಾಗಿ, ಮಧ್ಯರಾತ್ರಿ ದಾಟಿ ಮುಂದಿನ ಸೂರ್ಯೋದಯದವರೆಗೆ ಮುಂದುವರಿಯುತ್ತದೆ.</string>
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="quality_best">ಅತ್ಯುತ್ತಮ</string>
+    <string name="quality_good">ಒಳ್ಳೆಯದು</string>
+    <string name="quality_gain">ಲಾಭ</string>
+    <string name="quality_neutral">ಸಾಮಾನ್ಯ</string>
+    <string name="quality_bad">ಕೆಟ್ಟದು</string>
+    <string name="quality_loss">ನಷ್ಟ</string>
+    <string name="quality_evil">ಅನಿಷ್ಟ</string>
+    <string name="chog_amrit">ಅಮೃತ</string>
+    <string name="chog_shubh">ಶುಭ</string>
+    <string name="chog_labh">ಲಾಭ</string>
+    <string name="chog_char">ಚರ</string>
+    <string name="chog_udveg">ಉದ್ವೇಗ</string>
+    <string name="chog_kaal">ಕಾಲ</string>
+    <string name="chog_rog">ರೋಗ</string>
+    <string name="planet_sun">ಸೂರ್ಯ</string>
+    <string name="planet_moon">ಚಂದ್ರ</string>
+    <string name="planet_mars">ಮಂಗಳ (ಕುಜ)</string>
+    <string name="planet_mercury">ಬುಧ</string>
+    <string name="planet_jupiter">ಗುರು (ಬೃಹಸ್ಪತಿ)</string>
+    <string name="planet_venus">ಶುಕ್ರ</string>
+    <string name="planet_saturn">ಶನಿ</string>
+    <string name="meaning_amrit">ಅತ್ಯುತ್ತಮ ಸಮಯ, ಎಲ್ಲಾ ರೀತಿಯ ಶುಭ ಕಾರ್ಯಗಳಿಗೆ ಸೂಕ್ತ.</string>
+    <string name="meaning_shubh">ಸಮಾರಂಭ, ವಿವಾಹ ಮತ್ತು ಧಾರ್ಮಿಕ ವಿಧಿಗಳಿಗೆ ಒಳ್ಳೆಯದು.</string>
+    <string name="meaning_labh">ವ್ಯಾಪಾರ, ವಿದ್ಯಾಭ್ಯಾಸ ಅಥವಾ ಹೊಸ ಕೌಶಲ ಕಲಿಕೆ ಆರಂಭಿಸಲು ಒಳ್ಳೆಯದು.</string>
+    <string name="meaning_char">ಪ್ರಯಾಣ ಮತ್ತು ಓಡಾಟದ ಕೆಲಸಗಳಿಗೆ ಸೂಕ್ತ.</string>
+    <string name="meaning_udveg">ಸಾಮಾನ್ಯವಾಗಿ ಶುಭ ಕಾರ್ಯಗಳಿಗೆ ತಪ್ಪಿಸಲಾಗುತ್ತದೆ; ಸರ್ಕಾರಿ ಕೆಲಸಗಳಿಗೆ ಸೂಕ್ತವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="meaning_kaal">ಶುಭ ಕಾರ್ಯಗಳಿಗೆ ತಪ್ಪಿಸಲಾಗುತ್ತದೆ; ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಧನ ಸಂಗ್ರಹದ ಕೆಲಸಗಳೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದೆ.</string>
+    <string name="meaning_rog">ಶುಭ ಕಾರ್ಯಗಳಿಗೆ ತಪ್ಪಿಸಲಾಗುತ್ತದೆ; ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ವಿವಾದ ಪರಿಹಾರ ಮತ್ತು ಸ್ಪರ್ಧೆಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದೆ.</string>
+    <string-array name="weekdays_short">
+        <item>ಭಾನು</item>
+        <item>ಸೋಮ</item>
+        <item>ಮಂಗಳ</item>
+        <item>ಬುಧ</item>
+        <item>ಗುರು</item>
+        <item>ಶುಕ್ರ</item>
+        <item>ಶನಿ</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>ಭಾನುವಾರ</item>
+        <item>ಸೋಮವಾರ</item>
+        <item>ಮಂಗಳವಾರ</item>
+        <item>ಬುಧವಾರ</item>
+        <item>ಗುರುವಾರ</item>
+        <item>ಶುಕ್ರವಾರ</item>
+        <item>ಶನಿವಾರ</item>
+    </string-array>
+    <string-array name="weekday_initials">
+        <item>ಭಾ</item>
+        <item>ಸೋ</item>
+        <item>ಮಂ</item>
+        <item>ಬು</item>
+        <item>ಗು</item>
+        <item>ಶು</item>
+        <item>ಶ</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>ಜನವರಿ</item>
+        <item>ಫೆಬ್ರವರಿ</item>
+        <item>ಮಾರ್ಚ್</item>
+        <item>ಏಪ್ರಿಲ್</item>
+        <item>ಮೇ</item>
+        <item>ಜೂನ್</item>
+        <item>ಜುಲೈ</item>
+        <item>ಆಗಸ್ಟ್</item>
+        <item>ಸೆಪ್ಟೆಂಬರ್</item>
+        <item>ಅಕ್ಟೋಬರ್</item>
+        <item>ನವೆಂಬರ್</item>
+        <item>ಡಿಸೆಂಬರ್</item>
+    </string-array>
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="settings_language_device">ಸಾಧನದ ಭಾಷೆ</string>
+    <string name="settings_theme">ಥೀಮ್</string>
+    <string name="theme_system">ಸಿಸ್ಟಂ ಅನುಸರಿಸಿ</string>
+    <string name="theme_light">ಕ್ಲಾಸಿಕ್</string>
+    <string name="theme_dark">ಡಾರ್ಕ್</string>
+    <string name="theme_red">ಕೆಂಪು</string>
+    <string name="theme_green">ಹಸಿರು</string>
+    <string name="theme_blue">ನೀಲಿ</string>
+    <string name="settings_muhurat_icon">ಚೌಘಡಿಯಾ ಮುಹೂರ್ತ ಐಕಾನ್</string>
+    <string name="icon_traditional">ಸಾಂಪ್ರದಾಯಿಕ</string>
+    <string name="icon_modern">ಆಧುನಿಕ</string>
+    <string name="settings_clock">ಗಡಿಯಾರ ಸ್ವರೂಪ</string>
+    <string name="clock_24">24 ಗಂಟೆ</string>
+    <string name="clock_12">12 ಗಂಟೆ</string>
+    <string name="settings_sunrise">ಸೂರ್ಯೋದಯದ ವ್ಯಾಖ್ಯಾನ</string>
+    <string name="sunrise_upper">ಖಗೋಳ</string>
+    <string name="sunrise_centre">ಹಿಂದೂ</string>
+    <string name="settings_show_rahu">ರಾಹು ಕಾಲ ಮತ್ತು ವೇಳೆ ತೋರಿಸಿ</string>
+    <string name="settings_show_rahu_on">ಹೌದು</string>
+    <string name="settings_show_rahu_off">ಇಲ್ಲ</string>
+    <string name="settings_city">ನಗರ</string>
+    <string name="settings_add_city">ಹೊಸ ನಗರ ಸೇರಿಸಿ</string>
+    <string name="settings_add_city_sub">ಅಕ್ಷಾಂಶ, ರೇಖಾಂಶ ಮತ್ತು ಸಮಯ ವಲಯ ನಮೂದಿಸಿ</string>
+    <string name="settings_privacy_choices">ಗೌಪ್ಯತೆ ಆಯ್ಕೆಗಳು</string>
+    <string name="settings_privacy_choices_sub">ಜಾಹೀರಾತು ಮತ್ತು ಡೇಟಾ ಸಮ್ಮತಿಯನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="dialog_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="dialog_ok">ಸರಿ</string>
+    <string name="search_hint">ನಗರ ಹುಡುಕಿ</string>
+    <string name="my_cities">ನನ್ನ ನಗರಗಳು</string>
+    <string name="all_cities">ಎಲ್ಲಾ ನಗರಗಳು</string>
+    <string name="no_results">“%1$s” ಗೆ ಹೊಂದುವ ನಗರವಿಲ್ಲ</string>
+    <string name="add_city_title">ನಗರ ಸೇರಿಸಿ</string>
+    <string name="field_city_name">ನಗರದ ಹೆಸರು</string>
+    <string name="field_latitude">ಅಕ್ಷಾಂಶ (−90 ರಿಂದ 90)</string>
+    <string name="field_longitude">ರೇಖಾಂಶ (−180 ರಿಂದ 180)</string>
+    <string name="field_timezone">ಸಮಯ ವಲಯ (ಉದಾ. Asia/Kolkata)</string>
+    <string name="error_name">ನಗರದ ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="error_latitude">−90 ಮತ್ತು 90 ರ ನಡುವಿನ ಅಕ್ಷಾಂಶ ನಮೂದಿಸಿ</string>
+    <string name="error_longitude">−180 ಮತ್ತು 180 ರ ನಡುವಿನ ರೇಖಾಂಶ ನಮೂದಿಸಿ</string>
+    <string name="error_timezone">ಸಲಹೆಗಳಿಂದ ಮಾನ್ಯ ಸಮಯ ವಲಯ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="action_add">ಸೇರಿಸಿ</string>
+    <string name="picker_title">ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="picker_today">ಇಂದು</string>
+    <string name="u_what_title">ಚೌಘಡಿಯಾ ಎಂದರೇನು?</string>
+    <string name="u_what_body">ಚೌಘಡಿಯಾ ಯಾವುದೇ ಕಾರ್ಯ ಆರಂಭಿಸಲು ಶುಭ ಮುಹೂರ್ತವನ್ನು ತಿಳಿಯಲು ಸಮಯವನ್ನು ವಿಭಜಿಸುವ ಸಾಂಪ್ರದಾಯಿಕ ವೈದಿಕ ಪದ್ಧತಿ. ಸೂರ್ಯೋದಯದಿಂದ ಸೂರ್ಯಾಸ್ತದವರೆಗಿನ ಹಗಲನ್ನು ಎಂಟು ಸಮಾನ ಭಾಗಗಳಾಗಿ, ಸೂರ್ಯಾಸ್ತದಿಂದ ಮುಂದಿನ ಸೂರ್ಯೋದಯದವರೆಗಿನ ರಾತ್ರಿಯನ್ನು ಇನ್ನೂ ಎಂಟು ಭಾಗಗಳಾಗಿ ವಿಭಜಿಸಲಾಗುತ್ತದೆ. ಪ್ರತಿ ಭಾಗ ಸುಮಾರು ನಾಲ್ಕು ಘಳಿಗೆ (ಸುಮಾರು 90 ನಿಮಿಷ) ಇರುತ್ತದೆ, ಆದ್ದರಿಂದ ಈ ಹೆಸರು: ಚೌ (ನಾಲ್ಕು) + ಘಡಿಯಾ (ಘಳಿಗೆ). ಇದನ್ನು ಚತುರ್ಷ್ಟಿಕಾ ಮುಹೂರ್ತ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ.</string>
+    <string name="u_calc_title">ಇದನ್ನು ಹೇಗೆ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ?</string>
+    <string name="u_calc_body">ಚೌಘಡಿಯಾ ನಿಮ್ಮ ಸ್ಥಳದ ನಿಜವಾದ ಸೂರ್ಯೋದಯ ಮತ್ತು ಸೂರ್ಯಾಸ್ತವನ್ನು ಅವಲಂಬಿಸಿದೆ, ಆದ್ದರಿಂದ ಪ್ರತಿ ಭಾಗದ ಅವಧಿ ನಗರ ಮತ್ತು ಋತುವಿನೊಂದಿಗೆ ಬದಲಾಗುತ್ತದೆ. ಈ ಆ್ಯಪ್ ಆಯ್ಕೆಮಾಡಿದ ನಗರಕ್ಕೆ ಸೂರ್ಯೋದಯ ಮತ್ತು ಸೂರ್ಯಾಸ್ತವನ್ನು ಲೆಕ್ಕಹಾಕಿ, ಹಗಲು ಮತ್ತು ರಾತ್ರಿಯನ್ನು ತಲಾ ಎಂಟು ಸಮಾನ ಭಾಗಗಳಾಗಿ ವಿಭಜಿಸಿ, ವಾರದ ದಿನದ ಪ್ರಕಾರ ಪ್ರತಿ ಭಾಗಕ್ಕೆ ಅದರ ಚೌಘಡಿಯಾವನ್ನು ನೀಡುತ್ತದೆ.</string>
+    <string name="u_types_title">ಏಳು ಚೌಘಡಿಯಾಗಳು</string>
+    <string name="u_planet">ಅಧಿಪತಿ ಗ್ರಹ: %1$s</string>
+    <string name="u_order_title">ಚೌಘಡಿಯಾಗಳ ಕ್ರಮ</string>
+    <string name="u_order_body">ಪ್ರತಿ ಚೌಘಡಿಯಾಗೆ ಒಂದು ಅಧಿಪತಿ ಗ್ರಹವಿದೆ. ಹಗಲಿನ ಮೊದಲ ಮತ್ತು ಕೊನೆಯ ಚೌಘಡಿಯಾ ವಾರಾಧಿಪತಿಯದು – ಉದಾಹರಣೆಗೆ ಭಾನುವಾರ ಉದ್ವೇಗ (ಸೂರ್ಯ) ಮತ್ತು ಸೋಮವಾರ ಅಮೃತ (ಚಂದ್ರ). ಉಳಿದ ಭಾಗಗಳು ಗ್ರಹಗಳ ನಿಗದಿತ ಚಕ್ರೀಯ ಕ್ರಮದಲ್ಲಿ ಬರುತ್ತವೆ, ಮತ್ತು ರಾತ್ರಿಗೆ ತನ್ನದೇ ಆದ ನಿಗದಿತ ಕ್ರಮವಿದೆ.</string>
+    <string name="u_rahu_title">ರಾಹು ಕಾಲ</string>
+    <string name="u_rahu_body">ರಾಹು ಕಾಲ ಹಗಲಿನ ಎಂಟನೇ ಒಂದು ಭಾಗ, ಹೊಸ ಕೆಲಸ ಆರಂಭಿಸಲು ಅಶುಭವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಅದರ ಸ್ಥಾನ ವಾರದ ದಿನದೊಂದಿಗೆ ಬದಲಾಗುತ್ತದೆ (ಕೆಳಗಿನ ಕೋಷ್ಟಕ ನೋಡಿ). ಶುಭ ಚೌಘಡಿಯಾ ರಾಹು ಕಾಲದಲ್ಲಿ ಬಿದ್ದರೆ, ಅನೇಕರು, ವಿಶೇಷವಾಗಿ ದಕ್ಷಿಣ ಭಾರತದಲ್ಲಿ, ಅದನ್ನು ತಪ್ಪಿಸಲು ಬಯಸುತ್ತಾರೆ.</string>
+    <string name="u_vela_title">ವಾರ ವೇಳೆ, ಕಾಲ ವೇಳೆ ಮತ್ತು ಕಾಲ ರಾತ್ರಿ</string>
+    <string name="u_vela_body">ವಾರ ವೇಳೆ ಮತ್ತು ಕಾಲ ವೇಳೆ ಹಗಲಿನ ಭಾಗಗಳು, ಕಾಲ ರಾತ್ರಿ ರಾತ್ರಿಯ ಒಂದು ಭಾಗ; ಇವನ್ನು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಶುಭ (ಮಂಗಳ) ಕಾರ್ಯಗಳಿಗೆ ಪ್ರತಿಕೂಲವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇವುಗಳಲ್ಲಿ ಯಾವುದಾದರೊಂದಿಗೆ ಸೇರಿದರೆ ಒಳ್ಳೆಯ ಚೌಘಡಿಯಾವನ್ನೂ ಸಾಮಾನ್ಯವಾಗಿ ಬಿಡಲಾಗುತ್ತದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ “ರಾಹು ಕಾಲ ಮತ್ತು ವೇಳೆ ತೋರಿಸಿ” ಆನ್ ಆಗಿದ್ದರೆ ಆ್ಯಪ್ ಇವನ್ನು ಸಮಯ ಪಟ್ಟಿಯಲ್ಲಿ ಗುರುತಿಸುತ್ತದೆ.</string>
+    <string name="u_table_title">ವಾರದ ದಿನದ ಉಲ್ಲೇಖ (ಹಗಲು ಅಥವಾ ರಾತ್ರಿಯ ಭಾಗ, 1–8)</string>
+    <string name="u_table_weekday">ದಿನ</string>
+    <string name="u_choose_title">ಒಳ್ಳೆಯ ಸಮಯವನ್ನು ಹೇಗೆ ಆರಿಸುವುದು</string>
+    <string name="u_choose_body">ಮುಖ್ಯ ಆರಂಭಗಳಿಗೆ ಅಮೃತ, ಶುಭ ಮತ್ತು ಲಾಭಕ್ಕೆ, ಪ್ರಯಾಣಕ್ಕೆ ಚರಕ್ಕೆ ಆದ್ಯತೆ ನೀಡಿ. ಶುಭ ಕಾರ್ಯಗಳಿಗೆ ಉದ್ವೇಗ, ಕಾಲ ಮತ್ತು ರೋಗವನ್ನು ತಪ್ಪಿಸಿ, ರಾಹು ಕಾಲ, ವಾರ ವೇಳೆ, ಕಾಲ ವೇಳೆ ಅಥವಾ ಕಾಲ ರಾತ್ರಿ ಎಂದು ಗುರುತಿಸಿದ ಭಾಗಗಳನ್ನೂ ಬಿಡಿ. ವಿವಾಹದಂತಹ ದೊಡ್ಡ ಸಮಾರಂಭಗಳಿಗೆ ತಿಥಿ, ನಕ್ಷತ್ರ ಮತ್ತು ಇತರ ಅಂಶಗಳನ್ನೂ ಪರಿಗಣಿಸುವ ಅರ್ಹ ಜ್ಯೋತಿಷಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</string>
+    <string name="u_app_title">ಈ ಆ್ಯಪ್ ಅನ್ನು ಹೇಗೆ ಓದುವುದು</string>
+    <string name="u_app_body">ಹಸಿರು ಭಾಗಗಳು ಶುಭ, ಬೂದು ಸಾಮಾನ್ಯ ಮತ್ತು ಕೆಂಪು ಅಶುಭ. “ಈಗ” ಎಂದು ಗುರುತಿಸಿದ ಹೈಲೈಟ್ ಸಾಲು ನಡೆಯುತ್ತಿರುವ ಚೌಘಡಿಯಾ; ಮೇಲಿನ ಬ್ಯಾನರ್ ಅದು ಮುಗಿಯುವವರೆಗೆ ಕೌಂಟ್‌ಡೌನ್ ತೋರಿಸುತ್ತದೆ. ಇತರ ದಿನಗಳನ್ನು ನೋಡಲು ಬಾಣಗಳು ಅಥವಾ ವಾರದ ಟ್ಯಾಬ್‌ಗಳು, ಯಾವುದೇ ದಿನಾಂಕ ಆರಿಸಲು ಕ್ಯಾಲೆಂಡರ್ ಐಕಾನ್, ಸ್ಥಳ ಬದಲಿಸಲು ನಗರ ಪಟ್ಟಿ ಬಳಸಿ.</string>
+    <string name="u_disclaimer_title">ದಯವಿಟ್ಟು ಗಮನಿಸಿ</string>
+    <string name="u_disclaimer_body">ಚೌಘಡಿಯಾ ಸಾಂಪ್ರದಾಯಿಕ ನಂಬಿಕೆಯ ಭಾಗ. ಸಮಯಗಳನ್ನು ಖಗೋಳಶಾಸ್ತ್ರೀಯವಾಗಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ ಮತ್ತು ಸಾಮಾನ್ಯವಾಗಿ ಸುಮಾರು ಒಂದು ನಿಮಿಷದವರೆಗೆ ನಿಖರವಾಗಿರುತ್ತವೆ, ಆದರೆ ಇವು ಸಾಮಾನ್ಯ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಮಾತ್ರ.</string>
+    <string name="about_version">ಆವೃತ್ತಿ %1$s (%2$s)</string>
+    <string name="about_developer">%1$s ಅಭಿವೃದ್ಧಿಪಡಿಸಿದೆ</string>
+    <string name="about_app_title">ಈ ಆ್ಯಪ್ ಕುರಿತು</string>
+    <string name="about_app_body">ಚೌಘಡಿಯಾ ಯಾವುದೇ ನಗರದ ಸ್ಥಳೀಯ ಸೂರ್ಯೋದಯ ಮತ್ತು ಸೂರ್ಯಾಸ್ತದ ಆಧಾರದ ಮೇಲೆ ಹಗಲು ಮತ್ತು ರಾತ್ರಿಯ ಶುಭ ಹಾಗೂ ಅಶುಭ ಸಮಯಗಳನ್ನು ತೋರಿಸುತ್ತದೆ. ಇದು ರಾಹು ಕಾಲ, ವಾರ ವೇಳೆ, ಕಾಲ ವೇಳೆ ಮತ್ತು ಕಾಲ ರಾತ್ರಿಯನ್ನೂ ಗುರುತಿಸಿ, ನಡೆಯುತ್ತಿರುವ ಚೌಘಡಿಯಾದ ಲೈವ್ ಕೌಂಟ್‌ಡೌನ್ ತೋರಿಸುತ್ತದೆ.</string>
+    <string name="about_features_title">ವೈಶಿಷ್ಟ್ಯಗಳು</string>
+    <string-array name="about_features">
+        <item>ಯಾವುದೇ ದಿನಾಂಕದ ಹಗಲು ಮತ್ತು ರಾತ್ರಿಯ ಚೌಘಡಿಯಾ</item>
+        <item>ಲೈವ್ ಕೌಂಟ್‌ಡೌನ್‌ನೊಂದಿಗೆ ನಡೆಯುತ್ತಿರುವ ಚೌಘಡಿಯಾ</item>
+        <item>ರಾಹು ಕಾಲ, ವಾರ ವೇಳೆ, ಕಾಲ ವೇಳೆ ಮತ್ತು ಕಾಲ ರಾತ್ರಿ ಗುರುತುಗಳು</item>
+        <item>ಭಾರತ ಮತ್ತು ವಿಶ್ವದ ನಗರಗಳು, ಜೊತೆಗೆ ನಿಮ್ಮದೇ ಸ್ಥಳಗಳು</item>
+        <item>ಇಂಗ್ಲಿಷ್ ಮತ್ತು 22 ಭಾರತೀಯ ಭಾಷೆಗಳು</item>
+        <item>12 ಅಥವಾ 24 ಗಂಟೆ ಗಡಿಯಾರ, ಲೈಟ್ ಮತ್ತು ಡಾರ್ಕ್ ಥೀಮ್‌ಗಳು</item>
+        <item>ಸಂಪೂರ್ಣವಾಗಿ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ</item>
+    </string-array>
+    <string name="about_calc_title">ಸಮಯಗಳನ್ನು ಹೇಗೆ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ</string>
+    <string name="about_calc_body">ಸೂರ್ಯೋದಯ ಮತ್ತು ಸೂರ್ಯಾಸ್ತವನ್ನು ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಪ್ರಮಾಣಿತ ಖಗೋಳ ಸಮೀಕರಣಗಳಿಂದ (NOAA ಸೌರ ಸ್ಥಾನ ಅಲ್ಗಾರಿದಮ್), ನಗರದ ಅಕ್ಷಾಂಶ, ರೇಖಾಂಶ ಮತ್ತು ಸಮಯ ವಲಯವನ್ನು, ಡೇಲೈಟ್ ಸೇವಿಂಗ್ ಸಹಿತ, ಬಳಸಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ. ಸೂರ್ಯನ ಮೇಲಿನ ಅಂಚು ಅಥವಾ ಮಧ್ಯ ದಿಗಂತವನ್ನು ತಲುಪುವ ಕ್ಷಣವನ್ನು ಸೂರ್ಯೋದಯವೆಂದು ಪರಿಗಣಿಸಬೇಕೆ ಎಂಬುದನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆರಿಸಬಹುದು.</string>
+    <string name="about_privacy_title">ಗೌಪ್ಯತೆ</string>
+    <string name="about_privacy_body">ಚೌಘಡಿಯಾಗೆ ಖಾತೆ ಬೇಕಿಲ್ಲ. ಆ್ಯಪ್ ಅನ್ನು ಉಚಿತವಾಗಿಡಲು ಇದರಲ್ಲಿ Google AdMob ಜಾಹೀರಾತುಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಬಳಕೆ, ಕ್ರ್ಯಾಶ್‌ಗಳು, ಜಾಹೀರಾತು ಕಾರ್ಯಕ್ಷಮತೆ ಹಾಗೂ ಜನರು ಆ್ಯಪ್ ಅನ್ನು ಹೇಗೆ ಕಂಡುಕೊಳ್ಳುತ್ತಾರೆ ಎಂಬುದನ್ನು ಅಳೆಯಲು Google Firebase ಮತ್ತು AppsFlyer ಬಳಸಲಾಗುತ್ತದೆ. ಈ ಸೇವೆಗಳು ನಿಮ್ಮ ಸಾಧನದ ಜಾಹೀರಾತು ID, ನಿಮ್ಮ IP ವಿಳಾಸದಿಂದ ಅಂದಾಜು ಸ್ಥಳ ಮತ್ತು ಬಳಕೆಯ ಡೇಟಾವನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಬಹುದು. ನಿಮ್ಮ ನಗರಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ. ಕಾನೂನಿನ ಪ್ರಕಾರ ಅಗತ್ಯವಿರುವಲ್ಲಿ, ನೀವು ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಗೌಪ್ಯತೆ ಆಯ್ಕೆಗಳು ಇಲ್ಲಿ ನಿಮ್ಮ ಆಯ್ಕೆಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು.</string>
+    <string name="about_disclaimer_title">ಹಕ್ಕು ನಿರಾಕರಣೆ</string>
+    <string name="about_disclaimer_body">ಚೌಘಡಿಯಾ ಸಮಯಗಳು ಸಾಂಪ್ರದಾಯಿಕ ನಂಬಿಕೆಗಳನ್ನು ಆಧರಿಸಿವೆ ಮತ್ತು ಸಾಮಾನ್ಯ ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ ನೀಡಲಾಗಿದೆ. ಮುಖ್ಯ ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವ ಮೊದಲು ನಿಮ್ಮ ವಿವೇಚನೆ ಬಳಸಿ ಅಥವಾ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ.</string>
+    <string name="about_contact_title">ಸಂಪರ್ಕ ಮತ್ತು ಬೆಂಬಲ</string>
+    <string name="about_email">ನಮಗೆ ಇಮೇಲ್ ಮಾಡಿ</string>
+    <string name="about_rate">Google Play ನಲ್ಲಿ ರೇಟ್ ಮಾಡಿ</string>
+    <string name="about_share">ಸ್ನೇಹಿತರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="about_more_apps">%1$s ನ ಇನ್ನಷ್ಟು ಆ್ಯಪ್‌ಗಳು</string>
+    <string name="about_licenses_title">ಓಪನ್-ಸೋರ್ಸ್ ಸಾಫ್ಟ್‌ವೇರ್</string>
+    <string name="about_licenses_body">Google ನ Jetpack Compose, AndroidX ಮತ್ತು Material Design ಐಕಾನ್‌ಗಳಿಂದ ನಿರ್ಮಿಸಲಾಗಿದೆ; ಇವು Apache License 2.0 ಅಡಿಯಲ್ಲಿ ಪರವಾನಗಿ ಪಡೆದಿವೆ.</string>
+    <string name="about_copyright">© %1$s %2$s. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</string>
+    <string name="places_section">ಭಾರತದ ಸ್ಥಳಗಳು</string>
+    <string name="places_more">%2$s ಸ್ಥಳಗಳಲ್ಲಿ %1$s ತೋರಿಸಲಾಗುತ್ತಿದೆ. ಇನ್ನಷ್ಟು ಅಕ್ಷರಗಳನ್ನು ಟೈಪ್ ಮಾಡಿ ಅಥವಾ ರಾಜ್ಯ ಅಥವಾ ಜಿಲ್ಲೆಯನ್ನು ಸೇರಿಸಿ, ಉದಾ. “Rampur Bareilly”.</string>
+    <string name="places_loading">ಭಾರತದ ಸ್ಥಳಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…</string>
+    <string name="add_city_nearest">ಹತ್ತಿರದ ಸ್ಥಳ: %1$s (%2$s ಕಿ.ಮೀ)</string>
+    <string name="add_city_tz_auto">ಸಮಯ ವಲಯವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪತ್ತೆಹಚ್ಚಲಾಗಿದೆ: %1$s</string>
+    <string name="add_city_tz_mismatch">ಈ ಸಮಯ ವಲಯವು ಈ ನಿರ್ದೇಶಾಂಕಗಳ ಸ್ಥಳೀಯ ಸೌರ ಸಮಯಕ್ಕಿಂತ %1$s ಗಂಟೆಗಳಷ್ಟು ಭಿನ್ನವಾಗಿದೆ. ದಯವಿಟ್ಟು ರೇಖಾಂಶ ಮತ್ತು ಸಮಯ ವಲಯವನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="add_city_outside_india">ಈ ನಿರ್ದೇಶಾಂಕಗಳು ಭಾರತದ ಹೊರಗಿವೆ, ಆದರೆ ಸಮಯ ವಲಯ ಭಾರತೀಯ ಪ್ರಮಾಣಿತ ಸಮಯವಾಗಿದೆ.</string>
+    <string name="error_zero_coordinates">ಅಕ್ಷಾಂಶ 0, ರೇಖಾಂಶ 0 ಸಮುದ್ರದಲ್ಲಿದೆ. ಸರಿಯಾದ ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="about_data_title">ಸ್ಥಳ ಡೇಟಾ</string>
+    <string name="about_data_body">ಭಾರತದ ಸ್ಥಳಗಳ ಹೆಸರುಗಳು, ಜಿಲ್ಲೆಗಳು, ರಾಜ್ಯಗಳು ಮತ್ತು ನಿರ್ದೇಶಾಂಕಗಳು GeoNames (www.geonames.org) ನಿಂದ ಬಂದಿವೆ; ಇವು Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0) ಅಡಿಯಲ್ಲಿ ಪರವಾನಗಿ ಪಡೆದಿವೆ. ಡೇಟಾವನ್ನು ಆಫ್‌ಲೈನ್ ಬಳಕೆಗಾಗಿ ಆಯ್ದು ಪರಿವರ್ತಿಸಲಾಗಿದೆ. GeoNames ಇದನ್ನು ಯಾವುದೇ ಖಾತರಿಯಿಲ್ಲದೆ “ಇದ್ದಂತೆಯೇ” ಒದಗಿಸುತ್ತದೆ.</string>
+    <string name="title_gps_location">GPS ಸ್ಥಳ</string>
+    <string name="choose_from_title">ಇದರಿಂದ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="choose_manually">ಕೈಯಾರೆ (ಶಿಫಾರಸು)</string>
+    <string name="choose_gps">GPS</string>
+    <string name="gps_field_city">ನಗರ</string>
+    <string name="gps_field_state">ರಾಜ್ಯ</string>
+    <string name="gps_field_country">ದೇಶ</string>
+    <string name="gps_field_latitude">ಅಕ್ಷಾಂಶ</string>
+    <string name="gps_field_longitude">ರೇಖಾಂಶ</string>
+    <string name="gps_field_timezone">ಸಮಯ ವಲಯ (Olson)</string>
+    <string name="gps_field_elevation">ಎತ್ತರ</string>
+    <string name="gps_field_offset">ಸಮಯ ವಲಯ ವ್ಯತ್ಯಾಸ</string>
+    <string name="action_save">ಉಳಿಸಿ</string>
+    <string name="gps_fetching">GPS ಸ್ಥಳ ಪಡೆಯಲಾಗುತ್ತಿದೆ…</string>
+    <string name="gps_permission_required">GPS ಮೂಲಕ ನಿಮ್ಮ ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಲು ಸ್ಥಳ ಅನುಮತಿ ಅಗತ್ಯ.</string>
+    <string name="gps_location_disabled">ಸಾಧನದ ಸ್ಥಳ (GPS) ಆಫ್ ಆಗಿದೆ. ಅದನ್ನು ಆನ್ ಮಾಡಿ ಅಥವಾ ಕೆಳಗೆ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="gps_unavailable">GPS ಸ್ಥಳ ಪತ್ತೆಯಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಕೆಳಗೆ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="gps_enable_location">GPS ಆನ್ ಮಾಡಿ</string>
+    <string name="gps_retry">GPS ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="gps_grant_permission">GPS ಗೆ ಅನುಮತಿಸಿ</string>
+    <string name="gps_error_city">ನಗರದ ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="gps_error_coords">ಮಾನ್ಯ, ಶೂನ್ಯವಲ್ಲದ ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="global_cities_section">ಜಾಗತಿಕ ಹುಡುಕಾಟ</string>
+    <string name="onb_step">%1$s / %2$s</string>
+    <string name="onb_get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="onb_continue">ಮುಂದುವರಿಸಿ</string>
+    <string name="onb_finish">ಚೋಘಡಿಯಾ ಬಳಸಿ</string>
+    <string name="onb_welcome_sample_title">ದೈನಂದಿನ ಮುಹೂರ್ತ ಮತ್ತು ಸಮಯ</string>
+    <string name="onb_feat_timings_title">ನಿಖರ ಸೌರ ಸಮಯ ಮತ್ತು ಲೈವ್ ಟೈಮರ್</string>
+    <string name="onb_feat_timings_desc">ಆಫ್‌ಲೈನ್ NOAA ಸೂರ್ಯೋದಯ-ಸೂರ್ಯಾಸ್ತ, ಹಗಲು/ರಾತ್ರಿ ಚೋಘಡಿಯಾ, ರಾಹು ಕಾಲ ಮತ್ತು ವೇಲಾ.</string>
+    <string name="onb_feat_lang_title">23 ಭಾಷೆಗಳು, ತಕ್ಷಣ ಬದಲಾವಣೆ</string>
+    <string name="onb_feat_lang_desc">ಇಂಗ್ಲಿಷ್ ಮತ್ತು 22 ಭಾರತೀಯ ಭಾಷೆಗಳಲ್ಲಿ ತಕ್ಷಣವೇ ಬದಲಾಗುತ್ತದೆ.</string>
+    <string name="onb_feat_city_title">ಭಾರತದ ಆಫ್‌ಲೈನ್ ನಗರಗಳು ಮತ್ತು GPS</string>
+    <string name="onb_feat_city_desc">5,00,000+ ಭಾರತೀಯ ನಗರಗಳು ಮತ್ತು ಹಳ್ಳಿಗಳು ಆಫ್‌ಲೈನ್ ಹಾಗೂ ಸ್ಮಾರ್ಟ್ GPS.</string>
+    <string name="onb_lang_title">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onb_lang_subtitle">ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ತಕ್ಷಣವೇ ಅನ್ವಯವಾಗುತ್ತದೆ.</string>
+    <string name="onb_lang_search_hint">ಭಾಷೆ ಹುಡುಕಿ…</string>
+    <string name="onb_lang_no_results">“%1$s” ಗೆ ಹೊಂದುವ ಭಾಷೆ ಇಲ್ಲ</string>
+    <string name="onb_city_title">ನಿಮ್ಮ ನಗರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onb_city_subtitle">ನಗರವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪತ್ತೆಹಚ್ಚಲು ಸ್ಥಳ ಅನುಮತಿ ನೀಡಿ, ಅಥವಾ ಮುಂಬೈ ಆಯ್ಕೆಗಾಗಿ ನಿರಾಕರಿಸಿ.</string>
+    <string name="onb_city_detecting">ಮೊಬೈಲ್ ಸ್ಥಳದಿಂದ ನಗರವನ್ನು ಪತ್ತೆಹಚ್ಚಲಾಗುತ್ತಿದೆ…</string>
+    <string name="onb_city_detected_badge">ಮೊಬೈಲ್ ಸ್ಥಳದಿಂದ ಪತ್ತೆಹಚ್ಚಲಾಗಿದೆ</string>
+    <string name="onb_city_default_badge">ಡೀಫಾಲ್ಟ್ ನಗರ ಆಯ್ಕೆಯಾಗಿದೆ</string>
+    <string name="onb_city_manual_badge">ಆಯ್ಕೆಮಾಡಿದ ನಗರ</string>
+    <string name="onb_city_denied_note">ಸ್ಥಳ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ — ಮುಂಬೈ, ಭಾರತವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ.</string>
+    <string name="onb_city_gps_off_note">ಮೊಬೈಲ್ GPS ಆಫ್ ಆಗಿದೆ — ಮುಂದುವರಿಯಲು ಮುಂಬೈ, ಭಾರತವನ್ನು ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ.</string>
+    <string name="onb_city_allow_btn">ಸ್ಥಳ ಅನುಮತಿ ನೀಡಿ</string>
+    <string name="onb_city_manual_toggle">ನಗರವನ್ನು ಕೈಯಾರೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onb_city_hide_manual">ಹುಡುಕಾಟ ಮರೆಮಾಡಿ</string>
+</resources>
